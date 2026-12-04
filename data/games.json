@@ -1,0 +1,4039 @@
+[
+ {
+  "id": "half-life",
+  "title": "Half-Life",
+  "genre": "fps",
+  "note": "A first-person shooter told without cutscenes: physicist Gordon Freeman fights through a research facility overrun by alien life and a military cleanup, with puzzles and set-pieces unfolding entirely from his eyes. Industrial realism with a clinical, uncanny tone. The campaign runs about 12 hours; suits players who want environmental storytelling instead of story cinematics.",
+  "setup": "PC Native / Black Mesa optional",
+  "wikidata": {
+   "id": "Q279744",
+   "page": "Half-Life (video game)"
+  }
+ },
+ {
+  "id": "hollow-knight",
+  "title": "Hollow Knight",
+  "genre": "platform",
+  "note": "A hand-drawn Metroidvania about a small silent knight descending into a ruined kingdom of insects. Moody, melancholy, and surprisingly warm, with intricate 2D art and a mournful string soundtrack. Exploration, precise combat, and charm builds carry 30 to 40 hours; suits patient players who love secrets and don't mind a challenge.",
+  "setup": "Voidheart Edition (PC Native)",
+  "wikidata": {
+   "id": "Q29300592",
+   "page": "Hollow Knight"
+  }
+ },
+ {
+  "id": "bg3",
+  "title": "Baldur's Gate 3",
+  "genre": "rpg",
+  "note": "A sprawling turn-based RPG built on D&D 5th Edition rules: recruit companions, argue with everyone, and solve encounters through dialogue, positioning, or barrels. Cinematic performance-capture acting in a rich fantasy world. Expect 75 to 100 hours in one campaign; suits players who want reactivity, party banter, and freedom to be inventive or terrible.",
+  "setup": "PC Native",
+  "wikidata": {
+   "id": "Q64441774",
+   "page": "Baldur's Gate 3"
+  }
+ },
+ {
+  "id": "hades",
+  "title": "Hades",
+  "genre": "classics",
+  "note": "A roguelike action game where you fight out of the Greek underworld again and again, with every failed escape advancing the story and deepening relationships. Bright comic-book art, sharp writing, and a thumping soundtrack. Runs last 20 to 40 minutes, with dozens needed to see the main arc; suits players who want story folded into fast repetition.",
+  "setup": "PC Native",
+  "wikidata": {
+   "id": "Q59756366",
+   "page": "Hades (video game)"
+  }
+ },
+ {
+  "id": "re4",
+  "title": "Resident Evil 4",
+  "genre": "horror",
+  "note": "A third-person survival shooter about fighting through rural Spanish villages to rescue the president's daughter. It trades slow dread for pressure: crowds of aggressive villagers, resource scarcity, and a precise aim-and-stagger combat loop. Roughly 16 hours first time; suits players who want tense action-horror with a scavenging economy.",
+  "setup": "This entry tracks the 2005 original. The 2023 remake is a separate release.",
+  "wikidata": {
+   "id": "Q275950",
+   "page": "Resident Evil 4"
+  },
+  "steam": {
+   "id": 254700,
+   "name": "Resident Evil 4 (2005)"
+  }
+ },
+ {
+  "id": "celeste",
+  "title": "Celeste",
+  "genre": "platform",
+  "note": "A pixel-art precision platformer about climbing a mountain, one screen of tight jumps and dashes at a time. Its story of anxiety is told gently: deaths are instant and endless, so failure is just practice. The main climb takes 8 to 10 hours; suits players who want demanding, fair challenge with real heart.",
+  "setup": "PC Native + Chapter 9",
+  "wikidata": {
+   "id": "Q28451532",
+   "page": "Celeste (video game)"
+  }
+ },
+ {
+  "id": "elden-ring",
+  "title": "Elden Ring",
+  "genre": "rpg",
+  "note": "An open-world dark-fantasy action RPG: as a Tarnished exile, cross the Lands Between at your own pace, finding legacy dungeons, hidden bosses, and builds that change how every fight plays. Painterly, ruined landscapes with FromSoftware's cryptic, confident worldbuilding. 60-plus hours; suits players who want hard-won challenge and total freedom of route.",
+  "setup": "PC Native + Shadow of Erdtree",
+  "wikidata": {
+   "id": "Q64826862",
+   "page": "Elden Ring"
+  }
+ },
+ {
+  "id": "elden-ring-shadow-of-the-erdtree",
+  "title": "Elden Ring: Shadow of the Erdtree",
+  "genre": "rpg",
+  "note": "A standalone-sized expansion that drops you into the Land of Shadow, a sealed-off realm layered with legacy dungeons and some of FromSoftware's hardest bosses. The tone stays dark-fantasy and cryptic, with painterly ruined landscapes. Expect 30 or more hours if you explore; suits players who finished Elden Ring and want more of its exacting, self-directed combat.",
+  "wikidata": {
+   "id": "Q116952973",
+   "page": "Elden Ring Shadow of the Erdtree"
+  },
+  "steam": {
+   "id": 2778580,
+   "name": "Elden Ring: Shadow of the Erdtree"
+  }
+ },
+ {
+  "id": "portal",
+  "title": "Portal",
+  "genre": "platform",
+  "note": "The 2007 original: a first-person puzzle game of momentum, portals, and one sarcastic AI, ending far too soon in the best way. Clean test-chamber minimalism with dark comedy underneath. About 3 hours; suits players who want a perfect, tightly designed short game and the setup for Portal 2.",
+  "setup": "PC Native (Co-op included)",
+  "wikidata": {
+   "id": "Q274897",
+   "page": "Portal (video game)"
+  }
+ },
+ {
+  "id": "portal-2",
+  "title": "Portal 2",
+  "genre": "platform",
+  "note": "A first-person puzzle game built on momentum, portals, and later gels and light bridges, staged in the decaying Aperture Science facility. The writing is dry, machine-deadpan comedy rather than horror. The puzzle arc runs about 8 to 12 hours, with a separate co-op campaign; suits players who like clever spatial puzzles and sharp, understated humor.",
+  "wikidata": {
+   "id": "Q279446",
+   "page": "Portal 2"
+  },
+  "steam": {
+   "id": 620,
+   "name": "Portal 2"
+  }
+ },
+ {
+  "id": "the-witness",
+  "title": "The Witness",
+  "genre": "platform",
+  "note": "A first-person puzzle island covered in hundreds of line-drawing mazes that quietly teach you their own language. No text, no tutorial, just bright sun-washed island scenery and rule discovery. Full completion takes 20 to 40 hours; suits self-directed thinkers who want puzzles about perception rather than plot.",
+  "wikidata": {
+   "id": "Q1711359",
+   "page": "The Witness (2016 video game)"
+  }
+ },
+ {
+  "id": "outer-wilds",
+  "title": "Outer Wilds",
+  "genre": "platform",
+  "note": "A space-exploration mystery on a 22-minute time loop: fly your rickety ship between alien planets, piece together archaeological clues, and watch a solar system change in real time. Hand-painted planets, banjo folk music, and genuine wonder. About 15 to 25 hours, where knowledge is the only progression; suits curious players, not completionists.",
+  "wikidata": {
+   "id": "Q19631660",
+   "page": "Outer Wilds"
+  }
+ },
+ {
+  "id": "dishonored",
+  "title": "Dishonored",
+  "genre": "fps",
+  "note": "An immersive sim of supernatural assassination in a plague-stricken whaling city: teleport past guards, possess fish, or go loud, with the world's tone shifting to match your violence. Peeling-paint industrial Victorian art. About 12 to 15 hours; suits players who replay levels to find cleaner, stranger routes.",
+  "setup": "Definitive Edition (D1)",
+  "wikidata": {
+   "id": "Q323264",
+   "page": "Dishonored"
+  }
+ },
+ {
+  "id": "dishonored-2",
+  "title": "Dishonored 2",
+  "genre": "fps",
+  "note": "An immersive-sim sequel where each mission is a hand-built diorama of guard routes, locked windows, and alternative paths. You play a supernatural assassin with teleport, possession, and time-stop powers, or none at all. Steampunk Mediterranean architecture replaces the first game's London gloom. About 12 to 18 hours; suits players who enjoy replaying levels to try a cleaner, quieter route.",
+  "wikidata": {
+   "id": "Q20095751",
+   "page": "Dishonored 2"
+  },
+  "steam": {
+   "id": 403640,
+   "name": "Dishonored 2"
+  }
+ },
+ {
+  "id": "stardew",
+  "title": "Stardew Valley",
+  "genre": "classics",
+  "note": "A farming life-sim: inherit a run-down plot, grow crops, raise animals, mine, fish, and befriend a valley of neighbors. Cozy pixel art with seasons that repaint the whole palette. There is no ending; the first year alone is 30-plus hours; suits players who want gentle, self-set goals and long comfortable routines.",
+  "setup": "PC Native v1.6+",
+  "wikidata": {
+   "id": "Q23013817",
+   "page": "Stardew Valley"
+  }
+ },
+ {
+  "id": "half-life-2",
+  "title": "Half-Life 2",
+  "genre": "fps",
+  "note": "The 2004 landmark: Gordon Freeman wakes in City 17 and fights an occupying interdimensional empire with a gravity gun, vehicles, and physics-driven combat, all without a single cutscene. Fog-grey dystopia with uncanny, quiet confidence. About 15 hours; suits players who want pacing and craft that still set the standard.",
+  "setup": "Steam 20th Anniversary Update",
+  "wikidata": {
+   "id": "Q193581",
+   "page": "Half-Life 2"
+  }
+ },
+ {
+  "id": "half-life-2-episode-one",
+  "title": "Half-Life 2: Episode One",
+  "genre": "fps",
+  "note": "A shorter campaign that follows Half-Life 2 directly, pairing you with Alyx through a collapsing City 17 while the gravity gun and close-quarters combat carry the pacing. Art direction leans on dim, ash-lit interiors and orange emergency light. Roughly 4 to 6 hours; suits players continuing the series who want tight, guided set-pieces rather than open exploration.",
+  "wikidata": {
+   "id": "Q18951",
+   "page": "Half-Life 2: Episode One"
+  },
+  "steam": {
+   "id": 380,
+   "name": "Half-Life 2: Episode One"
+  }
+ },
+ {
+  "id": "half-life-2-episode-two",
+  "title": "Half-Life 2: Episode Two",
+  "genre": "fps",
+  "note": "The widest Half-Life 2 episode: countryside driving, forest ambushes, and a long final defense sequence, with the series' physical, environmental combat style intact. Bright rural daylight contrasts the city chapters. Around 5 to 7 hours; suits players already invested in the story and in Valve's measured, no-cutscene shooting.",
+  "wikidata": {
+   "id": "Q553308",
+   "page": "Half-Life 2: Episode Two"
+  },
+  "steam": {
+   "id": 420,
+   "name": "Half-Life 2: Episode Two"
+  }
+ },
+ {
+  "id": "doom",
+  "title": "Doom (1993)",
+  "genre": "fps",
+  "note": "The 1993 foundation of the genre: a space marine tears through Phobos's bases and hell with a shotgun, chain-gun, and rockets across labyrinthine levels dense with secrets. Sprite art that still crackles with energy. About 6 to 8 hours; suits players who want speed, map knowledge, and shooter history at full volume.",
+  "setup": "For the original campaigns, compare the official re-release with GZDoom.",
+  "wikidata": {
+   "id": "Q189784",
+   "page": "Doom (1993 video game)"
+  }
+ },
+ {
+  "id": "doom-ii",
+  "title": "Doom II",
+  "genre": "fps",
+  "note": "The 1994 sequel that keeps the run-and-gun loop of maze-like levels, key hunts, and monster ambushes, adding the super shotgun and new demons. Sprited, gaudy hellscapes and industrial bases at a breakneck pace. A campaign of about 8 to 10 hours with heavy secrets; suits players who want pure, fast shooter fundamentals without narrative interruptions.",
+  "wikidata": {
+   "id": "Q755186",
+   "page": "Doom II"
+  },
+  "steam": {
+   "id": 2300,
+   "name": "Doom II"
+  }
+ },
+ {
+  "id": "quake",
+  "title": "Quake",
+  "genre": "fps",
+  "note": "The 1996 shooter that took the genre into true 3D: rocket jumps, gothic-industrial dimension-hopping levels, and enemies swarming in 360 degrees. Brown metal corridors, grungy textures, and ambient industrial dread. The campaign is about 6 to 8 hours; suits players who want fast movement physics and shooter history that still plays well.",
+  "setup": "Quakespasm / Nightdive Remaster",
+  "wikidata": {
+   "id": "Q217423",
+   "page": "Quake (video game)"
+  }
+ },
+ {
+  "id": "bioshock",
+  "title": "BioShock",
+  "genre": "fps",
+  "note": "A narrative first-person shooter in a sunken 1940s utopia gone wrong, combining plasmid superpowers with old-timey firearms in an art-deco underwater city. Atmosphere and ideology do the heavy lifting. About 12 hours; suits players who want story-rich shooters with a strong sense of place and moldable combat builds.",
+  "setup": "BioShock Remastered",
+  "wikidata": {
+   "id": "Q57270",
+   "page": "BioShock"
+  }
+ },
+ {
+  "id": "deus-ex",
+  "title": "Deus Ex",
+  "genre": "fps",
+  "note": "A 2000 immersive sim about a counterterrorist agent in a conspiracy-soaked near future: every mission has a stealth, combat, or dialogue route, and your augmentations decide which. Moody cyberpunk city blocks and club interiors. Around 25 to 30 hours; suits players who love choice-driven level design and can look past dated visuals.",
+  "setup": "Kentie Launcher / GMDX",
+  "wikidata": {
+   "id": "Q644793",
+   "page": "Deus Ex (video game)"
+  },
+  "steam": {
+   "id": 6910,
+   "name": "Deus Ex: Game of the Year Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "system-shock-2",
+  "title": "System Shock 2",
+  "genre": "fps",
+  "note": "A 1999 sci-fi horror RPG-shooter aboard a derelict starship, blending sparse ammo, character upgrades, hacking, and one of gaming's great villain voices. Claustrophobic metal corridors, body horror, and quiet. About 15 to 20 hours; suits players who like RPG systems in their horror and don't mind retro presentation.",
+  "setup": "Nightdive Remaster / Patches",
+  "wikidata": {
+   "id": "Q1371495",
+   "page": "System Shock 2"
+  },
+  "steam": {
+   "id": 238210,
+   "name": "System Shock® 2 (1999)"
+  }
+ },
+ {
+  "id": "doom-eternal",
+  "title": "Doom Eternal",
+  "genre": "fps",
+  "note": "An arena-combat sequel that turns demon killing into a resource loop: chainsaw for ammo, glory kills for health, flame for armor, all while moving constantly. Loud metal-hell spectacle with intricate, readable level design. About 20 hours; suits players who want pressure, rhythm, and mastery rather than horror.",
+  "setup": "PC Native + Ancient Gods DLC",
+  "wikidata": {
+   "id": "Q55662649",
+   "page": "Doom Eternal"
+  }
+ },
+ {
+  "id": "prey-2017",
+  "title": "Prey",
+  "genre": "fps",
+  "note": "An immersive sim aboard a space station overrun by shapeshifting aliens: improvise tools, hack, sneak, or fight, and rebuild the station your way. Clean retro-futurist art with a cold, nervous tone. 20 to 30 hours; suits players who like systemic levels that reward curiosity and punish assumptions.",
+  "setup": "PC Native + Mooncrash DLC",
+  "wikidata": {
+   "id": "Q4047343",
+   "page": "Prey (2017 video game)"
+  },
+  "steam": {
+   "id": 480490,
+   "name": "Prey"
+  }
+ },
+ {
+  "id": "bg2",
+  "title": "Baldur's Gate II: Shadows of Amn",
+  "genre": "rpg",
+  "note": "The 2000 AD&D epic: build a party, wander the city of Athkatla and its countryside, and dig into one of the genre's richest webs of quests, companions, and mage-hunting intrigue. Isometric painted art and real tactical depth. 60-plus hours; suits players who want classic Infinity-Engine role-playing at full scale.",
+  "setup": "Enhanced Edition",
+  "wikidata": {
+   "id": "Q804859",
+   "page": "Baldur's Gate II: Shadows of Amn"
+  }
+ },
+ {
+  "id": "baldurs-gate-ii-throne-of-bhaal",
+  "title": "Baldur's Gate II: Throne of Bhaal",
+  "genre": "rpg",
+  "note": "The high-level expansion that concludes the Bhaalspawn saga, sending your party through a realm of god-touched strongholds and ending in one of the era's most demanding boss fights. Its art is classic isometric Infinity Engine painting. About 20 to 30 hours; suits players who finished Shadows of Amn and want the payoff for a fully developed party.",
+  "wikidata": {
+   "id": "Q2880740",
+   "page": "Baldur's Gate II: Throne of Bhaal"
+  }
+ },
+ {
+  "id": "planescape",
+  "title": "Planescape: Torment",
+  "genre": "rpg",
+  "note": "A 1999 isometric RPG where you play an amnesiac immortal in a planar city of factions, fiends, and philosophers. Dialogue is the main weapon; the setting is the strangest in the genre. Rich painted backgrounds and enormous amounts of text. About 40 to 60 hours; suits readers who want ideas over mechanics.",
+  "setup": "Enhanced Edition",
+  "wikidata": {
+   "id": "Q847638",
+   "page": "Planescape: Torment"
+  }
+ },
+ {
+  "id": "mass-effect",
+  "title": "Mass Effect",
+  "genre": "rpg",
+  "note": "A sci-fi trilogy in one package: command a starship, build a crew, and carry your choices across three cinematic third-person shooter campaigns. Sweeping space-opera art and strong companion writing. Around 60 to 80 hours for the arc; suits players who want character-driven decisions with long-term consequences.",
+  "setup": "Legendary Edition (ME1-3)",
+  "wikidata": {
+   "id": "Q101246186",
+   "page": "Mass Effect Legendary Edition"
+  }
+ },
+ {
+  "id": "mass-effect-2",
+  "title": "Mass Effect 2",
+  "genre": "rpg",
+  "note": "The middle chapter of the trilogy: recruit and earn the loyalty of a dozen specialists for a suicide mission, with dialogue-driven missions and a carry-over save system. Slicker, cover-based third-person combat than the first game, in polished space-opera art. About 30 hours; suits players continuing from Mass Effect who want crew drama and choices that persist into the finale.",
+  "wikidata": {
+   "id": "Q725057",
+   "page": "Mass Effect 2"
+  },
+  "steam": {
+   "id": 24980,
+   "name": "Mass Effect 2"
+  }
+ },
+ {
+  "id": "mass-effect-3",
+  "title": "Mass Effect 3",
+  "genre": "rpg",
+  "note": "The trilogy's war-for-the-galaxy finale: your resources, allies, and past decisions shape how the fight unfolds across a ticking campaign. War-table missions, tighter combat, and a somber tone. About 30 hours plus multiplayer-free DLC; suits players finishing the series who want their whole story honored.",
+  "wikidata": {
+   "id": "Q753511",
+   "page": "Mass Effect 3"
+  }
+ },
+ {
+  "id": "dao",
+  "title": "Dragon Age: Origins",
+  "genre": "rpg",
+  "note": "A dark-fantasy tactical RPG where you gather an army against an apocalyptic plague of corruption. Party-based real-time-with-pause combat, origin stories that change the opening, and grounded, grim art. 60 to 80 hours; suits players who want classic choice-and-companions role play with tactical depth.",
+  "setup": "Ultimate Edition + 4GB Patch",
+  "wikidata": {
+   "id": "Q735926",
+   "page": "Dragon Age: Origins"
+  },
+  "steam": {
+   "id": 47810,
+   "name": "Dragon Age: Origins - Ultimate Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "witcher-3",
+  "title": "The Witcher 3: Wild Hunt (Complete Edition)",
+  "genre": "rpg",
+  "note": "A story-driven open-world RPG about a monster hunter for hire, following a personal story through war-torn villages, bogs, and cities. Muted, painterly fantasy art and exceptional side-quest writing. The campaign is 50-plus hours; suits players who want mature storytelling and meaningful choices more than loot chasing.",
+  "setup": "Complete Edition (HoS + B&W)",
+  "wikidata": {
+   "id": "Q4267401",
+   "page": "The Witcher 3: Wild Hunt"
+  }
+ },
+ {
+  "id": "dark-souls",
+  "title": "Dark Souls: Remastered",
+  "genre": "rpg",
+  "note": "A third-person action RPG in a decaying medieval world: learn enemy patterns, manage stamina, and find shortcuts through interconnected ruins. Oppressive beauty, minimal direction, deliberate combat. First playthroughs run 40 to 60 hours; suits patient players who want challenge earned through knowledge.",
+  "setup": "Remastered Edition",
+  "wikidata": {
+   "id": "Q55728812",
+   "label": "Dark Souls: Remastered"
+  },
+  "steam": {
+   "id": 570940,
+   "name": "DARK SOULS: REMASTERED",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "dark-souls-3",
+  "title": "Dark Souls III",
+  "genre": "rpg",
+  "note": "The faster, more gothic entry in the Souls series: sweeping cathedral set-pieces, aggressive enemies, and polished, weighty combat. Ash-choked, apocalyptic art direction. About 35 to 50 hours; suits players who want the series' most approachable entry without losing its difficulty or atmosphere.",
+  "setup": "The Fire Fades / Deluxe",
+  "wikidata": {
+   "id": "Q20112508",
+   "page": "Dark Souls III"
+  }
+ },
+ {
+  "id": "sekiro",
+  "title": "Sekiro: Shadows Die Twice",
+  "genre": "rpg",
+  "note": "An action game about a shinobi in a mythologized Sengoku Japan, built around deflecting attacks in rhythm rather than dodging or leveling up. Steep-roofed Japanese castles and autumn foliage, gorgeous and spare. About 30 to 40 hours; suits players who want to master one precise swordplay system.",
+  "setup": "GOTY Edition",
+  "wikidata": {
+   "id": "Q54906424",
+   "page": "Sekiro: Shadows Die Twice"
+  },
+  "steam": {
+   "id": 814380,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "new-vegas",
+  "title": "Fallout: New Vegas Ultimate",
+  "genre": "rpg",
+  "note": "An open-world post-apocalyptic RPG of factions, gambling, and wry humor in a Mojave wasteland, where reputation and speech checks shape which ending you earn. Sun-bleached desert art with retro-futurist kitsch. 60-plus hours with expansions; suits players who want reactive writing and build freedom above graphics.",
+  "setup": "Check the edition and the Viva New Vegas guide before installing community patches.",
+  "wikidata": {
+   "id": "Q753749",
+   "page": "Fallout: New Vegas"
+  },
+  "steam": {
+   "id": 22380,
+   "name": "Fallout: New Vegas",
+   "scope": true
+  }
+ },
+ {
+  "id": "morrowind",
+  "title": "The Elder Scrolls III: Morrowind",
+  "genre": "rpg",
+  "note": "An alien, strange open-world RPG on a volcanic island of giant mushrooms, dust storms, and feuding great houses. No quest markers: directions come from dialogue and landmarks. Early-2000s 3D with strong art direction. 50-plus hours; suits players who want genuine strangeness and self-directed exploration.",
+  "setup": "OpenMW is an alternative engine. It requires the original game data.",
+  "wikidata": {
+   "id": "Q718448",
+   "page": "The Elder Scrolls III: Morrowind"
+  },
+  "steam": {
+   "id": 22320,
+   "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "oblivion",
+  "title": "The Elder Scrolls IV: Oblivion",
+  "genre": "rpg",
+  "note": "A classic open-world fantasy RPG of guilds, daedric quests, and bustling NPC schedules across rolling green countryside. Warm golden-hour art and confident, occasionally odd voice acting. 40-plus hours; suits players who want a friendly, quest-rich fantasy world with real dungeon variety.",
+  "setup": "GOTY Deluxe + Shivering Isles",
+  "wikidata": {
+   "id": "Q49607",
+   "page": "The Elder Scrolls IV: Oblivion"
+  },
+  "steam": {
+   "id": 22330,
+   "name": "The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)",
+   "scope": true
+  }
+ },
+ {
+  "id": "skyrim",
+  "title": "The Elder Scrolls V: Skyrim",
+  "genre": "rpg",
+  "note": "The definitive open-world fantasy sandbox: dragons, shouts, guilds, and a mountain province you can wander for a hundred hours. Nordic monumental art and an ambient orchestral score. Dozens of hours to see everything once; suits players who want freedom, mods, and a world that keeps offering one more ruin.",
+  "setup": "Special / Anniversary Edition",
+  "wikidata": {
+   "id": "Q323862",
+   "page": "The Elder Scrolls V: Skyrim"
+  }
+ },
+ {
+  "id": "cyberpunk",
+  "title": "Cyberpunk 2077",
+  "genre": "rpg",
+  "note": "An open-world first-person RPG in Night City: mercenary work, cyberware builds, hacking, and one unstable piece of technology driving a personal countdown. Neon-dense vertical art direction and strong character writing. 40-plus hours; suits players who want a big, moody sci-fi city with flexible play styles.",
+  "setup": "Ultimate Edition (2.0+)",
+  "wikidata": {
+   "id": "Q3182559",
+   "page": "Cyberpunk 2077"
+  }
+ },
+ {
+  "id": "cyberpunk-2077-phantom-liberty",
+  "title": "Cyberpunk 2077: Phantom Liberty",
+  "genre": "rpg",
+  "note": "A spy-thriller expansion set in a lawless militarized district, where you work between a rogue agent and a paranoid president. The tone is tense, paranoid, and more linear than the base game, with dense, neon-crowded district design. Roughly 15 to 20 hours; suits players who liked the base game's writing and want its strongest, most branching story content.",
+  "wikidata": {
+   "id": "Q113826614",
+   "page": "Cyberpunk 2077: Phantom Liberty"
+  },
+  "steam": {
+   "id": 2138330,
+   "name": "Cyberpunk 2077: Phantom Liberty"
+  }
+ },
+ {
+  "id": "dos2",
+  "title": "Divinity: Original Sin 2",
+  "genre": "rpg",
+  "note": "A turn-based fantasy RPG famous for its systemic combat: surfaces, weather, barrels, teleportation, and creative cruelty all interact. Rich painterly art and co-op for four. 60 to 100 hours; suits players who want tactical experimentation and reactive party storytelling.",
+  "setup": "Definitive Edition",
+  "wikidata": {
+   "id": "Q20899735",
+   "page": "Divinity: Original Sin II"
+  },
+  "steam": {
+   "id": 435150,
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "wrath",
+  "title": "Pathfinder: Wrath of the Righteous",
+  "genre": "rpg",
+  "note": "A massive Pathfinder-rules CRPG where you command a crusade and can become an angel, demon, lich, or worse, changing your powers and the story's texture. Detailed isometric art, dense systems. 80-plus hours; suits players who want deep character building and mythic scope.",
+  "setup": "Enhanced / GOTY Edition",
+  "wikidata": {
+   "id": "Q106795987",
+   "page": "Pathfinder: Wrath of the Righteous"
+  },
+  "steam": {
+   "id": 1184370,
+   "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "starcraft",
+  "title": "StarCraft",
+  "genre": "strategy",
+  "note": "The 1998 RTS classic: three genuinely different factions, an interwoven sci-fi war story, and mission design that made every unit feel precious. Dark military space opera in crisp sprite art. About 25 hours; suits players who want the foundation of competitive RTS and a demanding, varied campaign.",
+  "setup": "StarCraft: Remastered",
+  "wikidata": {
+   "id": "Q165929",
+   "page": "StarCraft (video game)"
+  }
+ },
+ {
+  "id": "starcraft-brood-war",
+  "title": "StarCraft: Brood War",
+  "genre": "strategy",
+  "note": "The expansion that completed StarCraft's three-campaign story and defined professional competitive play for two decades. Mission design is puzzle-like and often asymmetric, and the campaign asks you to survive with limited forces. Dark military sci-fi with sprite art that still reads clearly. About 25 to 35 hours; suits players who like harsh, unforgiving real-time strategy campaigns.",
+  "wikidata": {
+   "id": "Q840409",
+   "page": "StarCraft: Brood War"
+  }
+ },
+ {
+  "id": "warcraft-3",
+  "title": "Warcraft III: Reign of Chaos",
+  "genre": "strategy",
+  "note": "The 2002 fantasy RTS that fused base-building with hero units, items, and leveling across four factions' campaigns. Colorful low-poly art that inspired a generation of mods, including a genre-defining one. About 25 hours; suits players who want character-led strategy storytelling.",
+  "setup": "Classic 1.27 / Custom Maps",
+  "wikidata": {
+   "id": "Q207948",
+   "page": "Warcraft III: Reign of Chaos"
+  }
+ },
+ {
+  "id": "warcraft-iii-the-frozen-throne",
+  "title": "Warcraft III: The Frozen Throne",
+  "genre": "strategy",
+  "note": "The expansion to Warcraft III, continuing each faction's story with new heroes, items, and unit upgrades while keeping the mix of base-building, small squads, and hero levels. Its art is colorful low-poly fantasy that inspired a generation of mods. Around 25 hours of campaign; suits players who enjoy character-driven RTS storytelling over pure competitive balance.",
+  "wikidata": {
+   "id": "Q741244",
+   "page": "Warcraft III: The Frozen Throne"
+  }
+ },
+ {
+  "id": "aoe2",
+  "title": "Age of Empires II: Definitive Edition",
+  "genre": "strategy",
+  "note": "The definitive version of the classic historical RTS: gather, advance through ages, and field armies from stone to imperial times, online or against AI. Clean, readable unit art remastered in high definition. Matches run 1 to 2 hours; suits players who want deep, fair real-time strategy with decades of polish.",
+  "setup": "Definitive Edition",
+  "wikidata": {
+   "id": "Q63463133",
+   "page": "Age of Empires II: Definitive Edition"
+  },
+  "steam": {
+   "id": 813780,
+   "name": "Age of Empires II: Definitive Edition"
+  }
+ },
+ {
+  "id": "civ",
+  "title": "Sid Meier's Civilization V",
+  "genre": "strategy",
+  "note": "The 2010 4X that moved the series onto hexes with one-unit-per-tile combat: expand, research, diplomacy, and five victory routes in a clean, readable board-game presentation. Sessions run 6 to 12 hours; suits players who want the series' most balanced, tactically honest entry.",
+  "setup": "Complete / Anthology",
+  "wikidata": {
+   "id": "Q2385",
+   "page": "Civilization V"
+  }
+ },
+ {
+  "id": "civilization-vi",
+  "title": "Sid Meier's Civilization VI",
+  "genre": "strategy",
+  "note": "A turn-based 4X where you grow cities across separate districts, chase science, culture, religion, or domination victories, and negotiate with leaders who have agendas. Its bright, board-game-inspired art style makes systems legible at a glance. One campaign runs 8 to 15 hours; suits players who like planning several moves ahead and one-more-turn pacing.",
+  "wikidata": {
+   "id": "Q24050047",
+   "page": "Civilization VI"
+  },
+  "steam": {
+   "id": 289070,
+   "name": "Sid Meier's Civilization VI"
+  }
+ },
+ {
+  "id": "xcom2",
+  "title": "XCOM 2",
+  "genre": "strategy",
+  "note": "A turn-based tactics campaign of guerrilla resistance against an occupying alien regime: timed missions, permanent soldier deaths, and brutal, fair odds. Comic-book-toned presentation with real tension. 40-plus hours; suits players who want stakes in every firefight.",
+  "setup": "War of the Chosen + AML",
+  "wikidata": {
+   "id": "Q20030150",
+   "page": "XCOM 2"
+  }
+ },
+ {
+  "id": "xcom-2-war-of-the-chosen",
+  "title": "XCOM 2: War of the Chosen",
+  "genre": "strategy",
+  "note": "The definitive version of XCOM 2's turn-based guerrilla campaign, adding three recurring enemy bosses, rebel factions with their own soldiers, and deeper soldier bonds. Its comic-book-toned art and permanent-death stakes make every careless move sting. A full campaign takes 40 to 60 hours; suits players who want tactical depth and long-term consequences from their mistakes.",
+  "wikidata": {
+   "id": "Q39052928",
+   "page": "XCOM 2: War of the Chosen"
+  },
+  "steam": {
+   "id": 593380,
+   "name": "XCOM 2: War of the Chosen"
+  }
+ },
+ {
+  "id": "tw-warhammer",
+  "title": "Total War: Warhammer III",
+  "genre": "strategy",
+  "note": "A fantasy total-war sandbox of enormous armies, monsters, dragons, and magic, where each legendary lord plays differently across a sprawling campaign map. Spectacular battle presentation. Campaigns run 30-plus hours; suits players who want spectacle battles and faction variety over balanced simplicity.",
+  "setup": "Immortal Empires Campaign",
+  "wikidata": {
+   "id": "Q105427208",
+   "page": "Total War: Warhammer III"
+  }
+ },
+ {
+  "id": "tw-warhammer-2",
+  "title": "Total War: Warhammer II",
+  "genre": "strategy",
+  "note": "The second Total War: Warhammer, adding ritual endgames and a Vortex campaign with factions from lizardmen to dark elves over an intricately painted New World map. Same huge real-time battles with distinct faction mechanics. 30-plus-hour campaigns; suits players who want the series' most varied roster alongside the first game's maps.",
+  "setup": "PC native; Mortal Empires requires the first game",
+  "wikidata": {
+   "id": "Q29061507",
+   "page": "Total War: Warhammer II"
+  }
+ },
+ {
+  "id": "coh",
+  "title": "Company of Heroes",
+  "genre": "strategy",
+  "note": "A WWII RTS about squads, cover, and territory rather than base-rush spam: small-unit tactics matter, and every captured point costs something. War-documentary presentation and dynamic destruction. Campaign about 12 hours, skirmishes endless; suits players who want tactical, cinematic real-time battles.",
+  "setup": "Complete Pack",
+  "wikidata": {
+   "id": "Q500851",
+   "page": "Company of Heroes (video game)"
+  }
+ },
+ {
+  "id": "coh-2",
+  "title": "Company of Heroes 2",
+  "genre": "strategy",
+  "note": "The Eastern Front sequel: colder maps, deeper supply lines, fuel drains, and harsher battlefield management. Muted winter-and-mud art with strong unit voice work. A similar-length campaign plus robust multiplayer; suits players who found the first game too gentle and want grittier tactical pressure.",
+  "setup": "PC native",
+  "wikidata": {
+   "id": "Q2096469",
+   "page": "Company of Heroes 2"
+  }
+ },
+ {
+  "id": "coh-3",
+  "title": "Company of Heroes 3",
+  "genre": "strategy",
+  "note": "Company of Heroes in the Italian campaign, adding a turn-based strategic layer above the real-time battles and flexible Battlegroup loadouts. Sun-bleached Mediterranean battlefields. Campaign and skirmish both substantial; suits players who want the series' tactics with more operational planning between fights.",
+  "setup": "PC native",
+  "wikidata": {
+   "id": "Q107518015",
+   "page": "Company of Heroes 3"
+  }
+ },
+ {
+  "id": "zelda-lttp",
+  "title": "The Legend of Zelda: A Link to the Past",
+  "genre": "platform",
+  "note": "The SNES blueprint for adventure games: a light-and-dark world split, dungeons full of keys and gadgets, and clean sprite art that still reads perfectly. Bright, fairy-tale tone. About 10 to 15 hours; suits players who want the original open-ended action-adventure structure in its purest form.",
+  "setup": "RetroArch (bsnes / Snes9x)",
+  "wikidata": {
+   "id": "Q370055",
+   "page": "The Legend of Zelda: A Link to the Past"
+  }
+ },
+ {
+  "id": "zelda-oot",
+  "title": "The Legend of Zelda: Ocarina of Time",
+  "genre": "platform",
+  "note": "The 3D adventure that defined the genre: dungeon gadgets, horseback travel, ocarina time-travel puzzles, and a gentle coming-of-age arc. Blocky but atmospheric 64-era art. About 20 to 25 hours; suits players who want foundational adventure-game design and don't mind dated visuals.",
+  "setup": "Ship of Harkinian PC / Dolphin",
+  "wikidata": {
+   "id": "Q213911",
+   "page": "The Legend of Zelda: Ocarina of Time"
+  }
+ },
+ {
+  "id": "super-metroid",
+  "title": "Super Metroid",
+  "genre": "platform",
+  "note": "The definitive atmospheric exploration game: a lonely bounty hunter descends through an alien planet's caves, earning jumps, bombs, and wall-jumps that change how you move through it. Eerie ambient synth and biomechanical pixel art. About 8 to 12 hours; suits players who love moody exploration and sequence-breaking.",
+  "setup": "RetroArch (bsnes)",
+  "wikidata": {
+   "id": "Q1194825",
+   "page": "Super Metroid"
+  }
+ },
+ {
+  "id": "sotn",
+  "title": "Castlevania: Symphony of the Night",
+  "genre": "platform",
+  "note": "The 1997 castle-crawling RPG that invented the modern Metroidvania: alchemical backdrops, baroque gothic pixel art, and an ability-chasing structure with a famous inverted twist. Elegant, melancholy, and full of secrets. About 10 hours to finish, longer to full map completion; suits players who want exploration, RPG numbers, and stylish old-school atmosphere.",
+  "setup": "DuckStation (PS1) / Requiem",
+  "wikidata": {
+   "id": "Q2007022",
+   "page": "Castlevania: Symphony of the Night"
+  }
+ },
+ {
+  "id": "super-mario-world",
+  "title": "Super Mario World",
+  "genre": "platform",
+  "note": "SNES-era side-scrolling platforming with the cape feather, Yoshi, and a branching world map full of secret exits. The tone is bright and playful, the sprite art is Nintendo at its cleanest. A casual run is 8 to 10 hours, far more to find everything; suits players who want relaxed, expressive platforming with real depth hidden in its map.",
+  "wikidata": {
+   "id": "Q853143",
+   "page": "Super Mario World"
+  }
+ },
+ {
+  "id": "super-mario-64",
+  "title": "Super Mario 64",
+  "genre": "platform",
+  "note": "The 1996 blueprint for 3D movement games: a castle hub opening into self-contained painted worlds built around running, jumping, and diving with momentum. Cheerful, toy-like low-poly art. Collecting the main set of stars takes 10 to 15 hours; suits players curious about where modern 3D platforming started, or who simply want expressive movement to master.",
+  "wikidata": {
+   "id": "Q216995",
+   "page": "Super Mario 64"
+  }
+ },
+ {
+  "id": "super-mario-odyssey",
+  "title": "Super Mario Odyssey",
+  "genre": "platform",
+  "note": "A globe-trotting 3D Mario where his hat lets you possess enemies and objects, turning almost anything into a movement tool. Dense sandbox kingdoms reward curiosity over linear difficulty, with bright, polished cartoon art. The main story is about 12 to 15 hours, with hundreds of moons afterward; suits players who want joyful exploration and movement tricks at their own pace.",
+  "wikidata": {
+   "id": "Q28234671",
+   "page": "Super Mario Odyssey"
+  }
+ },
+ {
+  "id": "gta-sa",
+  "title": "Grand Theft Auto: San Andreas",
+  "genre": "openworld",
+  "note": "A 90s West Coast open world of gang stories, rural backroads, and absurd side activities, from drive-bys to jets and cheat-code chaos. Sun-bleached early-2000s art with an era-perfect radio. The story runs 25-plus hours; suits players who want an enormous toy-box of period crime fantasy.",
+  "setup": "Original PC v1.0 + SilentPatch",
+  "wikidata": {
+   "id": "Q83265",
+   "page": "Grand Theft Auto: San Andreas"
+  }
+ },
+ {
+  "id": "gta-v",
+  "title": "Grand Theft Auto V",
+  "genre": "openworld",
+  "note": "Three criminals, one Los Santos, and heist missions staged like action cinema, inside a huge satire of modern California. Polished, dense, movie-lit open world. Story mode about 30 hours; suits players who want big-budget crime storytelling plus an enormous sandbox to goof around in.",
+  "setup": "PC Enhanced",
+  "wikidata": {
+   "id": "Q17452",
+   "page": "Grand Theft Auto V"
+  },
+  "steam": {
+   "id": 271590,
+   "name": "Grand Theft Auto V Legacy",
+   "scope": true
+  }
+ },
+ {
+  "id": "rdr2",
+  "title": "Red Dead Redemption 2",
+  "genre": "openworld",
+  "note": "A slow, novelistic outlaw epic across the fading American frontier: camp life, long rides, and astonishingly detailed wilderness. Painterly, film-like art direction and a deliberate pace. 50-plus hours for the story; suits players who want immersion and character over constant action.",
+  "setup": "PC Native",
+  "wikidata": {
+   "id": "Q27438121",
+   "page": "Red Dead Redemption 2"
+  }
+ },
+ {
+  "id": "mgs1",
+  "title": "Metal Gear Solid",
+  "genre": "openworld",
+  "note": "The 1998 stealth classic: a lone operative sneaks into an Alaskan nuclear weapons facility, with boss duels, Codec conversations, and theatrical twists. Pioneering cinematic camera and moody industrial art. About 12 to 15 hours; suits players who want genre-defining stealth and self-aware spy melodrama.",
+  "setup": "DuckStation (PS1) / Master Col.",
+  "wikidata": {
+   "id": "Q6582527",
+   "page": "Metal Gear Solid (video game)"
+  }
+ },
+ {
+  "id": "mgs3",
+  "title": "Metal Gear Solid 3",
+  "genre": "openworld",
+  "note": "A 1960s jungle-set stealth prequel: camouflage, survival food, and the series' best boss fights, staged in humid Cold War wilderness. Lush green cinematic direction. About 15 hours; suits players who want stealth with espionage-romance storytelling and charming retro controls.",
+  "setup": "PCSX2 / Master Collection",
+  "wikidata": {
+   "id": "Q247935",
+   "page": "Metal Gear Solid 3: Snake Eater"
+  },
+  "steam": {
+   "id": 2131650,
+   "name": "METAL GEAR SOLID 3: Snake Eater - Master Collection Version",
+   "scope": true
+  }
+ },
+ {
+  "id": "botw",
+  "title": "The Legend of Zelda: Breath of the Wild",
+  "genre": "openworld",
+  "note": "An open-air reinvention of Zelda: climb anything, cook anything, and solve shrines with physics and chemistry rather than scripted solutions. Watercolor vistas and quiet piano. 50-plus hours; suits players who want curiosity-driven exploration with emergent systems.",
+  "setup": "Cemu (Wii U) / Switch",
+  "wikidata": {
+   "id": "Q17185964",
+   "page": "The Legend of Zelda: Breath of the Wild"
+  }
+ },
+ {
+  "id": "sh2",
+  "title": "Silent Hill 2",
+  "genre": "horror",
+  "note": "A psychological horror classic: a widower follows a letter from his dead wife into a fog-bound town, and the town answers. Radio static, rust-and-fog art direction, and one of the medium's best scores. The 2001 original runs 8 to 10 hours; suits players who want horror built from grief, not gore.",
+  "setup": "This entry tracks the 2001 original. The 2024 remake is a separate release.",
+  "wikidata": {
+   "id": "Q752835",
+   "page": "Silent Hill 2"
+  }
+ },
+ {
+  "id": "alien-iso",
+  "title": "Alien: Isolation",
+  "genre": "horror",
+  "note": "A survival-horror stealth game aboard a decaying space station where one unkillable alien hunts by sound and sightline. Retro-futurist, tape-deck art direction faithful to the 1979 film. 12 to 15 hours of dread; suits players who want genuine fear and patient, methodical hiding.",
+  "setup": "PC Native + Alias Isolation",
+  "wikidata": {
+   "id": "Q15613717",
+   "page": "Alien: Isolation"
+  }
+ },
+ {
+  "id": "stalker",
+  "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+  "genre": "horror",
+  "note": "A bleak open-world shooter about scavengers in the irradiated Chernobyl zone: anomalies, artifacts, bandits, and radiation economy in grey-brown decay. Janky, atmospheric, and systemic. 20-plus hours; suits players who want survival atmosphere and emergent danger over polish.",
+  "setup": "ZRP Bugfix or GAMMA Modpack",
+  "wikidata": {
+   "id": "Q215861",
+   "page": "S.T.A.L.K.E.R.: Shadow of Chernobyl"
+  }
+ },
+ {
+  "id": "stalker-cop",
+  "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+  "genre": "horror",
+  "note": "The most polished STALKER: tighter mission structure, better gunplay, and the same deadly Zone of anomalies and factions. Grey-green gloom with sudden bursts of beauty. About 15 to 20 hours; suits players who want the series' survival-shooter loop in its cleanest form.",
+  "setup": "PC original or Enhanced Edition",
+  "wikidata": {
+   "id": "Q788762",
+   "page": "S.T.A.L.K.E.R.: Call of Pripyat"
+  }
+ },
+ {
+  "id": "thief",
+  "title": "Thief: The Dark Project",
+  "genre": "classics",
+  "note": "The 1998 founding text of first-person stealth: as Garrett, a sarcastic master thief, case candlelit mansions, listen to patrol footsteps, and leave with the loot unseen. Sound and shadow are the entire system. About 12 hours; suits patient players who want tension without combat.",
+  "setup": "TFix / NewDark Engine",
+  "wikidata": {
+   "id": "Q931737",
+   "page": "Thief: The Dark Project"
+  }
+ },
+ {
+  "id": "thief-ii-the-metal-age",
+  "title": "Thief II: The Metal Age",
+  "genre": "classics",
+  "note": "A first-person stealth game about Garrett the thief casing mansions, banks, and cathedrals in a steampunk city lit by gaslight and patrolled by clockwork machines. Sound propagation and shadow are the entire rulebook, and the level design is quietly brilliant. About 15 to 20 hours; suits patient players who prefer outsmarting guards to fighting them.",
+  "wikidata": {
+   "id": "Q795365",
+   "page": "Thief II"
+  }
+ },
+ {
+  "id": "grim-fandango",
+  "title": "Grim Fandango Remastered",
+  "genre": "classics",
+  "note": "A film-noir adventure about a travel agent in the Aztec land of the dead, mixing calaca folk-art skeletons with 1940s noir dialogue. Distinctive stylized 3D, remastered with orchestral music. About 12 hours; suits players who want artistic point-and-click storytelling with genuinely funny writing.",
+  "setup": "Remastered Edition",
+  "wikidata": {
+   "id": "Q107424189",
+   "label": "Grim Fandango Remastered"
+  },
+  "steam": {
+   "id": 316790,
+   "name": "Grim Fandango Remastered",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "kotor",
+  "title": "Star Wars: Knights of the Old Republic",
+  "genre": "classics",
+  "note": "A Star Wars RPG set thousands of years before the films: build a party, sway the light or dark side, and explore planets in turn-based rounds. Clean early-2000s 3D and a beloved story arc. About 40 hours; suits players who want role-playing decisions in the Star Wars universe.",
+  "setup": "PC Native + Widescreen Fix",
+  "wikidata": {
+   "id": "Q725902",
+   "page": "Star Wars: Knights of the Old Republic (video game)"
+  }
+ },
+ {
+  "id": "final-fantasy-vi",
+  "title": "Final Fantasy VI",
+  "genre": "jrpg",
+  "note": "An ensemble turn-based RPG about a ragged resistance against an industrial empire, famous for giving all fourteen playable characters their own arc. The tone swings between whimsy and operatic tragedy, drawn in detailed pixel art. The Pixel Remaster campaign runs 30 to 40 hours; suits players who want story-rich 16-bit JRPGs without real-time pressure.",
+  "wikidata": {
+   "id": "Q535940",
+   "page": "Final Fantasy VI"
+  },
+  "steam": {
+   "id": 1171900,
+   "name": "Final Fantasy VI"
+  }
+ },
+ {
+  "id": "final-fantasy-vii",
+  "title": "Final Fantasy VII",
+  "genre": "jrpg",
+  "note": "A turn-based JRPG following a mercenary eco-terrorist group in a grungy world run by an energy corporation. Its pre-rendered backgrounds and chunky polygon characters hide one of the era's most atmospheric stories. Roughly 40 hours for the main story; suits players who want 90s JRPG spectacle, materia-driven party building, and a mood unlike anything else of its time.",
+  "wikidata": {
+   "id": "Q214232",
+   "page": "Final Fantasy VII"
+  },
+  "steam": {
+   "id": 39140,
+   "name": "Final Fantasy VII"
+  }
+ },
+ {
+  "id": "final-fantasy-ix",
+  "title": "Final Fantasy IX",
+  "genre": "jrpg",
+  "note": "A return to classic fantasy: thieves, knights, and a black mage questioning his existence, told with warm, storybook colors and detailed pre-rendered towns. Turn-based combat, ability learning from equipment, and plenty of minigames. The main story runs 35 to 45 hours; suits players who want a gentle, character-first JRPG with old-fashioned charm.",
+  "wikidata": {
+   "id": "Q474573",
+   "page": "Final Fantasy IX"
+  },
+  "steam": {
+   "id": 377840,
+   "name": "Final Fantasy IX"
+  }
+ },
+ {
+  "id": "chrono-trigger",
+  "title": "Chrono Trigger",
+  "genre": "classics",
+  "note": "The 1995 time-travel JRPG landmark: seven eras, party combinations, and battles without screen transitions, all in Toriyama's bright, clean art. Multiple endings and a generous pace. About 25 to 30 hours; suits players who want a joyful, inventive classic with modern-quality pacing.",
+  "setup": "SNES (RetroArch) / Patched Steam",
+  "wikidata": {
+   "id": "Q761815",
+   "page": "Chrono Trigger"
+  }
+ },
+ {
+  "id": "persona-4-golden",
+  "title": "Persona 4 Golden",
+  "genre": "jrpg",
+  "note": "Half small-town Japanese school-life simulator, half dungeon-crawling JRPG: you spend afternoons building friendships and evenings fighting in TV-world dungeons. The tone mixes murder-mystery unease with earnest comedy, in slick, punchy UI-driven art. Expect 70 to 100 hours; suits players who like calendar-driven role play and party building in equal measure.",
+  "wikidata": {
+   "id": "Q568609",
+   "page": "Persona 4"
+  },
+  "steam": {
+   "id": 1113000,
+   "name": "Persona 4 Golden"
+  }
+ },
+ {
+  "id": "persona-5-royal",
+  "title": "Persona 5 Royal",
+  "genre": "jrpg",
+  "note": "Phantom-thief students live a double life: Tokyo school days on one side, stylized heist dungeons torn from corrupt hearts on the other. Its red-and-black comic-panel art direction is the most striking in the series. A full calendar year takes 100-plus hours; suits players who want a long, stylish JRPG with social simulation between battles.",
+  "wikidata": {
+   "id": "Q15225985",
+   "page": "Persona 5"
+  },
+  "steam": {
+   "id": 1687950,
+   "name": "Persona 5 Royal"
+  }
+ },
+ {
+  "id": "counter-strike",
+  "title": "Counter-Strike",
+  "genre": "classics",
+  "note": "The 1999 original: round-based terrorist-versus-counter-terrorist combat where economy, positioning, and pixel-precise aim matter more than reflexes alone. Clean, utilitarian map design that became a genre. No campaign, endless matches; suits players who want the purest competitive shooter loop.",
+  "setup": "Steam; Global Offensive is a legacy version of CS2",
+  "wikidata": {
+   "id": "Q163628",
+   "page": "Counter-Strike (video game)"
+  }
+ },
+ {
+  "id": "counter-strike-2",
+  "title": "Counter-Strike 2",
+  "genre": "classics",
+  "note": "The modern, free round-based shooter where five attackers with bombs and pistols face five defenders and an economy that rewards winning without spending. Clean, readable map design and unforgiving gunplay. Matches are 30 to 45 minutes and there is no campaign; suits players who want pure competitive aim, utility use, and teamwork.",
+  "wikidata": {
+   "id": "Q111165107",
+   "page": "Counter-Strike 2"
+  },
+  "steam": {
+   "id": 730,
+   "name": "Counter-Strike 2"
+  }
+ },
+ {
+  "id": "counter-strike-source",
+  "title": "Counter-Strike: Source",
+  "genre": "classics",
+  "note": "The mid-2000s rebuild of Counter-Strike on a physics engine: the same buy-menu rounds and map knowledge, with ragdoll chaos and a huge custom-map scene. Clean, utilitarian level design. No campaign, endless matches; suits players who want classic competitive rounds with the easiest mod library in the series.",
+  "setup": "Steam native",
+  "wikidata": {
+   "id": "Q473673",
+   "page": "Counter-Strike: Source"
+  }
+ },
+ {
+  "id": "minecraft",
+  "title": "Minecraft",
+  "genre": "classics",
+  "note": "An infinite blocky sandbox: mine, craft, build, and survive night monsters, alone or with friends, in procedurally generated worlds. Iconic voxel art that players restyle endlessly. No ending, hundreds of hours easily; suits players who want creativity and mild survival pressure in one loop.",
+  "setup": "Java Edition + Sodium/Iris",
+  "wikidata": {
+   "id": "Q49740",
+   "page": "Minecraft"
+  }
+ },
+ {
+  "id": "half-life-alyx",
+  "title": "Half-Life: Alyx",
+  "genre": "fps",
+  "note": "A virtual reality shooter set between Half-Life games: solve physics puzzles, rummage through drawers, and fight headcrabs with unmatched VR tactility. Detailed, gritty alien-occupied City 17. About 12 to 15 hours; suits VR owners who want the medium's flagship narrative shooter.",
+  "wikidata": {
+   "id": "Q75653574",
+   "page": "Half-Life: Alyx"
+  }
+ },
+ {
+  "id": "doom-2016",
+  "title": "Doom (2016)",
+  "genre": "fps",
+  "note": "The modern revival: fast, aggressive combat where melee, glory kills, and the shotgun feed the loop, set in gleaming, hell-invaded Mars bases. Heavy-metal soundtrack and comic-book demon lore. About 12 hours; suits players who want momentum and aggression over cover-based shooting.",
+  "wikidata": {
+   "id": "Q513867",
+   "page": "Doom (2016 video game)"
+  }
+ },
+ {
+  "id": "doom-3",
+  "title": "Doom 3",
+  "genre": "fps",
+  "note": "A 2004 survival-horror take on Doom: flashlight-or-weapon management, pitch-black corridors, and scripted jump scares in an industrial Martian base. Moody, deliberate, atmospheric. About 15 hours; suits players who want slow-burn sci-fi horror rather than arena action.",
+  "wikidata": {
+   "id": "Q203310",
+   "page": "Doom 3"
+  }
+ },
+ {
+  "id": "quake-ii",
+  "title": "Quake II",
+  "genre": "fps",
+  "note": "A 1997 militaristic sci-fi shooter with punchy weapons, salvage-cyborg enemies, and clean industrial level flow. Its remaster adds modern lighting and quality-of-life options. About 8 to 10 hours; suits players who want classic run-and-gun with mid-90s mission structure.",
+  "wikidata": {
+   "id": "Q737103",
+   "page": "Quake II"
+  }
+ },
+ {
+  "id": "unreal",
+  "title": "Unreal",
+  "genre": "fps",
+  "note": "A 1998 sci-fi shooter famous for its gorgeous alien vistas, flowing movement, and lyrical solitude. Lush color in an era of brown corridors. About 10 hours; suits players who want atmospheric old-school shooting and level art that still impresses.",
+  "wikidata": {
+   "id": "Q588147",
+   "page": "Unreal (1998 video game)"
+  },
+  "steam": {
+   "id": 13250,
+   "name": "Unreal Gold",
+   "scope": true
+  }
+ },
+ {
+  "id": "duke-nukem-3d",
+  "title": "Duke Nukem 3D",
+  "genre": "fps",
+  "note": "The 1996 action-comedy shooter: interactive environments, shrink rays, pipe bombs, and one-liner bravado across destructible city levels. Crisp sprite art with an arena-rock attitude. About 8 hours; suits players who want irreverent 90s shooting with genuine environmental interactivity.",
+  "wikidata": {
+   "id": "Q728061",
+   "page": "Duke Nukem 3D"
+  }
+ },
+ {
+  "id": "wolfenstein-3d",
+  "title": "Wolfenstein 3D",
+  "genre": "fps",
+  "note": "The 1992 corridor shooter that set the template: sprint through castle floors, mow down guards, find keys and secrets. It is fast, blunt, and still readable, with chunky sprite art and a driving soundtrack. A few hours per episode, six episodes in all; suits players who want a piece of shooter history that is still genuinely playable in short bursts.",
+  "wikidata": {
+   "id": "Q18940",
+   "page": "Wolfenstein 3D"
+  },
+  "steam": {
+   "id": 2270,
+   "name": "Wolfenstein 3D"
+  }
+ },
+ {
+  "id": "return-to-castle-wolfenstein",
+  "title": "Return to Castle Wolfenstein",
+  "genre": "fps",
+  "note": "A 2001 WWII shooter with occult-horror trappings, mixing noisy gunfights with quieter infiltration sections and exaggerated mad-science villains. Its faceted, textured levels still move at a good clip. The campaign takes about 10 to 12 hours; suits players who want a solid, old-school single-player shooter with more structure than 90s maze runners.",
+  "wikidata": {
+   "id": "Q748317",
+   "page": "Return to Castle Wolfenstein"
+  },
+  "steam": {
+   "id": 901011,
+   "name": "Return to Castle Wolfenstein"
+  }
+ },
+ {
+  "id": "serious-sam-the-second-encounter",
+  "title": "Serious Sam: The Second Encounter",
+  "genre": "fps",
+  "note": "An arena shooter of absurd scale: hundreds of enemies charging across open plazas while you circle-strafe with a minigun. Sunny, ridiculous postcard ruins. About 8 hours; suits players who want pure cathartic crowd-mowing without stealth or story.",
+  "wikidata": {
+   "id": "Q840206",
+   "page": "Serious Sam: The Second Encounter"
+  },
+  "steam": {
+   "id": 41060,
+   "name": "Serious Sam Classic: The Second Encounter"
+  }
+ },
+ {
+  "id": "painkiller",
+  "title": "Painkiller",
+  "genre": "fps",
+  "note": "A gothic-carnival horror shooter: five weapons, physics-driven ragdolls, and endless demon waves in purgatory's set-pieces, from Venetian canals to asylums. Dark, metal-album art direction. About 10 hours; suits players who want arcade-style wave combat and big boss fights.",
+  "wikidata": {
+   "id": "Q939447",
+   "page": "Painkiller (video game)"
+  }
+ },
+ {
+  "id": "halo-combat-evolved",
+  "title": "Halo: Combat Evolved",
+  "genre": "fps",
+  "note": "The 2001 shooter that defined console FPS feel: a two-weapon limit, regenerating shields, wide arenas with vehicles, and enemies that actually flank and flee. Its ring-world vistas of green cliffs and alien architecture still hold up. The campaign is 10 to 12 hours; suits players who want methodical, arena-based shooting with excellent AI.",
+  "setup": "PC release is the Master Chief Collection; the Steam edition reviews cover that package.",
+  "wikidata": {
+   "id": "Q276217",
+   "page": "Halo: Combat Evolved"
+  },
+  "steam": {
+   "id": 976730,
+   "name": "Halo: Combat Evolved"
+  }
+ },
+ {
+  "id": "call-of-duty-4-modern-warfare",
+  "title": "Call of Duty 4: Modern Warfare",
+  "genre": "fps",
+  "note": "The 2007 shooter that set the modern-military template: pacing like a thriller, set-pieces like a film, and multiplayer progression that shaped a decade. Desaturated, documentary-toned art. Campaign about 6 hours; suits players who want tightly directed action and a piece of genre history.",
+  "wikidata": {
+   "id": "Q76255",
+   "page": "Call of Duty 4: Modern Warfare"
+  },
+  "steam": {
+   "id": 7940,
+   "name": "Call of Duty® 4: Modern Warfare® (2007)"
+  }
+ },
+ {
+  "id": "crysis",
+  "title": "Crysis",
+  "genre": "fps",
+  "note": "A 2007 sandbox shooter about a nanosuit with cloak, armor, strength, and speed modes on a tropical island, rewarding player-chosen approaches. Famous jungle rendering of its era. About 12 hours; suits players who like improvising tactics in open combat sandboxes.",
+  "wikidata": {
+   "id": "Q237484",
+   "page": "Crysis (video game)"
+  }
+ },
+ {
+  "id": "far-cry-3",
+  "title": "Far Cry 3",
+  "genre": "fps",
+  "note": "An open-world island shooter of outposts, hunting, crafting, and a memorable villain, wrapped in survival crafting. Bright tropical postcard art with a dark turn in tone. 20-plus hours; suits players who want systemic open-world gameplay with a story on the side.",
+  "wikidata": {
+   "id": "Q796529",
+   "page": "Far Cry 3"
+  }
+ },
+ {
+  "id": "titanfall-2",
+  "title": "Titanfall 2",
+  "genre": "fps",
+  "note": "A sci-fi shooter pairing fluid wall-running pilot movement with giant Titan mechs, in a campaign praised for inventive level gimmicks. Bright, clean industrial sci-fi art. About 8 hours single-player; suits players who want the best-feeling movement shooter of its generation.",
+  "wikidata": {
+   "id": "Q24044813",
+   "page": "Titanfall 2"
+  }
+ },
+ {
+  "id": "metro-2033-redux",
+  "title": "Metro 2033 Redux",
+  "genre": "fps",
+  "note": "A first-person journey through Moscow's metro tunnels after nuclear war, where clean air, bullets, and flashlight charge are all scarce resources. The tone is bleak and claustrophobic, with grimy, torch-lit station art. About 9 to 11 hours; suits players who like atmospheric survival shooters with human settlements between the scares.",
+  "wikidata": {
+   "id": "Q1294680",
+   "page": "Metro 2033"
+  },
+  "steam": {
+   "id": 286690,
+   "name": "Metro 2033 Redux"
+  }
+ },
+ {
+  "id": "metro-last-light-redux",
+  "title": "Metro: Last Light Redux",
+  "genre": "fps",
+  "note": "The direct sequel to Metro 2033, trading some of the original's crushing scarcity for bigger set-pieces underground and on the poisoned surface. Ragged tunnels, mutated beasts, and warring station factions carry a somber tone. Around 10 hours; suits players who finished 2033 and want more of its tense, resource-managed shooting.",
+  "wikidata": {
+   "id": "Q569898",
+   "page": "Metro: Last Light"
+  },
+  "steam": {
+   "id": 287390,
+   "name": "Metro: Last Light Redux"
+  }
+ },
+ {
+  "id": "metro-exodus",
+  "title": "Metro Exodus",
+  "genre": "fps",
+  "note": "The third Metro game opens into semi-open survival chapters across a Russian year: Volga autumn, Caspian desert, Taiga winter. Grim, tactile gunplay and emergent stealth. 25-plus hours; suits players who want atmospheric survival shooting with breathing room between tunnels.",
+  "wikidata": {
+   "id": "Q30238508",
+   "page": "Metro Exodus"
+  }
+ },
+ {
+  "id": "black-mesa",
+  "title": "Black Mesa",
+  "genre": "fps",
+  "note": "A fan remake of Half-Life in modern engine terms: the same research-facility disaster retold with contemporary lighting, combat feel, and a redesigned alien world. Clean industrial-realism art. About 15 hours; suits players who want the original's structure with modern playability.",
+  "wikidata": {
+   "id": "Q211229",
+   "page": "Black Mesa (video game)"
+  }
+ },
+ {
+  "id": "borderlands-2",
+  "title": "Borderlands 2",
+  "genre": "fps",
+  "note": "A loot-shooter RPG of millions of guns, cel-shaded comic art, and coarse but beloved humor across a desert planet. Co-op for four. 30-plus hours in the campaign; suits players who want shooting, loot numbers, and irreverent tone in equal parts.",
+  "wikidata": {
+   "id": "Q893422",
+   "page": "Borderlands 2"
+  }
+ },
+ {
+  "id": "mirror-s-edge",
+  "title": "Mirror's Edge",
+  "genre": "fps",
+  "note": "A first-person parkour game across a spotless, primary-colored surveillance city: run, vault, and slide in one continuous flow. Striking minimal white-and-accent art. About 6 hours; suits players who want movement as the whole game and can accept trial-and-error.",
+  "wikidata": {
+   "id": "Q526350",
+   "page": "Mirror's Edge"
+  }
+ },
+ {
+  "id": "goldeneye-007",
+  "title": "GoldenEye 007",
+  "genre": "fps",
+  "note": "The 1997 console shooter that popularized split-screen multiplayer: objective-based spy missions, varied gadgets, and famously competitive couch play. Low-poly 64-era art with period charm. About 8 hours solo, endless with friends; suits players who want retro shooter history and couch multiplayer.",
+  "wikidata": {
+   "id": "Q369086",
+   "page": "GoldenEye 007"
+  }
+ },
+ {
+  "id": "perfect-dark",
+  "title": "Perfect Dark",
+  "genre": "fps",
+  "note": "Rare's 2000 sci-fi spy shooter, the spiritual successor to GoldenEye: more gadgets, co-op, bots, and a conspiracy plot. Same crisp 64-era style with denser features. 10-plus hours solo; suits players who want GoldenEye's feel expanded and don't mind a low frame rate.",
+  "wikidata": {
+   "id": "Q1408723",
+   "page": "Perfect Dark"
+  }
+ },
+ {
+  "id": "dusk",
+  "title": "DUSK",
+  "genre": "fps",
+  "note": "A retro first-person shooter in the 90s tradition: breakneck movement, rural horror-comedy, and level secrets everywhere. Deliberately chunky low-poly art with a metal soundtrack. About 8 hours; suits players who want fast, unpretentious old-school action.",
+  "wikidata": {
+   "id": "Q30599476",
+   "page": "Dusk (video game)"
+  }
+ },
+ {
+  "id": "ultrakill",
+  "title": "ULTRAKILL",
+  "genre": "fps",
+  "note": "A hyper-fast retro shooter where style points are the scoring system and blood is health: dash, slam, parry, and ricochet through hell's machine-scape. PS1-era aesthetics pushed to absurd speeds. About 10 hours and growing; suits players who want mastery-focused, character-action energy in an FPS.",
+  "wikidata": {
+   "id": "Q107921253",
+   "page": "Ultrakill"
+  }
+ },
+ {
+  "id": "star-wars-jedi-knight-ii-jedi-outcast",
+  "title": "Star Wars Jedi Knight II: Jedi Outcast",
+  "genre": "fps",
+  "note": "The 2002 shooter about mercenary Kyle Katarn reclaiming his lightsaber: half classic blaster FPS, half saber-duel power fantasy, with force powers layered over both. About 12 hours; suits players who want the series' most beloved campaign and excellent saber combat.",
+  "wikidata": {
+   "id": "Q55298",
+   "page": "Star Wars Jedi Knight II: Jedi Outcast"
+  }
+ },
+ {
+  "id": "star-wars-jedi-knight-jedi-academy",
+  "title": "Star Wars Jedi Knight: Jedi Academy",
+  "genre": "fps",
+  "note": "A 2003 shooter that starts with blasters and sabers, then hands you a customizable Jedi and some of the best lightsaber dueling ever put in a game. Levels range from desert raids to a petrified forest, in clean 2000s LucasArts art. About 10 hours; suits players who want acrobatic saber combat and pick-your-mission structure.",
+  "wikidata": {
+   "id": "Q55295",
+   "page": "Star Wars Jedi Knight: Jedi Academy"
+  },
+  "steam": {
+   "id": 6020,
+   "name": "Star Wars Jedi Knight: Jedi Academy"
+  }
+ },
+ {
+  "id": "timesplitters-2",
+  "title": "TimeSplitters 2",
+  "genre": "fps",
+  "note": "A fast, arcadey 2002 shooter with a monkey-filled multiplayer suite, time-travel mission variety, and map-making tools. Bright, colorful, slightly cartoonish art. Campaign about 8 hours; suits players who want couch multiplayer with personality and quick single-player fun.",
+  "wikidata": {
+   "id": "Q282008",
+   "page": "TimeSplitters 2"
+  }
+ },
+ {
+  "id": "f-e-a-r",
+  "title": "F.E.A.R.",
+  "genre": "fps",
+  "note": "A 2005 shooter blending Hong Kong action choreography, squad-based AI that flanks and coordinates, and slow-burn supernatural interludes. Grey corporate brutalism punctuated by blood-red imagery. About 8 hours; suits players who want intelligent enemy AI with their horror-shooter.",
+  "wikidata": {
+   "id": "Q817163",
+   "page": "F.E.A.R. (video game)"
+  }
+ },
+ {
+  "id": "deus-ex-human-revolution",
+  "title": "Deus Ex: Human Revolution",
+  "genre": "fps",
+  "note": "A cyberpunk prequel about augmentation ethics: hub-based stealth, hacking, and social routes around confrontations in gold-and-black art direction. About 20 to 25 hours; suits players who want immersive-sim choice with a more approachable, mission-based structure.",
+  "wikidata": {
+   "id": "Q642107",
+   "page": "Deus Ex: Human Revolution"
+  }
+ },
+ {
+  "id": "system-shock-2023-remake",
+  "title": "System Shock (2023 remake)",
+  "genre": "fps",
+  "note": "The 2023 remake of the 1994 station-horror classic: rebuild a rogue AI's space station, hack, scavenge, and fight in full 3D. Neon-lit industrial decay with a spine-tingling villain voice. About 15 to 20 hours; suits players who want old-school systems with modern controls.",
+  "wikidata": {
+   "id": "Q26206438",
+   "page": "System Shock (2023 video game)"
+  }
+ },
+ {
+  "id": "baldur-s-gate-enhanced-edition",
+  "title": "Baldur's Gate (Enhanced Edition)",
+  "genre": "rpg",
+  "note": "The 1998 AD&D classic remastered: a party of six crosses the Sword Coast in real-time-with-pause isometric combat. Rich painted art and deep text. 40-plus hours; suits players who want the foundational party-RPG formula and tolerate older rules complexity.",
+  "wikidata": {
+   "id": "Q5242331",
+   "page": "Baldur's Gate: Enhanced Edition"
+  }
+ },
+ {
+  "id": "icewind-dale-enhanced-edition",
+  "title": "Icewind Dale (Enhanced Edition)",
+  "genre": "rpg",
+  "note": "A combat-first Infinity Engine dungeon crawler: build a full party from scratch and fight through frozen, monster-haunted passes. Snowy painted backdrops and pause-heavy tactical fights. About 30 hours; suits players who want AD&D tactics and dungeon focus over narrative branching.",
+  "wikidata": {
+   "id": "Q19636615",
+   "page": "Icewind Dale: Enhanced Edition"
+  }
+ },
+ {
+  "id": "neverwinter-nights-2",
+  "title": "Neverwinter Nights 2",
+  "genre": "rpg",
+  "note": "A D&D 3.5 campaign of faction politics, companion loyalty, and a stronghold you rebuild, wrapped in a full 3D toolset for making your own modules. About 40 hours in the campaign; suits players who want classic party RPG depth and player-created content.",
+  "wikidata": {
+   "id": "Q629577",
+   "page": "Neverwinter Nights 2"
+  },
+  "steam": {
+   "id": 2738630,
+   "name": "Neverwinter Nights 2"
+  }
+ },
+ {
+  "id": "neverwinter-nights-2-mask-of-the-betrayer",
+  "title": "Neverwinter Nights 2: Mask of the Betrayer",
+  "genre": "rpg",
+  "note": "A dark, philosophical D&D campaign set in the land of Thay, following a curse that ties your survival to another soul. Dense reactivity, reputation-driven companions, and some of the best writing ever attached to an RPG expansion. Isometric 3D with heavy text. Around 30 to 40 hours; suits players who care more about dialogue and moral weight than combat novelty.",
+  "wikidata": {
+   "id": "Q2278874",
+   "page": "Neverwinter Nights 2: Mask of the Betrayer"
+  }
+ },
+ {
+  "id": "fallout",
+  "title": "Fallout",
+  "genre": "rpg",
+  "note": "The 1997 isometric original: a vault dweller crosses a retro-futurist desert with a 150-day timer, resolving things through violence, speech, or cunning. Gritty, somber pixel art. About 25 hours; suits players who want bleak, reactive CRPG roots.",
+  "wikidata": {
+   "id": "Q60102",
+   "page": "Fallout (video game)"
+  },
+  "steam": {
+   "id": 38400,
+   "name": "Fallout: A Post Nuclear Role Playing Game"
+  }
+ },
+ {
+  "id": "fallout-2",
+  "title": "Fallout 2",
+  "genre": "rpg",
+  "note": "The 1998 sequel doubles the map and the absurdity: tribals, mobsters, and a goofy-but-sharp tone atop serious choice consequences. Dense isometric pixel towns. 40-plus hours; suits players who want the classic formula with more content and black humor.",
+  "wikidata": {
+   "id": "Q910938",
+   "page": "Fallout 2"
+  },
+  "steam": {
+   "id": 38410,
+   "name": "Fallout 2: A Post Nuclear Role Playing Game"
+  }
+ },
+ {
+  "id": "fallout-3",
+  "title": "Fallout 3",
+  "genre": "rpg",
+  "note": "Bethesda's 3D reinvention: emerge from a vault into a ruined Washington of subway tunnels, radroaches, and grey-green desolation. First-person exploration with pause-targeted aiming. 50-plus hours; suits players who want open-world wandering and discovery over branching writing.",
+  "wikidata": {
+   "id": "Q221164",
+   "page": "Fallout 3"
+  }
+ },
+ {
+  "id": "fallout-4",
+  "title": "Fallout 4",
+  "genre": "rpg",
+  "note": "Settlement building joins the wasteland wander: scrap everything, craft weapons, and follow a tighter personal mystery in a luminous rust-brown Boston. 60-plus hours; suits players who want looting-crafting systems and world interactivity above role-play depth.",
+  "wikidata": {
+   "id": "Q10493813",
+   "page": "Fallout 4"
+  }
+ },
+ {
+  "id": "the-witcher-enhanced-edition",
+  "title": "The Witcher (Enhanced Edition)",
+  "genre": "rpg",
+  "note": "The 2007 debut that launched the studio: a morally grey monster-slayer in a medieval world of prejudice and politics, with choices that genuinely ripple. Muted, muddy fantasy art with a grounded tone. About 35 to 40 hours; suits players who want gritty decision-driven storytelling and can accept stiff, dated combat.",
+  "wikidata": {
+   "id": "Q287637",
+   "page": "The Witcher (video game)"
+  },
+  "steam": {
+   "id": 20900,
+   "name": "The Witcher: Enhanced Edition Director’s Cut",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "the-witcher-2-assassins-of-kings",
+  "title": "The Witcher 2: Assassins of Kings",
+  "genre": "rpg",
+  "note": "A branching dark-fantasy RPG where whole chapters genuinely fork by your choices: courtly intrigue, prison breaks, and a notoriously tough early fight. Dense, painterly medieval art. About 30 hours; suits players who want consequential narrative and can accept crunchy, dated combat.",
+  "wikidata": {
+   "id": "Q917272",
+   "page": "The Witcher 2: Assassins of Kings"
+  },
+  "steam": {
+   "id": 20920,
+   "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "star-wars-kotor-ii-the-sith-lords",
+  "title": "Star Wars: Knights of the Old Republic II",
+  "genre": "rpg",
+  "note": "A deconstructive Star Wars RPG about the cost of the Force itself: philosophical companions, grey choices, and a famously strong content-restoring mod scene. Somber, ash-toned art. 40-plus hours; suits players who want the darkest, most ideas-driven entry in the series.",
+  "wikidata": {
+   "id": "Q74669",
+   "page": "Star Wars Knights of the Old Republic II: The Sith Lords"
+  }
+ },
+ {
+  "id": "vampire-the-masquerade-bloodlines",
+  "title": "Vampire: The Masquerade - Bloodlines",
+  "genre": "rpg",
+  "note": "A 2004 RPG about a newly turned vampire navigating Los Angeles clans, clubs, and conspiracies, with dialogue builds so deep a speech-only run is viable. Moody gothic-noir art, famously buggy but beloved. About 30 hours with fan patches; suits players who want player-defined role-play and atmosphere.",
+  "wikidata": {
+   "id": "Q1755927",
+   "page": "Vampire: The Masquerade – Bloodlines"
+  }
+ },
+ {
+  "id": "arcanum-of-steamworks-and-magick-obscura",
+  "title": "Arcanum: Of Steamworks and Magick Obscura",
+  "genre": "rpg",
+  "note": "A 2001 CRPG where industrial technology and magic are incompatible forces: build a gun-toting technologist or a spell-slinger in a world debating which is progress. Steampunk-meets-fantasy isometric art. 60-plus hours; suits players who want unusual settings and character-build freedom.",
+  "wikidata": {
+   "id": "Q631704",
+   "page": "Arcanum: Of Steamworks and Magick Obscura"
+  }
+ },
+ {
+  "id": "gothic-ii-night-of-the-raven",
+  "title": "Gothic II: Night of the Raven",
+  "genre": "rpg",
+  "note": "A European cult-classic open-world RPG with no leveling shortcuts: earn respect in camps, learn swordsmanship from teachers, and survive a hostile world. Craggy, forested medieval art. 50-plus hours; suits players who want old-school world logic and earned progression.",
+  "wikidata": {
+   "id": "Q2662055",
+   "page": "Gothic II: Night of the Raven"
+  }
+ },
+ {
+  "id": "pillars-of-eternity",
+  "title": "Pillars of Eternity",
+  "genre": "rpg",
+  "note": "A modern isometric CRPG in an original world where souls and reincarnation are public policy: dense lore, party tactics, and stronghold management. Painterly backgrounds, polished but text-heavy. About 60 hours; suits players who want classic Infinity-Engine feel with a modern interface.",
+  "wikidata": {
+   "id": "Q2617930",
+   "page": "Pillars of Eternity"
+  }
+ },
+ {
+  "id": "pathfinder-kingmaker",
+  "title": "Pathfinder: Kingmaker",
+  "genre": "rpg",
+  "note": "A kingdom-building CRPG on Pathfinder rules: adventure across a wilderness barony while managing councils, timed quests, and deep character builds. Storybook isometric art. 80-plus hours; suits players who want mechanical depth and domain management, and accept the complexity.",
+  "wikidata": {
+   "id": "Q39059386",
+   "page": "Pathfinder: Kingmaker"
+  },
+  "steam": {
+   "id": 640820,
+   "name": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "underrail",
+  "title": "Underrail",
+  "genre": "rpg",
+  "note": "A harsh, turn-based post-apocalyptic CRPG underground: stations, tunnels, and factions where stealth, psi, or crafting builds each change the game. Grim blue-lit metro art. 40-plus hours; suits players who want unforgiving tactical depth in a Fallout-adjacent world.",
+  "wikidata": {
+   "id": "Q18758128",
+   "page": "Underrail"
+  }
+ },
+ {
+  "id": "wizardry-8",
+  "title": "Wizardry 8",
+  "genre": "rpg",
+  "note": "A 2001 first-person party dungeon crawler that closed the classic Wizardry saga: create six characters and manage threat, morale, and positioning in tick-based combat. Clean, functional 3D. 60-plus hours; suits players who want pure, demanding party tactics and don't mind old presentation.",
+  "wikidata": {
+   "id": "Q2026848",
+   "page": "Wizardry 8"
+  }
+ },
+ {
+  "id": "kingdom-come-deliverance",
+  "title": "Kingdom Come: Deliverance",
+  "genre": "rpg",
+  "note": "A historical RPG in 1403 Bohemia with no magic: learn real swordplay, eat and sleep, and play a blacksmith's son in a meticulously researched countryside. Naturalistic, muddy, beautiful. 40-plus hours; suits players who want grounded medieval immersion and slow-burn progression.",
+  "wikidata": {
+   "id": "Q15408545",
+   "page": "Kingdom Come: Deliverance"
+  }
+ },
+ {
+  "id": "kingdom-come-deliverance-ii",
+  "title": "Kingdom Come: Deliverance II",
+  "genre": "rpg",
+  "note": "The bigger sequel: sharper combat, richer quests, and a gorgeous, lived-in Central European landscape of castles and silver mines. The same historical naturalism with more polish. 60-plus hours; suits players who want the first game's immersion with its rough edges sanded off.",
+  "wikidata": {
+   "id": "Q125430996",
+   "page": "Kingdom Come: Deliverance II"
+  }
+ },
+ {
+  "id": "mount-and-blade-warband",
+  "title": "Mount & Blade: Warband",
+  "genre": "rpg",
+  "note": "A medieval sandbox of mercenary rise: recruit villagers, win tournaments, besiege castles in real-time melee of hundreds, and eventually hold your own fiefs. Modest graphics, unmatched emergent conquest. Dozens of hours per campaign; suits players who make their own goals and love mods.",
+  "wikidata": {
+   "id": "Q2666353",
+   "page": "Mount & Blade: Warband"
+  },
+  "steam": {
+   "id": 48700,
+   "name": "Mount & Blade: Warband"
+  }
+ },
+ {
+  "id": "mount-and-blade-ii-bannerlord",
+  "title": "Mount & Blade II: Bannerlord",
+  "genre": "rpg",
+  "note": "A medieval sandbox where you recruit troops, trade, besiege castles, and personally ride into real-time battles of hundreds, then decide whether to found your own kingdom. Mud-brown, grounded art and an unsentimental tone. There is no set length; a full campaign spans dozens of hours; suits players who want emergent conquest stories and big melee command.",
+  "wikidata": {
+   "id": "Q18361009",
+   "page": "Mount & Blade II: Bannerlord"
+  },
+  "steam": {
+   "id": 261550,
+   "name": "Mount & Blade II: Bannerlord"
+  }
+ },
+ {
+  "id": "sid-meier-s-civilization-iv",
+  "title": "Sid Meier's Civilization IV",
+  "genre": "strategy",
+  "note": "The 2005 classic 4X widely called the series' high-water mark for its elegant systems and famous soundtrack: guide a people from huts to spaceships turn by turn. Clean, legible map art. Sessions run 6 to 12 hours; suits players who want the purest one-more-turn strategy loop.",
+  "wikidata": {
+   "id": "Q2377",
+   "page": "Civilization IV"
+  }
+ },
+ {
+  "id": "sid-meier-s-alpha-centauri",
+  "title": "Sid Meier's Alpha Centauri",
+  "genre": "strategy",
+  "note": "The 1999 sci-fi spin-off of Civilization on an alien planet, with faction philosophy quotes, unit customization, and terraforming that changes the map itself. Moody, alien-ecology art. Sessions run 8 to 12 hours; suits players who want deep 4X systems with real narrative flavor.",
+  "wikidata": {
+   "id": "Q372412",
+   "page": "Sid Meier's Alpha Centauri"
+  },
+  "steam": {
+   "id": 2204130,
+   "name": "Sid Meier's Alpha Centauri™ Planetary Pack",
+   "scope": true
+  }
+ },
+ {
+  "id": "master-of-orion-ii",
+  "title": "Master of Orion II",
+  "genre": "strategy",
+  "note": "The 1996 space 4X of ship design, races, and galactic conquest, still a benchmark for turn-based empire play. Functional, readable starfield art. Sessions run 6 to 10 hours; suits players who want the classic design modern space 4X games still copy.",
+  "wikidata": {
+   "id": "Q2493744",
+   "page": "Master of Orion II: Battle at Antares"
+  },
+  "steam": {
+   "id": 410980,
+   "name": "Master of Orion 2"
+  }
+ },
+ {
+  "id": "rome-total-war",
+  "title": "Rome: Total War",
+  "genre": "strategy",
+  "note": "The 2004 strategy landmark: run a Roman house's politics on a turn-based map while real-time battles field legions, elephants, and cavalry charges in cinematic detail. 30-plus hour campaigns; suits players who want empire management and spectacle battles in one loop.",
+  "setup": "Steam release is the remastered edition of the 2004 original.",
+  "wikidata": {
+   "id": "Q471803",
+   "page": "Rome: Total War"
+  },
+  "steam": {
+   "id": 4760,
+   "name": "Rome: Total War"
+  }
+ },
+ {
+  "id": "medieval-ii-total-war",
+  "title": "Medieval II: Total War",
+  "genre": "strategy",
+  "note": "Turn-based conquest of medieval Europe and the Middle East paired with real-time battles of thousands, crusades, papal politics, and gunpowder arriving mid-campaign. Its heraldic banners and mud-and-steel battlefields still look right. A grand campaign runs 30 to 50 hours; suits players who like map-level empire planning and spectacle battles, with a famously strong mod scene.",
+  "wikidata": {
+   "id": "Q629626",
+   "page": "Medieval II: Total War"
+  },
+  "steam": {
+   "id": 4700,
+   "name": "Medieval II: Total War"
+  }
+ },
+ {
+  "id": "total-war-shogun-2",
+  "title": "Total War: Shogun 2",
+  "genre": "strategy",
+  "note": "Total War refined to its cleanest form: unify feudal Japan through diplomacy, betrayal, and gorgeous real-time battles of ashigaru and samurai. Ink-wash campaign map and stunning battle presentation. 30-plus-hour campaigns; suits players who want the series' best balance of scope and focus.",
+  "wikidata": {
+   "id": "Q754403",
+   "page": "Total War: Shogun 2"
+  }
+ },
+ {
+  "id": "starcraft-ii-wings-of-liberty",
+  "title": "StarCraft II: Wings of Liberty",
+  "genre": "strategy",
+  "note": "The Terran chapter of StarCraft II: a story-driven campaign where mission variety (lava floods, zombie defenses, heists) keeps reinventing the RTS, plus the best-balanced competitive multiplayer ever shipped. Polished sci-fi presentation. About 15 to 20 hours; suits players who want campaign creativity and lasting multiplayer.",
+  "wikidata": {
+   "id": "Q239288",
+   "page": "StarCraft II: Wings of Liberty"
+  }
+ },
+ {
+  "id": "starcraft-ii-heart-of-the-swarm",
+  "title": "StarCraft II: Heart of the Swarm",
+  "genre": "strategy",
+  "note": "The Zerg chapter of StarCraft II, structured around a hero unit and evolvable unit mutations between missions. Missions twist the RTS formula more than Wings of Liberty did, and the tone is vengeful biological horror in polished sci-fi art. About 12 to 15 hours; suits players who finished Wings of Liberty and enjoy campaign-specific unit upgrades.",
+  "wikidata": {
+   "id": "Q1207938",
+   "page": "StarCraft II: Heart of the Swarm"
+  }
+ },
+ {
+  "id": "starcraft-ii-legacy-of-the-void",
+  "title": "StarCraft II: Legacy of the Void",
+  "genre": "strategy",
+  "note": "The Protoss finale of StarCraft II, built around powerful elite armies, allied-race missions, and large-scale defenses rather than early expansion races. Golden-armored art direction and an operatic tone close the trilogy. Roughly 12 to 15 hours; suits players who want the trilogy's conclusion and some of its most inventive mission design.",
+  "wikidata": {
+   "id": "Q868004",
+   "page": "StarCraft II: Legacy of the Void"
+  }
+ },
+ {
+  "id": "command-conquer-red-alert-2",
+  "title": "Command & Conquer: Red Alert 2",
+  "genre": "strategy",
+  "note": "The 2000 camp-classic RTS: Allies versus Soviets in a cartoonish alternate Cold War of Tesla coils, Prism towers, Kirov airships, and live-action cutscene ham. Fast, legible, endlessly fun. Each campaign is 8 to 12 hours; suits players who want quick base-building battles with 2000s B-movie charm.",
+  "wikidata": {
+   "id": "Q684904",
+   "page": "Command & Conquer: Red Alert 2"
+  }
+ },
+ {
+  "id": "command-conquer-yuris-revenge",
+  "title": "Command & Conquer: Red Alert 2 - Yuri's Revenge",
+  "genre": "strategy",
+  "note": "The expansion to Red Alert 2 adds a third faction of mind-controllers to its campy, fast-paced war of prism towers, kirov airships, and Tesla coils. Bright cartoon-militarist art and hammy voice acting are the point. Each campaign is 8 to 12 hours; suits players who want quick, cheerful base-building battles with a 2000s B-movie tone.",
+  "wikidata": {
+   "id": "Q2014743",
+   "page": "Command & Conquer: Yuri's Revenge"
+  }
+ },
+ {
+  "id": "command-conquer-generals",
+  "title": "Command & Conquer: Generals",
+  "genre": "strategy",
+  "note": "A modern-warfare spin-off of Command & Conquer: three asymmetric factions, upgradeable generals, and fast armored pushes across dust-colored battlefields. It drops the hammed-up live-action tone for a cleaner military look. Campaigns total around 15 to 20 hours; suits players who prefer tank rushes and resource flattening to story.",
+  "wikidata": {
+   "id": "Q820217",
+   "page": "Command & Conquer: Generals"
+  }
+ },
+ {
+  "id": "command-conquer-generals-zero-hour",
+  "title": "Command & Conquer: Generals - Zero Hour",
+  "genre": "strategy",
+  "note": "The expansion to Generals: a third faction of GLA warlords, new general trait trees, and more asymmetric matchup design across dust-colored battlefields. Campaigns total 15-plus hours; suits players who want the modern-warfare C&C formula with sharper faction identities.",
+  "wikidata": {
+   "id": "Q1069497",
+   "page": "Command & Conquer: Generals – Zero Hour"
+  }
+ },
+ {
+  "id": "supreme-commander",
+  "title": "Supreme Commander",
+  "genre": "strategy",
+  "note": "A strategic-scale RTS of colossal experimental units, economy loops, and multiple simultaneous fronts across huge maps. Clean blue-and-steel futurist art. Matches run 1 to 3 hours; suits players who want grand operational scale more than micromanagement.",
+  "wikidata": {
+   "id": "Q728983",
+   "page": "Supreme Commander (video game)"
+  }
+ },
+ {
+  "id": "homeworld",
+  "title": "Homeworld",
+  "genre": "space",
+  "note": "The 1999 real-time strategy landmark: command a returning exile fleet in true three-dimensional space, where battles happen above, below, and around you. Minimalist dust-lit spacescapes, a choral soundtrack, and a famously emotional story. About 15 hours; suits players who want elegant fleet tactics and one of gaming's great journeys.",
+  "wikidata": {
+   "id": "Q1116724",
+   "page": "Homeworld"
+  }
+ },
+ {
+  "id": "homeworld-2",
+  "title": "Homeworld 2",
+  "genre": "space",
+  "note": "The 2003 sequel: fewer, larger battles with capital-ship subclasses, formations, and dramatic fleet carriers across a war of survival. Same austere beauty, deeper unit interplay. About 15 hours; suits players who finished Homeworld and want larger-scale fleet command.",
+  "wikidata": {
+   "id": "Q1331028",
+   "page": "Homeworld 2"
+  }
+ },
+ {
+  "id": "warhammer-40-000-dawn-of-war",
+  "title": "Warhammer 40,000: Dawn of War",
+  "genre": "strategy",
+  "note": "The 2004 RTS that made grimdark battles about squad capture points, melee carnage, and gothic spectacle rather than base economies. Chunky, ornate battlefield art. Campaign about 15 hours; suits players who want brutal, flavorful faction warfare and great unit voice work.",
+  "wikidata": {
+   "id": "Q1061708",
+   "page": "Warhammer 40,000: Dawn of War"
+  },
+  "steam": {
+   "id": 4570,
+   "name": "Warhammer 40,000: Dawn of War - Anniversary Edition (Classic)",
+   "scope": true
+  }
+ },
+ {
+  "id": "age-of-mythology",
+  "title": "Age of Mythology",
+  "genre": "strategy",
+  "note": "Age of Empires with gods: myth units, divine powers, and three cultural pantheons in a classic build-and-advance RTS. Warm, storybook ancient-world art. Campaign about 20 hours; suits players who want approachable classic RTS with mythic flavor.",
+  "wikidata": {
+   "id": "Q271062",
+   "page": "Age of Mythology"
+  }
+ },
+ {
+  "id": "rise-of-nations",
+  "title": "Rise of Nations",
+  "genre": "strategy",
+  "note": "A 2003 hybrid of Civilization-era advancement and real-time RTS conquest: nations march from slings to nukes in compressed matches. Clean, readable map-and-battle art. Matches run 1 to 2 hours; suits players who want grand strategy pace inside approachable RTS rules.",
+  "wikidata": {
+   "id": "Q454621",
+   "page": "Rise of Nations"
+  },
+  "steam": {
+   "id": 287450,
+   "name": "Rise of Nations: Extended Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "stellaris",
+  "title": "Stellaris",
+  "genre": "strategy",
+  "note": "A grand 4X of galactic empires, species creation, diplomacy, and emergent mid-game crises, updated for years with story packs. Clean star-map art with a dark undertone. Campaigns run 20-plus hours; suits players who want empire storytelling and system depth over tight balance.",
+  "wikidata": {
+   "id": "Q20829312",
+   "page": "Stellaris (video game)"
+  }
+ },
+ {
+  "id": "crusader-kings-iii",
+  "title": "Crusader Kings III",
+  "genre": "strategy",
+  "note": "A medieval dynasty role-play sandbox: marriages, murders, schemes, and religious wars told through characters with traits and tempers. Elegant illustrated character art. Sessions are endless; a single reign is 10-plus hours; suits players who want emergent family sagas more than map painting.",
+  "wikidata": {
+   "id": "Q71701894",
+   "page": "Crusader Kings III"
+  }
+ },
+ {
+  "id": "europa-universalis-iv",
+  "title": "Europa Universalis IV",
+  "genre": "strategy",
+  "note": "A deep early-modern grand strategy game: trade, colonies, religion, and diplomacy from 1444 onward in near-real time. Dense but legible map art. Campaigns run 20-plus hours; suits players who want to steer a nation through centuries and don't fear menus.",
+  "wikidata": {
+   "id": "Q2625075",
+   "page": "Europa Universalis IV"
+  }
+ },
+ {
+  "id": "hearts-of-iron-iv",
+  "title": "Hearts of Iron IV",
+  "genre": "strategy",
+  "note": "A WWII grand strategy wargame of production, fronts, and division design across a detailed world map. Muted military-documentary art. Campaigns run 15-plus hours; suits players who want industrial-war planning and alternate-history what-ifs.",
+  "wikidata": {
+   "id": "Q15712701",
+   "page": "Hearts of Iron IV"
+  }
+ },
+ {
+  "id": "heroes-of-might-and-magic-iii",
+  "title": "Heroes of Might and Magic III",
+  "genre": "strategy",
+  "note": "The 1999 turn-based fantasy classic: recruit armies, claim mines, and fight hex-battle duels across gorgeous hand-painted adventure maps. Painterly, iconic art. Scenarios run 2 to 5 hours; suits players who want cozy-yet-cutthroat turn-based strategy that still defines its genre.",
+  "wikidata": {
+   "id": "Q220965",
+   "page": "Heroes of Might and Magic III"
+  }
+ },
+ {
+  "id": "ufo-enemy-unknown-x-com",
+  "title": "UFO: Enemy Unknown (X-COM)",
+  "genre": "strategy",
+  "note": "The 1994 original X-COM: intercept UFOs, research alien tech, and lead loss-prone soldiers in isometric tactical battles with permadeath. Gloomy, utilitarian pixel art. A campaign runs 20-plus hours; suits players who want the original strategic-tactical loop, brutal and unfiltered.",
+  "wikidata": {
+   "id": "Q1261715",
+   "page": "UFO: Enemy Unknown"
+  },
+  "steam": {
+   "id": 7760,
+   "name": "X-COM: UFO Defense"
+  }
+ },
+ {
+  "id": "xcom-enemy-unknown",
+  "title": "XCOM: Enemy Unknown",
+  "genre": "strategy",
+  "note": "The 2012 reinvention of X-COM: squad-based turn-based tactics with permadeath soldiers, base management, and a tense, legible presentation. Clean cinematic art. Campaigns run 25 to 30 hours; suits players who want hard tactical choices with clear feedback.",
+  "wikidata": {
+   "id": "Q26097",
+   "page": "XCOM: Enemy Unknown"
+  }
+ },
+ {
+  "id": "jagged-alliance-2",
+  "title": "Jagged Alliance 2",
+  "genre": "strategy",
+  "note": "A 1999 mercenary strategy-RPG: hire eccentric soldiers, liberate a banana republic town by town, and manage militia and supplies. Dry, detailed isometric art with dark humor. 50-plus hours; suits players who want deep tactical combat with resource logistics and attitude.",
+  "wikidata": {
+   "id": "Q2996015",
+   "page": "Jagged Alliance 2"
+  },
+  "steam": {
+   "id": 1620,
+   "name": "Jagged Alliance 2 Gold",
+   "scope": true
+  }
+ },
+ {
+  "id": "battletech",
+  "title": "BattleTech",
+  "genre": "strategy",
+  "note": "A turn-based mech wargame on licensed tabletop rules: customize battlemechs, manage heat and stability, and run a mercenary company between contracts. Grimy, industrial sci-fi art. Campaign about 40 hours; suits players who want crunchy mech tactics and salvage economics.",
+  "wikidata": {
+   "id": "Q21043311",
+   "page": "BattleTech (video game)"
+  }
+ },
+ {
+  "id": "the-battle-for-wesnoth",
+  "title": "The Battle for Wesnoth",
+  "genre": "strategy",
+  "note": "A free, long-running fantasy strategy game of hex-map campaigns: recruit elves, orcs, and undead with careful terrain play. Clean, classic 2D sprite art with strong campaign writing. Campaigns run 10-plus hours each; suits players who want generous, community-built turn-based strategy at zero cost.",
+  "wikidata": {
+   "id": "Q214142",
+   "page": "The Battle for Wesnoth"
+  },
+  "steam": {
+   "id": 599390,
+   "name": "Battle for Wesnoth"
+  }
+ },
+ {
+  "id": "ori-and-the-blind-forest",
+  "title": "Ori and the Blind Forest",
+  "genre": "platform",
+  "note": "A painterly Metroidvania about a forest spirit restoring a dying woodland, with demanding escape sequences, an emotional wordless story, and a gorgeous orchestral score. About 10 to 12 hours; suits players who want beautiful, sometimes brutal platforming.",
+  "wikidata": {
+   "id": "Q17513672",
+   "page": "Ori and the Blind Forest"
+  },
+  "steam": {
+   "id": 261570,
+   "name": "Ori and the Blind Forest"
+  }
+ },
+ {
+  "id": "ori-and-the-will-of-the-wisps",
+  "title": "Ori and the Will of the Wisps",
+  "genre": "platform",
+  "note": "The sequel to Ori and the Blind Forest: a painterly Metroidvania with faster, more fluid movement, combat that finally feels as good as the traversal, and a sweeping orchestral score. Emotional, fairy-tale tone throughout. About 12 hours for the map's core; suits players who want beautiful, demanding platforming with genuine heart.",
+  "wikidata": {
+   "id": "Q30325568",
+   "page": "Ori and the Will of the Wisps"
+  },
+  "steam": {
+   "id": 1057090,
+   "name": "Ori and the Will of the Wisps"
+  }
+ },
+ {
+  "id": "hollow-knight-silksong",
+  "title": "Hollow Knight: Silksong",
+  "genre": "platform",
+  "note": "The sequel to Hollow Knight: play Hornet, faster and more acrobatic, through a new insect kingdom of hand-drawn cities, moss grottoes, and boss gauntlets. The same melancholy, beautifully animated art. 30-plus hours; suits players who finished the first game and want its exploration with sharper movement.",
+  "wikidata": {
+   "id": "Q63294487",
+   "page": "Hollow Knight: Silksong"
+  }
+ },
+ {
+  "id": "cuphead",
+  "title": "Cuphead",
+  "genre": "platform",
+  "note": "A 1930s cartoon run-and-gun with jazz scoring and hand-inked animation: every boss is a multi-phase pattern fight, and every death is an instant retry. Museum-grade rubber-hose art direction. About 10 hours; suits players who want demanding, pattern-based challenge wrapped in unmatched visual style.",
+  "wikidata": {
+   "id": "Q18149495",
+   "page": "Cuphead"
+  }
+ },
+ {
+  "id": "shovel-knight",
+  "title": "Shovel Knight",
+  "genre": "platform",
+  "note": "A love letter to 8-bit platformers: pogo-jump attacks, honest level design, and a surprisingly tender story of a knight and his lost partner. Crisp NES-style pixel art with a melodic chiptune score. About 12 hours; suits players who want retro platforming with modern generosity.",
+  "wikidata": {
+   "id": "Q13427374",
+   "page": "Shovel Knight"
+  },
+  "steam": {
+   "id": 589500,
+   "name": "Shovel Knight: Shovel of Hope",
+   "scope": true
+  }
+ },
+ {
+  "id": "rayman-origins",
+  "title": "Rayman Origins",
+  "genre": "platform",
+  "note": "Limbless 2D platforming at full sprint, with hand-drawn cartoon art, thumping music that reacts to your movement, and levels that escalate from gentle runs to tricky speed rushes. Co-op for four keeps it rowdy. About 10 hours to finish, more to 100 percent; suits players who want joyful, precise platforming with real visual craft.",
+  "wikidata": {
+   "id": "Q606894",
+   "page": "Rayman Origins"
+  }
+ },
+ {
+  "id": "rayman-legends",
+  "title": "Rayman Legends",
+  "genre": "platform",
+  "note": "The refined sequel: hand-painted 2D worlds, rhythm levels set to orchestral covers, and flawless movement, with quick co-op and dozens of short stages. About 12 hours to see everything; suits players who want joyful, polished platforming at any skill level.",
+  "wikidata": {
+   "id": "Q2255492",
+   "page": "Rayman Legends"
+  }
+ },
+ {
+  "id": "super-meat-boy",
+  "title": "Super Meat Boy",
+  "genre": "platform",
+  "note": "An ultra-precise platformer about a skinless boy rescuing his girlfriend through sawblade gauntlets, with instant restarts and hundreds of short stages. Gory cartoon pixel art, twitchy and fast. 8-plus hours for the core chapters; suits players who want punishing-but-fair reflex challenge.",
+  "wikidata": {
+   "id": "Q1784048",
+   "page": "Super Meat Boy"
+  }
+ },
+ {
+  "id": "braid",
+  "title": "Braid",
+  "genre": "platform",
+  "note": "A puzzle-platformer about time manipulation, painted in soft storybook watercolors, where each world rewrites the rules and the ending reframes everything before it. About 5 hours; suits players who want clever, contemplative puzzles with a literary turn.",
+  "wikidata": {
+   "id": "Q897376",
+   "page": "Braid (video game)"
+  }
+ },
+ {
+  "id": "inside",
+  "title": "Inside",
+  "genre": "platform",
+  "note": "A boy on the run through a dystopian facility of silent patrols, sound-sensitive drones, and industrial murk, told entirely through staging with no dialogue. Muted, cinematic lighting does the storytelling. About 4 hours; suits players who want a tight, haunting puzzle-platformer.",
+  "wikidata": {
+   "id": "Q22019785",
+   "page": "Inside (video game)"
+  },
+  "steam": {
+   "id": 304430,
+   "name": "Inside"
+  }
+ },
+ {
+  "id": "limbo",
+  "title": "Limbo",
+  "genre": "platform",
+  "note": "A boy walks through a silent, monochrome forest solving physical puzzles and dying abruptly to bears, traps, and giant spiders. Everything is silhouette and grain, and the dread comes from what you cannot see. It takes 3 to 4 hours; suits players who want a short, wordless, quietly unsettling puzzle-platformer.",
+  "wikidata": {
+   "id": "Q1339030",
+   "page": "Limbo (video game)"
+  },
+  "steam": {
+   "id": 48000,
+   "name": "Limbo"
+  }
+ },
+ {
+  "id": "the-talos-principle",
+  "title": "The Talos Principle",
+  "genre": "platform",
+  "note": "A philosophical first-person puzzle game of lasers, fans, and recorders, framed by a meditation on consciousness and simulation. Serene ruins, beaches, and snowfields. About 20 hours; suits players who want portal-style puzzle depth with more reading.",
+  "wikidata": {
+   "id": "Q18620506",
+   "page": "The Talos Principle"
+  }
+ },
+ {
+  "id": "return-of-the-obra-dinn",
+  "title": "Return of the Obra Dinn",
+  "genre": "platform",
+  "note": "A black-and-white deduction game: board a ghost ship, witness each crewman's death in freeze-frame dioramas, and name every skull. Stark woodcut art and a haunting score. About 8 hours; suits players who want pure logic puzzles with real atmosphere and no hand-holding.",
+  "wikidata": {
+   "id": "Q48987695",
+   "page": "Return of the Obra Dinn"
+  }
+ },
+ {
+  "id": "shadow-of-the-colossus",
+  "title": "Shadow of the Colossus",
+  "genre": "platform",
+  "note": "Sixteen colossi stand between a young man and a resurrection, each a moving ruin to climb and fell in a near-empty forbidden land. Vast quiet vistas, mournful strings, and one of gaming's purest structures. About 8 to 10 hours; suits players who want awe and moral weight over mechanics variety.",
+  "wikidata": {
+   "id": "Q846051",
+   "page": "Shadow of the Colossus"
+  }
+ },
+ {
+  "id": "ico",
+  "title": "Ico",
+  "genre": "platform",
+  "note": "A boy with horns leads a girl by the hand out of a vast sunlit castle, solving architectural puzzles while shadow creatures try to pull her away. Minimal dialogue, huge empty spaces, and soft Mediterranean light make it feel like a fable. About 6 to 8 hours; suits players who value atmosphere, scale, and quiet design over combat systems.",
+  "wikidata": {
+   "id": "Q1324448",
+   "page": "Ico"
+  }
+ },
+ {
+  "id": "metroid-prime",
+  "title": "Metroid Prime",
+  "genre": "platform",
+  "note": "Metroid in first person: scan wildlife, track upgrades, and traverse a rain-soaked alien world with extraordinary environmental detail. Atmospheric, tactile Cube-era art, remastered. About 15 hours; suits players who want exploration, isolation, and lore discovered through scanning.",
+  "wikidata": {
+   "id": "Q1765733",
+   "page": "Metroid Prime"
+  }
+ },
+ {
+  "id": "metroid-dread",
+  "title": "Metroid Dread",
+  "genre": "platform",
+  "note": "A tense 2D Metroid where an invulnerable hunter stalks you through a robot-occupied planet: fast, precise, and surprisingly stealthy for the series. Slick, cinematic modern 2D art. About 9 to 12 hours; suits players who want modern pacing on classic exploration.",
+  "wikidata": {
+   "id": "Q17006956",
+   "page": "Metroid Dread"
+  }
+ },
+ {
+  "id": "the-legend-of-zelda-majora-s-mask",
+  "title": "The Legend of Zelda: Majora's Mask",
+  "genre": "platform",
+  "note": "A three-day time-loop adventure of masks, moon-fall dread, and small-town grief, rebuilt around a 72-hour cycle you repeat with growing knowledge. Uncanny, melancholy 64-era art. About 20 hours; suits players who want a familiar formula bent into something strange and personal.",
+  "wikidata": {
+   "id": "Q732943",
+   "page": "The Legend of Zelda: Majora's Mask"
+  }
+ },
+ {
+  "id": "the-legend-of-zelda-the-wind-waker",
+  "title": "The Legend of Zelda: The Wind Waker",
+  "genre": "platform",
+  "note": "A cel-shaped seafaring Zelda: sail an open ocean, chart islands, and rescue your sister in a cartoon sea-breeze world that aged beautifully. About 25 hours; suits players who want gentle adventure, sailing freedom, and expressive art over realistic graphics.",
+  "wikidata": {
+   "id": "Q852563",
+   "page": "The Legend of Zelda: The Wind Waker"
+  }
+ },
+ {
+  "id": "the-legend-of-zelda-tears-of-the-kingdom",
+  "title": "The Legend of Zelda: Tears of the Kingdom",
+  "genre": "platform",
+  "note": "The sky-islands sequel to Breath of the Wild: fuse weapons, build vehicles from parts, and descend underground as well as upward. The same watercolor vistas with expanded engineering. 70-plus hours; suits players who want creative physics-sandbox freedom above all else.",
+  "wikidata": {
+   "id": "Q64577191",
+   "page": "The Legend of Zelda: Tears of the Kingdom"
+  }
+ },
+ {
+  "id": "blasphemous",
+  "title": "Blasphemous",
+  "genre": "platform",
+  "note": "A punishing pixel-art Metroidvania drenched in Spanish Catholic iconography: processions, guilt, and grotesque bosses. Ornate, unsettling sprite work. About 15 to 20 hours; suits players who want dark, deliberate 2D action with striking religious-gothic art.",
+  "wikidata": {
+   "id": "Q67317244",
+   "page": "Blasphemous (video game)"
+  }
+ },
+ {
+  "id": "grand-theft-auto-iii",
+  "title": "Grand Theft Auto III",
+  "genre": "openworld",
+  "note": "The 2001 open-world template: free-roam Liberty City, jack cars, and follow a mob story of betrayal. Fog-grey, rain-slick urban grit. Story about 20 hours; suits players who want the genre's origin point and don't mind aged controls.",
+  "wikidata": {
+   "id": "Q149106",
+   "page": "Grand Theft Auto III"
+  }
+ },
+ {
+  "id": "grand-theft-auto-vice-city",
+  "title": "Grand Theft Auto: Vice City",
+  "genre": "openworld",
+  "note": "A neon 1980s Miami crime sandbox of pastel suits, cocaine empires, and a pitch-perfect radio era. Sun-bleached glow and synth-pop. Story about 20 hours; suits players who want period-flavored open-world chaos and soundtrack nostalgia.",
+  "wikidata": {
+   "id": "Q94671",
+   "page": "Grand Theft Auto: Vice City"
+  }
+ },
+ {
+  "id": "grand-theft-auto-iv",
+  "title": "Grand Theft Auto IV",
+  "genre": "openworld",
+  "note": "A darker, more grounded Liberty City story of an immigrant's obligations, with heavier physics and melancholy under the crime plot. Rainy, detailed urban realism. Story about 30 hours; suits players who want narrative weight in their sandbox crime games.",
+  "wikidata": {
+   "id": "Q94797",
+   "page": "Grand Theft Auto IV"
+  },
+  "steam": {
+   "id": 12210,
+   "name": "Grand Theft Auto IV: The Complete Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "red-dead-redemption",
+  "title": "Red Dead Redemption",
+  "genre": "openworld",
+  "note": "The 2010 frontier western: ride a dying outlaw across Mexico and the American plains as civilization encroaches. Sun-scorched, cinematic open world. Story about 20 to 25 hours; suits players who want a classic western arc with free-roam hunting and strange encounters.",
+  "wikidata": {
+   "id": "Q548203",
+   "page": "Red Dead Redemption"
+  }
+ },
+ {
+  "id": "bully",
+  "title": "Bully",
+  "genre": "openworld",
+  "note": "A boarding-school sandbox: pranks, classes, cliques, and a surprisingly warm coming-of-age arc on a New England campus. Comic, autumnal art direction. Story about 15 hours; suits players who want open-world structure in a smaller, funnier package.",
+  "wikidata": {
+   "id": "Q822849",
+   "page": "Bully (video game)"
+  },
+  "steam": {
+   "id": 12200,
+   "name": "Bully: Scholarship Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "l-a-noire",
+  "title": "L.A. Noire",
+  "genre": "openworld",
+  "note": "A 1940s detective game about reading faces: interrogate suspects, spot lies, and work cases through rain-lacquered postwar Los Angeles. Film-noir presentation with motion-captured performances. About 25 hours; suits players who want investigation and story over combat systems.",
+  "wikidata": {
+   "id": "Q1129094",
+   "page": "L.A. Noire"
+  }
+ },
+ {
+  "id": "mafia",
+  "title": "Mafia",
+  "genre": "openworld",
+  "note": "The 2002 gangster story of a taxi driver who rises through a 1930s crime family, told with movie-quality direction for its era: tailored suits, rain-slick streets, and consequence. Driving and third-person shooting frame the set-pieces. Around 12 to 15 hours; suits players who want a structured, story-led crime drama rather than a sandbox toy box.",
+  "wikidata": {
+   "id": "Q213217",
+   "page": "Mafia (video game)"
+  }
+ },
+ {
+  "id": "mafia-definitive-edition",
+  "title": "Mafia: Definitive Edition",
+  "genre": "openworld",
+  "note": "The 2020 remake of the 2002 gangster classic: a taxi driver's rise through a 1930s crime family, retold with modern cinematics, period cars, and a faithful, tragic script. About 12 hours; suits players who want a story-led crime drama rather than a systems sandbox.",
+  "wikidata": {
+   "id": "Q94628102",
+   "page": "Mafia: Definitive Edition"
+  },
+  "steam": {
+   "id": 1030840,
+   "name": "Mafia: Definitive Edition"
+  }
+ },
+ {
+  "id": "mafia-ii",
+  "title": "Mafia II",
+  "genre": "openworld",
+  "note": "A 1940s-50s mob story of two friends climbing and drowning in Empire Bay's winter streets, tightly scripted and cinematic. Cold, film-grain art direction. About 12 to 15 hours; suits players who want a linear, well-acted crime drama rather than a systems sandbox.",
+  "wikidata": {
+   "id": "Q59154",
+   "page": "Mafia II"
+  },
+  "steam": {
+   "id": 50130,
+   "name": "Mafia II (Classic)",
+   "scope": true
+  }
+ },
+ {
+  "id": "just-cause-2",
+  "title": "Just Cause 2",
+  "genre": "openworld",
+  "note": "A tropical island sandbox built on the grappling hook and parachute: tether cars to helicopters, topple bases, and cause physics chaos for fun. Saturated tropical postcard art. 20-plus hours of story and far more of messing around; suits players who want sandbox spectacle with minimal friction.",
+  "wikidata": {
+   "id": "Q1114167",
+   "page": "Just Cause 2"
+  }
+ },
+ {
+  "id": "saints-row-iv",
+  "title": "Saints Row IV",
+  "genre": "openworld",
+  "note": "A superhero-parody sandbox: super-speed, super-jumps, and alien-simulation hijinks with total freedom of tone. Bright, ridiculous comic styling. Story about 15 hours; suits players who want silly, self-aware open-world power fantasy.",
+  "wikidata": {
+   "id": "Q13060351",
+   "page": "Saints Row IV"
+  },
+  "steam": {
+   "id": 206420,
+   "name": "Saints Row IV: Re-Elected",
+   "scope": true
+  }
+ },
+ {
+  "id": "sleeping-dogs",
+  "title": "Sleeping Dogs",
+  "genre": "openworld",
+  "note": "An undercover-cop drama in a Hong Kong of neon markets and rooftop chases, with weighty martial-arts combat. Rainy, neon-slick city art. About 15 hours; suits players who want a tight crime story with hand-to-hand combat as the highlight.",
+  "wikidata": {
+   "id": "Q960786",
+   "page": "Sleeping Dogs (video game)"
+  }
+ },
+ {
+  "id": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "genre": "openworld",
+  "note": "The Renaissance revenge story that defined the series: parkour across Florence and Venice, villa upgrades, and a two-decade personal arc. Sun-washed Italian Renaissance art. About 20 hours; suits players who want historical stealth-sandbox storytelling at its most formative.",
+  "wikidata": {
+   "id": "Q211735",
+   "page": "Assassin's Creed II"
+  },
+  "steam": {
+   "id": 33230,
+   "name": "Assassin's Creed 2"
+  }
+ },
+ {
+  "id": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "genre": "openworld",
+  "note": "A pirate-freedom sandbox: captain a brig, board men-of-war, and sing shanties across a Caribbean of cays and storms. Gorgeous tropical water rendering. About 25 hours; suits players who want naval open-world adventure with light stealth structure.",
+  "wikidata": {
+   "id": "Q6052688",
+   "page": "Assassin's Creed IV: Black Flag"
+  }
+ },
+ {
+  "id": "middle-earth-shadow-of-mordor",
+  "title": "Middle-earth: Shadow of Mordor",
+  "genre": "openworld",
+  "note": "A Tolkien-themed action sandbox built on a nemesis system: orc captains remember your defeats, gain scars, and rise through a hierarchy you disrupt. Grimy Mordor art with strong combat flow. About 20 hours; suits players who want personal emergent rivalries in their action games.",
+  "wikidata": {
+   "id": "Q15709637",
+   "page": "Middle-earth: Shadow of Mordor"
+  }
+ },
+ {
+  "id": "dying-light",
+  "title": "Dying Light",
+  "genre": "openworld",
+  "note": "A first-person parkour zombie survival game: daytime scavenging runs become terrified night sprints. Sun-bleached slum-and-city art with brutal nights. 30-plus hours; suits players who want movement skills and genuine dread in the same loop.",
+  "wikidata": {
+   "id": "Q13415292",
+   "page": "Dying Light"
+  }
+ },
+ {
+  "id": "yakuza-0",
+  "title": "Yakuza 0",
+  "genre": "openworld",
+  "note": "A 1980s Tokyo crime drama of neon back alleys, bubble-economy excess, and karaoke, with brutal brawler combat and dozens of absurd side stories. Gorgeous, dense city blocks. 30-plus hours; suits players who want tonal whiplash between melodrama and comedy done sincerely.",
+  "wikidata": {
+   "id": "Q17634308",
+   "page": "Yakuza 0"
+  }
+ },
+ {
+  "id": "resident-evil-1996",
+  "title": "Resident Evil",
+  "genre": "horror",
+  "note": "The 1996 survival-horror original: a mansion investigation where ammunition is scarce, camera angles hide threats, and inventory management is a resource puzzle. Its stiff voice acting and tank controls are part of the charm. A first run takes 6 to 8 hours; suits players who want the B-movie roots of the genre and don't mind dated controls.",
+  "wikidata": {
+   "id": "Q1248594",
+   "page": "Resident Evil (1996 video game)"
+  }
+ },
+ {
+  "id": "resident-evil-remake",
+  "title": "Resident Evil (2002 remake)",
+  "genre": "horror",
+  "note": "The faithful remake of the original mansion incident: fixed camera angles, deliberate tank controls, scarce ammo, and genuinely oppressive atmosphere rebuilt with modern-era production values. Spooky, slow-burn, and precise. About 8 to 10 hours; suits players who want classic survival-horror puzzles and tension rather than action.",
+  "wikidata": {
+   "id": "Q622336",
+   "page": "Resident Evil (2002 video game)"
+  },
+  "steam": {
+   "id": 304240,
+   "name": "Resident Evil (2002 remake)"
+  }
+ },
+ {
+  "id": "resident-evil-2-2019-remake",
+  "title": "Resident Evil 2 (2019 remake)",
+  "genre": "horror",
+  "note": "The 2019 remake of the Raccoon City escape: two interlocking campaigns, scarce ammo, and a relentless stalker in a rain-soaked police station. Photoreal dread and tight resource tension. About 8 to 10 hours per character; suits players who want modern survival horror done at top craft.",
+  "wikidata": {
+   "id": "Q54920200",
+   "page": "Resident Evil 2 (2019 video game)"
+  }
+ },
+ {
+  "id": "resident-evil-7-biohazard",
+  "title": "Resident Evil 7: Biohazard",
+  "genre": "horror",
+  "note": "The series' first-person reboot: a plantation household of fungal horrors, home-movie grime, and scarce escapes. Claustrophobic southern-gothic art. About 8 hours; suits players who want intimate, terrifying survival horror over action.",
+  "wikidata": {
+   "id": "Q24577667",
+   "page": "Resident Evil 7: Biohazard"
+  }
+ },
+ {
+  "id": "dead-space-2023-remake",
+  "title": "Dead Space (2023 remake)",
+  "genre": "horror",
+  "note": "The rebuilt 2008 sci-fi horror: an engineer repairs a mining ship overrun by reanimated corpses, dismembering limbs in zero gravity. Industrial dread and seamless single-shot presentation. About 12 hours; suits players who want atmospheric sci-fi horror with tactile, precise combat.",
+  "wikidata": {
+   "id": "Q107616212",
+   "page": "Dead Space (2023 video game)"
+  }
+ },
+ {
+  "id": "amnesia-the-dark-descent",
+  "title": "Amnesia: The Dark Descent",
+  "genre": "horror",
+  "note": "The 2010 horror landmark: no weapons, a sanity meter, and a lantern with finite oil in a Prussian castle's flooded depths. First-person helplessness as design. About 8 hours; suits players who want pure vulnerable horror and can accept puzzle detours.",
+  "wikidata": {
+   "id": "Q22986",
+   "page": "Amnesia: The Dark Descent"
+  }
+ },
+ {
+  "id": "soma",
+  "title": "SOMA",
+  "genre": "horror",
+  "note": "A philosophical sci-fi horror at the bottom of the ocean after humanity ends: monstrosities with human memories and questions about consciousness. Rust-and-bioluminescence art. About 9 hours; suits players who want ideas-driven dread, with an optional monster-free mode.",
+  "wikidata": {
+   "id": "Q15121353",
+   "page": "Soma (video game)"
+  }
+ },
+ {
+  "id": "alan-wake",
+  "title": "Alan Wake",
+  "genre": "horror",
+  "note": "A thriller-horror about a writer whose horror novel starts coming true in a Pacific Northwest town of possessed locals and vanishing daylight. The flashlight is as important as the revolver, and Twin Peaks-style tone carries the story. About 12 hours; suits players who want atmospheric narrative horror with cinematic TV-episode structure.",
+  "wikidata": {
+   "id": "Q575505",
+   "page": "Alan Wake"
+  },
+  "steam": {
+   "id": 108710,
+   "name": "Alan Wake"
+  }
+ },
+ {
+  "id": "alan-wake-2",
+  "title": "Alan Wake 2",
+  "genre": "horror",
+  "note": "A survival-horror story told across two investigators: an FBI agent tracking a ritual murderer in Pacific Northwest woods, and a writer trapped in a shifting nightmare. Live-action interludes, darkness that must be burned away with a flashlight, and bold, surreal art direction. About 20 hours; suits players who want narrative-heavy horror with real atmosphere over combat depth.",
+  "wikidata": {
+   "id": "Q108417001",
+   "page": "Alan Wake 2"
+  }
+ },
+ {
+  "id": "fatal-frame-ii-crimson-butterfly",
+  "title": "Fatal Frame II: Crimson Butterfly",
+  "genre": "horror",
+  "note": "A Japanese horror classic where your only weapon is a camera that photographs ghosts in a fog-bound village ritual. Soft, mournful imagery and genuine dread. About 10 hours; suits players who want atmospheric, slow-burn horror with a unique mechanic.",
+  "wikidata": {
+   "id": "Q2289776",
+   "page": "Fatal Frame II: Crimson Butterfly"
+  }
+ },
+ {
+  "id": "darkwood",
+  "title": "Darkwood",
+  "genre": "horror",
+  "note": "A top-down survival horror of Polish forest days and barricaded nights: hallucination, paranoia, and scarcity in ramshackle hideouts. Bleak, scratchy art with sound design that does the scaring. About 20 hours; suits players who want dread from systems and suggestion, not jumpscares.",
+  "wikidata": {
+   "id": "Q26694917",
+   "page": "Darkwood"
+  }
+ },
+ {
+  "id": "bloodborne",
+  "title": "Bloodborne",
+  "genre": "rpg",
+  "note": "A gothic-victorian action RPG of aggressive combat, blood echoes, and cosmic horror beneath the cobblestones. Fog-choked architecture and masterful art direction. About 40 hours; suits players who want combat that rewards constant attack and atmosphere that rots beautifully.",
+  "wikidata": {
+   "id": "Q17154554",
+   "page": "Bloodborne"
+  }
+ },
+ {
+  "id": "demon-s-souls-2020-remake",
+  "title": "Demon's Souls (2020 remake)",
+  "genre": "rpg",
+  "note": "The 2020 rebuild of the 2009 original: five grim kingdoms, world-tendency risk, and uncompromising boss design in lavish, fog-heavy presentation. About 30 hours; suits players who want the foundational Souls loop with the best-looking horror-fantasy on the platform.",
+  "wikidata": {
+   "id": "Q96227146",
+   "page": "Demon's Souls (2020 video game)"
+  }
+ },
+ {
+  "id": "dark-souls-ii-scholar-of-the-first-sin",
+  "title": "Dark Souls II: Scholar of the First Sin",
+  "genre": "rpg",
+  "note": "The enhanced edition of the third Souls game to release: a crumbling kingdom, a hollowing curse, and the series' widest build variety. About 40 hours; suits players who want slower, more methodical combat and an extensive DLC gauntlet.",
+  "wikidata": {
+   "id": "Q3702740",
+   "page": "Dark Souls II"
+  },
+  "steam": {
+   "id": 335300,
+   "name": "DARK SOULS II: Scholar of the First Sin",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "armored-core-vi-fires-of-rubicon",
+  "title": "Armored Core VI: Fires of Rubicon",
+  "genre": "rpg",
+  "note": "A mech action game of building custom machines and mastering stagger-break combat against corporate armies on a ruined rust planet. Slick, industrial mecha art. About 25 hours; suits players who want speed, customization, and demanding boss design without the RPG layer.",
+  "wikidata": {
+   "id": "Q115641899",
+   "page": "Armored Core VI: Fires of Rubicon"
+  }
+ },
+ {
+  "id": "nioh-2",
+  "title": "Nioh 2",
+  "genre": "rpg",
+  "note": "A Sengoku-era action RPG of yokai-slaying, stance-switching combat, and loot-heavy character builds. Demonic, ornate Japanese art with deep systems. 50-plus hours; suits players who want combat depth somewhere between Souls games and character-action titles.",
+  "wikidata": {
+   "id": "Q67482292",
+   "page": "Nioh 2"
+  },
+  "steam": {
+   "id": 1325200,
+   "name": "Nioh 2 – The Complete Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "lies-of-p",
+  "title": "Lies of P",
+  "genre": "rpg",
+  "note": "A Belle Epoque puppet-themed action RPG: precise parry-and-charge combat in a rain-slick city of decaying automata. Elegant, grim storybook art. About 30 hours; suits players who want a well-crafted, morally inquisitive take on the Souls formula.",
+  "wikidata": {
+   "id": "Q109820884",
+   "page": "Lies of P"
+  }
+ },
+ {
+  "id": "black-myth-wukong",
+  "title": "Black Myth: Wukong",
+  "genre": "rpg",
+  "note": "An action RPG based on Journey to the West: staff-combat transformations and spectacular boss duels across Chinese myth landscapes. Gorgeous, cinematic rendering. About 40 hours; suits players who want demanding, boss-focused action and mythic spectacle.",
+  "wikidata": {
+   "id": "Q98582386",
+   "page": "Black Myth: Wukong"
+  }
+ },
+ {
+  "id": "diablo-ii-resurrected",
+  "title": "Diablo II: Resurrected",
+  "genre": "rpg",
+  "note": "The 2000 action-RPG landmark remastered: five acts of click-to-kill hordes, rune-word crafting, and the loot system that defined a genre. Gothic, grim sprite art rebuilt in high definition. 30-plus hours per playthrough; suits players who want the loot loop's origin with modern conveniences.",
+  "wikidata": {
+   "id": "Q105592900",
+   "page": "Diablo II: Resurrected"
+  },
+  "steam": {
+   "id": 2536520,
+   "name": "Diablo II: Resurrected – Infernal Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "grim-dawn",
+  "title": "Grim Dawn",
+  "genre": "rpg",
+  "note": "A Victorian-gothic action RPG of dual-class combinations, faction reputation, and a corpse-strewn world of eldritch invasion. Muted, overcast art. 40-plus hours; suits players who want action-RPG play with deeper build theory and a lonelier tone.",
+  "wikidata": {
+   "id": "Q5609186",
+   "page": "Grim Dawn"
+  }
+ },
+ {
+  "id": "titan-quest-anniversary-edition",
+  "title": "Titan Quest Anniversary Edition",
+  "genre": "rpg",
+  "note": "An action RPG tour of ancient myth: Greece, Egypt, Asia, and Hades, with class hybrids and bright, sunlit temple backdrops. 30-plus hours; suits players who want the Diablo loop with mythological sightseeing and co-op.",
+  "wikidata": {
+   "id": "Q118905576",
+   "label": "Titan Quest Anniversary Edition"
+  },
+  "steam": {
+   "id": 475150,
+   "name": "Titan Quest Anniversary Edition",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "torchlight-ii",
+  "title": "Torchlight II",
+  "genre": "rpg",
+  "note": "A bright, fast action RPG of pets, fishing, and colorful dungeon delving, with easy mod support. Cartoon-saturated art that leans cheerful. About 25 hours; suits players who want breezy loot grinding with co-op friends.",
+  "wikidata": {
+   "id": "Q226805",
+   "page": "Torchlight II"
+  }
+ },
+ {
+  "id": "last-epoch",
+  "title": "Last Epoch",
+  "genre": "rpg",
+  "note": "A time-travel action RPG with some of the genre's deepest skill trees: each skill evolves its own subtree across eras of a broken world. Clean, readable art. 40-plus hours; suits players who want build-crafting depth and offline-friendly loot play.",
+  "wikidata": {
+   "id": "Q65040605",
+   "page": "Last Epoch"
+  }
+ },
+ {
+  "id": "monster-hunter-world",
+  "title": "Monster Hunter: World",
+  "genre": "rpg",
+  "note": "The series' accessible breakthrough: study monster behaviors, craft gear from their parts, and hunt in living ecosystems solo or with friends. Detailed, naturalistic creature art. 50-plus hours of hunts; suits players who want methodical, knowledge-based boss combat without narrative pressure.",
+  "wikidata": {
+   "id": "Q30252256",
+   "page": "Monster Hunter: World"
+  }
+ },
+ {
+  "id": "dragon-s-dogma-dark-arisen",
+  "title": "Dragon’s Dogma: Dark Arisen",
+  "genre": "rpg",
+  "note": "An action RPG famous for grabbing onto monsters and climbing them mid-fight, with a pawn companion system that learns your habits. A vast, treacherously dark fantasy overworld. About 40 hours with the expansion dungeon; suits players who want systemic combat spectacle over narrative pacing.",
+  "wikidata": {
+   "id": "Q3083413",
+   "page": "Dragon's Dogma"
+  },
+  "steam": {
+   "id": 367500,
+   "name": "Dragon’s Dogma: Dark Arisen",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "hades-ii",
+  "title": "Hades II",
+  "genre": "rpg",
+  "note": "The sequel roguelike: play a witch of the underworld, weaving arcana, Olympian blessings, and hexes through a moonlit war on Chronos. The same superb comic art and songwriting with a new cast. Dozens of runs; suits players who want the first game's loop with magic-driven combat and a fuller story arc.",
+  "wikidata": {
+   "id": "Q115641620",
+   "page": "Hades II"
+  }
+ },
+ {
+  "id": "max-payne",
+  "title": "Max Payne",
+  "genre": "action",
+  "note": "The 2001 noir shooter that invented bullet-time ballet: dive through snowy New York apartments in slow motion, reading graphic-novel panels between chapters. Grim, snowbound, self-parodying noir art. About 8 hours; suits players who want stylish third-person shooting and comic-book melodrama.",
+  "wikidata": {
+   "id": "Q1175156",
+   "page": "Max Payne (video game)"
+  },
+  "steam": {
+   "id": 12140,
+   "name": "Max Payne"
+  }
+ },
+ {
+  "id": "max-payne-2-the-fall-of-max-payne",
+  "title": "Max Payne 2: The Fall of Max Payne",
+  "genre": "action",
+  "note": "A film-noir shooter built on slow-motion dives, physics-driven gunfights, and a tragic love story told through hard-boiled comic panels. Rain-grey New York art direction and bullet-time that still feels great. About 8 hours; suits players who want stylish third-person shooting with a self-aware, melancholy tone.",
+  "wikidata": {
+   "id": "Q946795",
+   "page": "Max Payne 2: The Fall of Max Payne"
+  },
+  "steam": {
+   "id": 12150,
+   "name": "Max Payne 2: The Fall of Max Payne"
+  }
+ },
+ {
+  "id": "max-payne-3",
+  "title": "Max Payne 3",
+  "genre": "action",
+  "note": "The 2012 sequel: slow-motion gunplay in sun-scorched Sao Paulo favelas, with cinematic presentation and crunchy shooting. Bleak, sweat-and-neon art direction. About 12 hours; suits players who want stylish shooter mechanics with a self-loathing protagonist taken seriously.",
+  "wikidata": {
+   "id": "Q736040",
+   "page": "Max Payne 3"
+  }
+ },
+ {
+  "id": "hitman-blood-money",
+  "title": "Hitman: Blood Money",
+  "genre": "action",
+  "note": "A stealth sandbox of assassinations in New Orleans cathedrals and Las Vegas casinos: disguises, accident kills, and silent ratings. Clean, theatrical art direction. About 12 hours; suits players who want methodical planning and emergent stealth kills.",
+  "wikidata": {
+   "id": "Q239889",
+   "page": "Hitman: Blood Money"
+  }
+ },
+ {
+  "id": "hitman-world-of-assassination",
+  "title": "Hitman World of Assassination",
+  "genre": "action",
+  "note": "The trilogy in one package: huge replayable levels from Paris to Dartmoor, with disguise improvisation, escalation modes, and a living world of targets. Glossy, precise globe-trotting art. 50-plus hours of campaigns and modes; suits players who want social-stealth puzzle boxes.",
+  "wikidata": {
+   "id": "Q96216496",
+   "page": "Hitman 3"
+  },
+  "steam": {
+   "id": 1659040,
+   "name": "HITMAN World of Assassination",
+   "storeRelease": true
+  }
+ },
+ {
+  "id": "splinter-cell-chaos-theory",
+  "title": "Splinter Cell: Chaos Theory",
+  "genre": "action",
+  "note": "The series' high point: light and sound as mechanics, nonlethal takedowns, and multi-solution levels from banks to lighthouses. Moody, tech-noir night art. About 12 hours; suits players who want pure stealth with patient, systemic design.",
+  "wikidata": {
+   "id": "Q533304",
+   "page": "Tom Clancy's Splinter Cell: Chaos Theory"
+  }
+ },
+ {
+  "id": "metal-gear-solid-2-sons-of-liberty",
+  "title": "Metal Gear Solid 2: Sons of Liberty",
+  "genre": "action",
+  "note": "A 2001 stealth game of tanker and plant missions, AI musings, and metafictional games with the player, wrapped in tight sneaking mechanics. Sleek, cinematic art. About 15 hours; suits players who want audacious ideas and can embrace narrative weirdness.",
+  "wikidata": {
+   "id": "Q907226",
+   "page": "Metal Gear Solid 2: Sons of Liberty"
+  }
+ },
+ {
+  "id": "metal-gear-solid-v-the-phantom-pain",
+  "title": "Metal Gear Solid V: The Phantom Pain",
+  "genre": "action",
+  "note": "An open-world stealth sandbox: helicopter insertions, buddy systems, balloon extraction, and base-building across Afghan and African landscapes. Bleak, cinematic war art. 40-plus hours; suits players who want systemic stealth playgrounds and tactical improvisation.",
+  "wikidata": {
+   "id": "Q717600",
+   "page": "Metal Gear Solid V: The Phantom Pain"
+  }
+ },
+ {
+  "id": "metal-gear-rising-revengeance",
+  "title": "Metal Gear Rising: Revengeance",
+  "genre": "action",
+  "note": "A hyper-aggressive character-action spinoff: blade-mode slicing, parry duels, and cyborg philosophy shouted over metal tracks. Slick, over-the-top presentation. About 8 hours; suits players who want fast, demanding swordplay with self-aware spectacle.",
+  "wikidata": {
+   "id": "Q930345",
+   "page": "Metal Gear Rising: Revengeance"
+  }
+ },
+ {
+  "id": "batman-arkham-asylum",
+  "title": "Batman: Arkham Asylum",
+  "genre": "action",
+  "note": "The game that cracked superhero combat: a contained island asylum where free-flowing brawls, predator stealth in rafters, and detective riddles interleave. Gothic art-deco interiors and a perfectly cast rogue's gallery. About 12 hours; suits players who want the definitive stealth-brawler foundation.",
+  "wikidata": {
+   "id": "Q746228",
+   "page": "Batman: Arkham Asylum"
+  },
+  "steam": {
+   "id": 35140,
+   "name": "Batman: Arkham Asylum"
+  }
+ },
+ {
+  "id": "batman-arkham-city",
+  "title": "Batman: Arkham City",
+  "genre": "action",
+  "note": "An open prison district of Gotham where free-flowing melee, predator stealth, and the grapple-hook glide loop between scripted set-pieces. Gothic art deco architecture and a strong rogue's gallery cast. The main story is about 12 hours, with substantial side content; suits players who want superhero power fantasy with genuinely good brawling.",
+  "wikidata": {
+   "id": "Q288811",
+   "page": "Batman: Arkham City"
+  },
+  "steam": {
+   "id": 200260,
+   "name": "Batman: Arkham City"
+  }
+ },
+ {
+  "id": "uncharted-2-among-thieves",
+  "title": "Uncharted 2: Among Thieves",
+  "genre": "action",
+  "note": "A blockbuster treasure-hunt adventure: train-top brawls, collapsing temples, and a sharp banter-led script. Cinematic, painterly set-pieces. About 12 hours; suits players who want action-movie pacing and can forgive linear corridors.",
+  "wikidata": {
+   "id": "Q17146",
+   "page": "Uncharted 2: Among Thieves"
+  }
+ },
+ {
+  "id": "uncharted-4-a-thief-s-end",
+  "title": "Uncharted 4: A Thief's End",
+  "genre": "action",
+  "note": "The swan-song adventure: pirate legends, Madagascar driving, and a mature family drama beneath the set-pieces. Gorgeously detailed tropical art. About 15 hours; suits players who want polished cinematic adventure with quieter emotional stakes.",
+  "wikidata": {
+   "id": "Q16681843",
+   "page": "Uncharted 4: A Thief's End"
+  }
+ },
+ {
+  "id": "god-of-war-2005",
+  "title": "God of War (2005)",
+  "genre": "action",
+  "note": "The 2005 origin: a Spartan demigod's rampage through Greek myth, with combo-driven combat, cinematic executions, and temple-scale puzzles. Marble-and-blood art direction. About 10 hours; suits players who want raw, theatrical action and genre-defining scale.",
+  "wikidata": {
+   "id": "Q817369",
+   "page": "God of War (2005 video game)"
+  }
+ },
+ {
+  "id": "god-of-war-2018",
+  "title": "God of War (2018)",
+  "genre": "action",
+  "note": "The Norse reinvention: a father and son journey through forests and dwarven realms, with over-the-shoulder combat and heavy narrative craft. Cinematic one-shot presentation. About 25 hours; suits players who want character-driven action with stunning production values.",
+  "wikidata": {
+   "id": "Q18345138",
+   "page": "God of War (2018 video game)"
+  }
+ },
+ {
+  "id": "god-of-war-ragnarok",
+  "title": "God of War Ragnarök",
+  "genre": "action",
+  "note": "The Norse saga's conclusion: bigger realms, companion-rich quests, and weighty axe-and-spear combat across nine realms. Lavish, mythic art direction. About 30 hours; suits players who want the story ended with even more spectacle.",
+  "wikidata": {
+   "id": "Q99397916",
+   "page": "God of War Ragnarök"
+  }
+ },
+ {
+  "id": "devil-may-cry-3-special-edition",
+  "title": "Devil May Cry 3: Special Edition",
+  "genre": "action",
+  "note": "The prequel that defined stylish action: stance-switching weapons, a ranking system for flair, and famously tough encounters in a gothic tower. About 12 hours; suits players who want to master expressive combat systems and don't mind difficulty spikes.",
+  "wikidata": {
+   "id": "Q112064791",
+   "label": "Devil May Cry 3: Special Edition"
+  },
+  "steam": {
+   "id": 6550,
+   "name": "Devil May Cry® 3 Special Edition"
+  }
+ },
+ {
+  "id": "devil-may-cry-5",
+  "title": "Devil May Cry 5",
+  "genre": "action",
+  "note": "Three playable stylists, missions graded on flair, and some of the smoothest character-action combat available, set in a demonic urban invasion. Glossy, hyper-detailed art. About 12 hours; suits players who want style-meter mastery and replay value.",
+  "wikidata": {
+   "id": "Q55076932",
+   "page": "Devil May Cry 5"
+  }
+ },
+ {
+  "id": "bayonetta",
+  "title": "Bayonetta",
+  "genre": "action",
+  "note": "A witch-action landmark: dodge-offset combos, hair-finishers, and a gleeful, campy tone in immaculate presentation. About 12 hours; suits players who want over-the-top, mechanically deep action and don't mind maximal camp.",
+  "wikidata": {
+   "id": "Q791569",
+   "page": "Bayonetta (video game)"
+  }
+ },
+ {
+  "id": "ninja-gaiden-black",
+  "title": "Ninja Gaiden Black",
+  "genre": "action",
+  "note": "The 2005 Xbox benchmark for demanding action combat: dodge windows, weapon stances, and relentless enemies in moody temple-and-city settings. About 15 to 20 hours; suits players who want hard-won mastery and will practice.",
+  "wikidata": {
+   "id": "Q6043187",
+   "label": "Ninja Gaiden Black"
+  }
+ },
+ {
+  "id": "nier-automata",
+  "title": "NieR: Automata",
+  "genre": "action",
+  "note": "An action RPG of androids versus machines on a ruined Earth, with genre-hopping chapters, philosophical writing, and multiple endings that reframe the whole game. Bleak-beautiful art with an exceptional score. About 25 hours per route across several routes; suits players who want ideas and melancholy with their combat.",
+  "wikidata": {
+   "id": "Q21078985",
+   "page": "Nier: Automata"
+  },
+  "steam": {
+   "id": 524220,
+   "name": "NieR:Automata™"
+  }
+ },
+ {
+  "id": "prince-of-persia-the-sands-of-time",
+  "title": "Prince of Persia: The Sands of Time",
+  "genre": "action",
+  "note": "The 2003 acrobatic adventure: wall-runs, time-rewind, and charming banter-led palace intrigue in sun-washed Persian architecture. About 10 hours; suits players who want fluid, forgiving platform-combat and a fairy-tale tone.",
+  "wikidata": {
+   "id": "Q715292",
+   "page": "Prince of Persia: The Sands of Time"
+  }
+ },
+ {
+  "id": "tomb-raider-1996",
+  "title": "Tomb Raider",
+  "genre": "action",
+  "note": "The 1996 original that made archaeological platforming out of grid-based tomb geometry, swim-able caverns, and precise jumping, with deadly traps replacing most combat pressure. Low-poly grandeur and one of gaming's first true action heroines. About 12 to 15 hours; suits players who want deliberate, puzzle-heavy exploration with period-charming controls.",
+  "wikidata": {
+   "id": "Q317620",
+   "page": "Tomb Raider (1996 video game)"
+  }
+ },
+ {
+  "id": "tomb-raider-ii",
+  "title": "Tomb Raider II",
+  "genre": "action",
+  "note": "The 1997 sequel widens the formula: bigger levels, vehicles, flares that cast real shadows, and globe-trotting from Venice to Tibet in search of a mythical dagger. Its scale and variety still impress despite blocky art. Around 15 hours; suits players who want ambitious, adventure-movie level design and can tolerate 90s precision jumping.",
+  "wikidata": {
+   "id": "Q816451",
+   "page": "Tomb Raider II"
+  }
+ },
+ {
+  "id": "tomb-raider-iii",
+  "title": "Tomb Raider III",
+  "genre": "action",
+  "note": "The 1998 entry pushes difficulty hard: Nevada, London, Antarctica, and the South Pacific, with secret-heavy levels, punishing saves, and new moves like crouching and monkey-swinging. Grittier palette, same grand tomb geometry. Expect 15-plus hours; suits veterans of the first two games who want the trilogy's toughest exploration.",
+  "wikidata": {
+   "id": "Q1123794",
+   "page": "Tomb Raider III"
+  }
+ },
+ {
+  "id": "star-wars-jedi-fallen-order",
+  "title": "Star Wars Jedi: Fallen Order",
+  "genre": "action",
+  "note": "A Star Wars Metroidvania-lite: saber combat with parry rhythm, planets that open up as powers return, and a fugitive-padawan story. Lush, detailed environments. About 15 to 20 hours; suits players who want exploration and lightsaber fantasy over pure difficulty.",
+  "wikidata": {
+   "id": "Q55449345",
+   "page": "Star Wars Jedi: Fallen Order"
+  }
+ },
+ {
+  "id": "control",
+  "title": "Control",
+  "genre": "action",
+  "note": "A supernatural action game in a shape-shifting brutalist headquarters: telekinetic combat, modular guns, and document-scattered lore about objects of power. Striking concrete-and-gold art. About 20 hours; suits players who want atmospheric world-building and crunchy gunplay.",
+  "wikidata": {
+   "id": "Q54935655",
+   "page": "Control (video game)"
+  },
+  "steam": {
+   "id": 870780,
+   "name": "CONTROL Ultimate Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "ghost-of-tsushima",
+  "title": "Ghost of Tsushima",
+  "genre": "action",
+  "note": "An open-world samurai epic of Mongol invasion on a stylized Japanese island: duels, stealth, and wind-guided exploration. Painterly, seasonal art direction. About 30 hours; suits players who want beautiful exploration and cinematic katana fantasy.",
+  "wikidata": {
+   "id": "Q42564798",
+   "page": "Ghost of Tsushima"
+  }
+ },
+ {
+  "id": "marvel-s-spider-man",
+  "title": "Marvel's Spider-Man",
+  "genre": "action",
+  "note": "A swing-first superhero sandbox: web-zipping across Manhattan, gadget-rich combat, and a warm Peter Parker story. Bright, polished comic-film art. About 20 hours; suits players who want movement joy and accessible superhero spectacle.",
+  "wikidata": {
+   "id": "Q25340029",
+   "page": "Marvel's Spider-Man (video game)"
+  }
+ },
+ {
+  "id": "star-wars-republic-commando",
+  "title": "Star Wars: Republic Commando",
+  "genre": "action",
+  "note": "A squad-based shooter from a clone commando's view: tac-visors, order chatter, and grimy, atmospheric war zones between Geonosis and a ghost ship. About 8 hours; suits players who want tight squad FPS with a hardened, serious Star Wars tone.",
+  "wikidata": {
+   "id": "Q862542",
+   "page": "Star Wars: Republic Commando"
+  }
+ },
+ {
+  "id": "shadow-tactics-blades-of-the-shogun",
+  "title": "Shadow Tactics: Blades of the Shogun",
+  "genre": "action",
+  "note": "A real-time tactics game of five specialists sneaking through Edo-era fortresses: synchronized takedowns, distractions, and meticulous guard-pattern reading. Beautiful miniature-diorama art. About 25 hours; suits players who want stealth-planning puzzles in a living diorama.",
+  "wikidata": {
+   "id": "Q28032616",
+   "page": "Shadow Tactics: Blades of the Shogun"
+  }
+ },
+ {
+  "id": "final-fantasy-x",
+  "title": "Final Fantasy X",
+  "genre": "jrpg",
+  "note": "A turn-based JRPG about guardians escorting a summoner on a pilgrimage across a tropical-sad world, with a sphere-grid leveling system and water-sport minigames. Lush, sun-and-melancholy art direction. About 40 to 50 hours; suits players who want character-focused story and methodical, positional combat.",
+  "wikidata": {
+   "id": "Q223381",
+   "page": "Final Fantasy X"
+  }
+ },
+ {
+  "id": "final-fantasy-tactics",
+  "title": "Final Fantasy Tactics",
+  "genre": "jrpg",
+  "note": "A grid-based tactical JRPG of medieval class warfare, framed as a historian's chronicle: zodiac-timed turn combat, deep job building, and famously political writing. Rich, tapestry-like isometric art. About 40 hours; suits players who want chess-like battles and dense, serious storytelling.",
+  "wikidata": {
+   "id": "Q591378",
+   "page": "Final Fantasy Tactics"
+  }
+ },
+ {
+  "id": "dragon-quest-xi-s",
+  "title": "Dragon Quest XI S: Echoes of an Elusive Age",
+  "genre": "jrpg",
+  "note": "A warm, classical turn-based JRPG of a chosen hero's journey through candy-colored villages and dramatic coasts, with generous systems and a 2D-mode novelty. Bright, painterly Akira Toriyama art. About 60 hours; suits players who want a comforting, traditional story-first adventure.",
+  "wikidata": {
+   "id": "Q125554306",
+   "label": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition"
+  },
+  "steam": {
+   "id": 1295510,
+   "name": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition"
+  }
+ },
+ {
+  "id": "chrono-cross",
+  "title": "Chrono Cross",
+  "genre": "jrpg",
+  "note": "The 1999 follow-up to Chrono Trigger: parallel-world travel, 40-plus recruitable characters, and an element-based turn system across gorgeous tropical-island backdrops. About 35 hours; suits players who want atmospheric, unconventional JRPG structure and don't need the first game's straightforwardness.",
+  "wikidata": {
+   "id": "Q1088142",
+   "page": "Chrono Cross"
+  }
+ },
+ {
+  "id": "xenoblade-chronicles-definitive-edition",
+  "title": "Xenoblade Chronicles: Definitive Edition",
+  "genre": "jrpg",
+  "note": "A sprawling open-world JRPG of standing on the backs of colossal titans, chain-attacking colossal beasts, and a strongly voiced revenge-and-belonging story. Sweeping, anime-inflected vistas with an acclaimed score. About 60 to 80 hours; suits players who want huge worlds, MMO-style combat, and long narrative payoffs.",
+  "wikidata": {
+   "id": "Q1287714",
+   "page": "Xenoblade Chronicles (video game)"
+  }
+ },
+ {
+  "id": "earthbound",
+  "title": "EarthBound",
+  "genre": "jrpg",
+  "note": "The 1994 suburban-surrealist RPG: a kid with a baseball bat walks an American-styled world of hippies, cults, and polite strangeness, with rolling-HP meter combat. Naive, charming pixel art with a weird, funny soul. About 25 hours; suits players who want offbeat humor and sincere warmth.",
+  "wikidata": {
+   "id": "Q2529000",
+   "page": "EarthBound"
+  }
+ },
+ {
+  "id": "suikoden-ii",
+  "title": "Suikoden II",
+  "genre": "jrpg",
+  "note": "A 1999 political JRPG about war, loyalty, and an army you recruit one character at a time, 108 in all, with town-building and a genuinely moving story. Delicate 16-bit pixel art. About 40 hours; suits players who want ensemble casts and war drama with quiet emotional weight.",
+  "wikidata": {
+   "id": "Q3503174",
+   "page": "Suikoden II"
+  }
+ },
+ {
+  "id": "pokemon-gold",
+  "title": "Pokémon Gold",
+  "genre": "jrpg",
+  "note": "The Game Boy Color adventure across Johto: catch, train, and trade creatures through turn-based battles, gyms, and a day-night cycle that was new for its time. Soft pastel pixel art and a gentle tone. The main quest takes about 25 to 30 hours; suits players who want classic, unhurried creature collecting with two full regions.",
+  "wikidata": {
+   "id": "Q837346",
+   "page": "Pokémon Gold and Silver"
+  }
+ },
+ {
+  "id": "pokemon-silver",
+  "title": "Pokémon Silver",
+  "genre": "jrpg",
+  "note": "The sister version to Pokémon Gold, with the same Johto region, day-night cycle, breeding, and held items, plus version-exclusive creatures that decide which cartridge you pick. Calm, colorful pixel-art adventuring. Around 25 to 30 hours for the main journey; suits players who want the era-defining creature RPG at its most complete for the handheld.",
+  "wikidata": {
+   "id": "Q837346",
+   "page": "Pokémon Gold and Silver"
+  }
+ },
+ {
+  "id": "pokemon-heartgold",
+  "title": "Pokémon HeartGold",
+  "genre": "jrpg",
+  "note": "The Nintendo DS remake of Pokémon Gold: the Johto region rebuilt with modern series systems, a companion Pokémon that walks beside you, and two regions to explore. Warm, bright DS-era art. The main story runs 30 to 40 hours; suits players who want the most generous, content-rich classic-style Pokémon adventure.",
+  "wikidata": {
+   "id": "Q611189",
+   "page": "Pokémon HeartGold and SoulSilver"
+  }
+ },
+ {
+  "id": "pokemon-soulsilver",
+  "title": "Pokémon SoulSilver",
+  "genre": "jrpg",
+  "note": "The DS remake of Pokémon Silver, functionally identical to HeartGold but with different version-exclusive creatures to trade for. Same two-region journey, following companion Pokémon, and turn-based battles. About 30 to 40 hours; suits players who want the benchmark of the series' older formula with quality-of-life comforts.",
+  "wikidata": {
+   "id": "Q611189",
+   "page": "Pokémon HeartGold and SoulSilver"
+  }
+ },
+ {
+  "id": "shin-megami-tensei-iii-nocturne",
+  "title": "Shin Megami Tensei III: Nocturne",
+  "genre": "jrpg",
+  "note": "A demon-negotiating dungeon RPG in a post-apocalyptic Tokyo turned womb of a new world: recruit monsters, choose a philosophy, and endure brutal encounters. Dark, minimal, striking art direction. About 50 hours; suits players who want bleak challenge and mythological systems over character banter.",
+  "wikidata": {
+   "id": "Q1067771",
+   "page": "Shin Megami Tensei III: Nocturne"
+  }
+ },
+ {
+  "id": "valkyria-chronicles",
+  "title": "Valkyria Chronicles",
+  "genre": "jrpg",
+  "note": "A turn-based tactical RPG framed as a wartime sketchbook: watercolor art, squad-members with quirks, and a hybrid of positioning and third-person shooting. About 25 hours; suits players who want approachable tactics with a gentle, human war story.",
+  "wikidata": {
+   "id": "Q1154150",
+   "page": "Valkyria Chronicles (video game)"
+  }
+ },
+ {
+  "id": "vagrant-story",
+  "title": "Vagrant Story",
+  "genre": "jrpg",
+  "note": "A 2000 dungeon-crawling action RPG of a breaker of seals in a ruined city, with limb-targeted combat, weapon crafting, and terse Shakespearean dialogue. Dark, ornate pre-rendered art. About 25 hours; suits players who want moody, systems-dense cult classics.",
+  "wikidata": {
+   "id": "Q1536626",
+   "page": "Vagrant Story"
+  }
+ },
+ {
+  "id": "terraria",
+  "title": "Terraria",
+  "genre": "simulation",
+  "note": "A 2D sandbox of digging, building, and boss fights: tunnel out a world, gear up through tiers, and build whatever you like alone or with friends. Chunky, cheerful pixel art. No ending, 100-plus hours easily; suits players who want exploration and creation in equal measure.",
+  "wikidata": {
+   "id": "Q332697",
+   "page": "Terraria"
+  }
+ },
+ {
+  "id": "valheim",
+  "title": "Valheim",
+  "genre": "simulation",
+  "note": "A Viking survival game of tenth-world exile: gather, build longhouses, sail, and fell biome bosses with friends. Misty, low-poly-but-atmospheric art that runs anywhere. Each boss is 10-plus hours of prep; suits players who want cooperative survival with real building craft.",
+  "wikidata": {
+   "id": "Q105100327",
+   "page": "Valheim"
+  }
+ },
+ {
+  "id": "subnautica",
+  "title": "Subnautica",
+  "genre": "simulation",
+  "note": "An underwater survival game on an alien ocean planet: dive deeper to find answers while managing oxygen, hunger, and dread. Gorgeous bioluminescent reefs and genuinely scary depth. About 30 to 40 hours; suits players who want exploration-driven survival with a real mystery.",
+  "wikidata": {
+   "id": "Q21039915",
+   "page": "Subnautica"
+  }
+ },
+ {
+  "id": "project-zomboid",
+  "title": "Project Zomboid",
+  "genre": "simulation",
+  "note": "An isometric zombie survival sim where you will die eventually: loot houses, barricade, farm, and manage boredom, depression, and wounds. Grimly detailed, quietly comic pixel art. Endless sandbox runs; suits players who want systems-heavy survival and self-made stories.",
+  "wikidata": {
+   "id": "Q3603390",
+   "page": "Project Zomboid"
+  }
+ },
+ {
+  "id": "satisfactory",
+  "title": "Satisfactory",
+  "genre": "simulation",
+  "note": "A first-person factory builder on an alien planet: mine, refine, automate conveyor networks into mountains of parts, and gawk at the scale. Bright, jungle-canyon art. Sessions are endless; a factory is 50-plus hours; suits players who want 3D optimization play with a zen pace.",
+  "wikidata": {
+   "id": "Q62049495",
+   "page": "Satisfactory"
+  }
+ },
+ {
+  "id": "factorio",
+  "title": "Factorio",
+  "genre": "simulation",
+  "note": "The definitive automation game: build conveyor cities, trains, and circuits to launch a rocket, then rebuild it better. Functional, legible sprite art that hides astonishing depth. A first rocket is 30-plus hours; suits players who love systems that scale and problems that fight back.",
+  "wikidata": {
+   "id": "Q16972008",
+   "page": "Factorio"
+  }
+ },
+ {
+  "id": "rimworld",
+  "title": "RimWorld",
+  "genre": "simulation",
+  "note": "A colony-sim storyteller: crash-landed survivors with traits build a base, farm, trade, and endure raids, weather, and their own moods. Minimal, expressive art with a wry tone. Sessions are endless; suits players who want emergent stories and granular systems.",
+  "wikidata": {
+   "id": "Q19581568",
+   "page": "RimWorld"
+  }
+ },
+ {
+  "id": "dwarf-fortress",
+  "title": "Dwarf Fortress",
+  "genre": "simulation",
+  "note": "The deepest simulation in games: a dwarven fortress with individual histories, moods, and catastrophes, in ASCII or tileset form. Steep, alien, and endlessly generative. Sessions are endless; suits players who want simulation depth over presentation and don't mind reading.",
+  "wikidata": {
+   "id": "Q248810",
+   "page": "Dwarf Fortress"
+  },
+  "steam": {
+   "id": 975370,
+   "name": "Dwarf Fortress",
+   "scope": true
+  }
+ },
+ {
+  "id": "cities-skylines",
+  "title": "Cities: Skylines",
+  "genre": "simulation",
+  "note": "A city builder of roads, zoning, transit, and utilities, with a mod scene that adds everything else. Clean, readable simulation-visualizer art. A mature city takes 10-plus hours; suits players who want traffic-flow puzzles and civic design without disaster pressure.",
+  "wikidata": {
+   "id": "Q18149274",
+   "page": "Cities: Skylines"
+  }
+ },
+ {
+  "id": "simcity-2000",
+  "title": "SimCity 2000",
+  "genre": "simulation",
+  "note": "The 1993 city-builder classic: zone, tax, and watch your metropolis grow from hamlet to arcologies, with newspaper headlines that mock your choices. Iconic isometric pixel art. Sessions run 5-plus hours; suits players who want relaxed retro planning with real systemic feedback.",
+  "wikidata": {
+   "id": "Q1767176",
+   "page": "SimCity 2000"
+  }
+ },
+ {
+  "id": "the-sims-2",
+  "title": "The Sims 2",
+  "genre": "simulation",
+  "note": "The peak of life simulation: households with wants, fears, genetics, and generational drama in a suburban dollhouse. Expressive cartoon-real 3D art. Sessions are endless; suits players who want emergent family stories and domestic sandbox comedy.",
+  "wikidata": {
+   "id": "Q182771",
+   "page": "The Sims 2"
+  },
+  "steam": {
+   "id": 3314070,
+   "name": "The Sims™ 2 Legacy Collection",
+   "scope": true
+  }
+ },
+ {
+  "id": "openttd-transport-tycoon-deluxe",
+  "title": "OpenTTD",
+  "genre": "simulation",
+  "note": "The open-source refinement of the transport tycoon classic: build rail webs, bus lines, and air freight empires against a business calendar. Clean, functional pixel art with endless mod graphics. Sessions run 3-plus hours; suits players who want logistics optimization with a steady pace.",
+  "wikidata": {
+   "id": "Q725120",
+   "page": "OpenTTD"
+  }
+ },
+ {
+  "id": "rollercoaster-tycoon-2",
+  "title": "RollerCoaster Tycoon 2",
+  "genre": "simulation",
+  "note": "The 2002 park-management classic: design coasters piece by piece, price the fries, and keep guests from drowning in your ponds. Bright isometric pixel art and physics that delight. Scenarios run 2 to 4 hours; suits players who want playful engineering and gentle management.",
+  "wikidata": {
+   "id": "Q928874",
+   "page": "RollerCoaster Tycoon 2"
+  },
+  "steam": {
+   "id": 285330,
+   "name": "RollerCoaster Tycoon® 2: Triple Thrill Pack",
+   "scope": true
+  }
+ },
+ {
+  "id": "anno-1800",
+  "title": "Anno 1800",
+  "genre": "simulation",
+  "note": "An industrial-era city builder of production chains, trade routes, and colonial expeditions, with gorgeous period harbor art. A thriving metropolis takes 15-plus hours; suits players who want beautiful, layered economic planning at a contemplative pace.",
+  "wikidata": {
+   "id": "Q52432849",
+   "page": "Anno 1800"
+  }
+ },
+ {
+  "id": "frostpunk",
+  "title": "Frostpunk",
+  "genre": "simulation",
+  "note": "A society-survival city builder in a volcanic winter: heat is life, laws are leverage, and every choice costs someone. Bleak, painterly Victorian art. A scenario runs 5 to 10 hours; suits players who want moral weight in their management decisions.",
+  "wikidata": {
+   "id": "Q50356175",
+   "page": "Frostpunk"
+  }
+ },
+ {
+  "id": "kenshi",
+  "title": "Kenshi",
+  "genre": "simulation",
+  "note": "A brutal post-apocalyptic sandbox with no chosen one: be a trader, slave, samurai, or warlord in a harsh sword-punk desert that does not care about you. Spare, dusty art. Runs are endless; suits players who want emergent struggle stories and total self-direction.",
+  "wikidata": {
+   "id": "Q60770258",
+   "page": "Kenshi (video game)"
+  }
+ },
+ {
+  "id": "the-long-dark",
+  "title": "The Long Dark",
+  "genre": "simulation",
+  "note": "A quiet survival game in frozen post-crash Canada: cold, hunger, wolves, and navigation by landmark through beautiful, empty wilderness. Watercolor-quiet art and contemplative dread. Runs are endless; suits players who want meditative survival without zombies.",
+  "wikidata": {
+   "id": "Q18085691",
+   "page": "The Long Dark"
+  }
+ },
+ {
+  "id": "euro-truck-simulator-2",
+  "title": "Euro Truck Simulator 2",
+  "genre": "simulation",
+  "note": "A trucking sim across a scaled Europe: haul cargo, obey speed cameras, upgrade rigs, and build your own company. Calm, meticulously detailed road-trip art. Sessions run 1 to 3 hours; suits players who want relaxing, focused routine with real depth.",
+  "wikidata": {
+   "id": "Q2632206",
+   "page": "Euro Truck Simulator 2"
+  }
+ },
+ {
+  "id": "freelancer",
+  "title": "Freelancer",
+  "genre": "space",
+  "note": "A 2003 space trading and combat sandbox: fly single-seat ships between nebulae, smuggle, bounty-hunt, and follow a corporate-conspiracy story. Colorful, cinematic starfields. Story about 20 hours, sandbox endless; suits players who want mouse-driven space simming with charm.",
+  "wikidata": {
+   "id": "Q937066",
+   "page": "Freelancer (video game)"
+  }
+ },
+ {
+  "id": "freespace-2",
+  "title": "Freespace 2",
+  "genre": "space",
+  "note": "The 1999 space-combat benchmark: huge capital-ship battles, beam cannons, and squadron drama across nebula-lit campaigns. Still the genre's visual and pacing standard. About 20 hours; suits players who want WWII-style dogfighting scaled to star destroyers.",
+  "wikidata": {
+   "id": "Q1354428",
+   "page": "FreeSpace 2"
+  }
+ },
+ {
+  "id": "star-wars-tie-fighter",
+  "title": "Star Wars: TIE Fighter",
+  "genre": "space",
+  "note": "The 1994 classic where you fly for the Empire: shield management, laser targeting, and a campaign of loyal service with a surprisingly moral frame. Clean, functional cockpit art. About 15 hours; suits players who want space combat with genuine simulation bones.",
+  "wikidata": {
+   "id": "Q55312",
+   "page": "Star Wars: TIE Fighter"
+  },
+  "steam": {
+   "id": 355250,
+   "name": "STAR WARS™: TIE Fighter Special Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "kerbal-space-program",
+  "title": "Kerbal Space Program",
+  "genre": "space",
+  "note": "A physics sandbox of rocketry: build ships from parts, learn orbital mechanics by failure, and land on moons with little green astronauts. Cheerful cartoon-presented hard science. Programs run dozens of hours; suits players who want real aerospace learning through comedy.",
+  "wikidata": {
+   "id": "Q1471545",
+   "page": "Kerbal Space Program"
+  }
+ },
+ {
+  "id": "microsoft-flight-simulator-2020",
+  "title": "Microsoft Flight Simulator (2020)",
+  "genre": "space",
+  "note": "A photoreal planet-scale flight sim: the whole Earth rendered from live data, real weather, and faithful aircraft systems. Demanding on hardware, transcendent in the air. Sessions run 1 to 4 hours; suits players who want relaxation and technical depth in equal parts.",
+  "wikidata": {
+   "id": "Q69523972",
+   "page": "Microsoft Flight Simulator (2020 video game)"
+  },
+  "steam": {
+   "id": 1250410,
+   "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "dcs-world",
+  "title": "DCS World",
+  "genre": "space",
+  "note": "A study-level combat flight simulator: full-fidelity aircraft systems, real procedures, and demanding but rewarding missions. Serious military avionics presentation. Sessions run 1 to 3 hours; suits players who want to actually learn to fly a fighter.",
+  "wikidata": {
+   "id": "Q684607",
+   "page": "Digital Combat Simulator"
+  },
+  "steam": {
+   "id": 223750,
+   "name": "DCS World Steam Edition",
+   "scope": true
+  }
+ },
+ {
+  "id": "no-man-s-sky",
+  "title": "No Man's Sky",
+  "genre": "space",
+  "note": "A procedurally generated galaxy of 18 quintillion planets to name, build on, and fly between, matured by years of free updates into a full survival sandbox. Saturated, dreamlike art. Sessions are endless; suits players who want exploration at cosmic scale with cozy base building.",
+  "wikidata": {
+   "id": "Q15297043",
+   "page": "No Man's Sky"
+  }
+ },
+ {
+  "id": "starsector",
+  "title": "Starsector",
+  "genre": "space",
+  "note": "A space RPG of fleet command, smuggling, and faction wars in a decaying sector: real-time ship combat with flux management and deep outfitting. Functional, flavorful 2D art. Runs are endless; suits players who want trading-combat sandboxes with systemic depth.",
+  "wikidata": {
+   "id": "Q96406433",
+   "page": "Starsector"
+  }
+ },
+ {
+  "id": "the-secret-of-monkey-island",
+  "title": "The Secret of Monkey Island",
+  "genre": "adventure",
+  "note": "The 1990 point-and-click that set adventure-comedy's gold standard: a would-be pirate learns swordfighting by insult, sails with a crew of oddballs, and faces a ghost pirate. Warm Caribbean pixel art. About 8 hours; suits players who want witty puzzles over difficulty.",
+  "wikidata": {
+   "id": "Q179247",
+   "page": "The Secret of Monkey Island"
+  }
+ },
+ {
+  "id": "monkey-island-2-lechucks-revenge",
+  "title": "Monkey Island 2: LeChuck's Revenge",
+  "genre": "adventure",
+  "note": "Pirate-wannabe Guybrush Threepwood hunts a legendary treasure while his ghostly rival pursues him, through insult-swordfighting, inventory puzzles, and some of the sharpest comedy writing in games. Rich, painterly Caribbean backdrops. About 8 to 10 hours; suits players who want witty point-and-click puzzles and don't mind the series' playful illogic.",
+  "wikidata": {
+   "id": "Q841755",
+   "page": "Monkey Island 2: LeChuck's Revenge"
+  }
+ },
+ {
+  "id": "day-of-the-tentacle",
+  "title": "Day of the Tentacle",
+  "genre": "adventure",
+  "note": "The 1993 time-travel cartoon adventure: three friends across colonial, present, and future versions of one mansion, with brilliantly silly puzzles. Bold, rubbery comic art, remastered. About 8 hours; suits players who want lucid, laugh-out-loud puzzle design.",
+  "wikidata": {
+   "id": "Q845645",
+   "page": "Day of the Tentacle"
+  },
+  "steam": {
+   "id": 388210,
+   "name": "Day of the Tentacle Remastered",
+   "scope": true
+  }
+ },
+ {
+  "id": "indiana-jones-and-the-fate-of-atlantis",
+  "title": "Indiana Jones and the Fate of Atlantis",
+  "genre": "adventure",
+  "note": "A 1992 adventure of Nazi-chasing archaeology across the Mediterranean, with three path styles (fists, wits, teamwork) that change the journey. Warm comic-book art. About 10 hours; suits players who want classic puzzle adventure with a matinee tone.",
+  "wikidata": {
+   "id": "Q74401",
+   "page": "Indiana Jones and the Fate of Atlantis"
+  }
+ },
+ {
+  "id": "full-throttle",
+  "title": "Full Throttle",
+  "genre": "adventure",
+  "note": "A 1995 biker-noir adventure: chew gravel, ride chrome, and solve fight-club and engine puzzles in a leather-and-asphalt future. Moody, angular animation. About 6 hours; suits players who want a short, stylish, wholly confident story game.",
+  "wikidata": {
+   "id": "Q847471",
+   "page": "Full Throttle (1995 video game)"
+  }
+ },
+ {
+  "id": "sam-max-hit-the-road",
+  "title": "Sam & Max Hit the Road",
+  "genre": "adventure",
+  "note": "A 1993 adventure starring a dog in a suit and a hyperviolent rabbit detective, chasing a bigfoot hoax across cartoon America. Bright, anarchic comic art. About 8 hours; suits players who want surreal comedy puzzles.",
+  "wikidata": {
+   "id": "Q1430706",
+   "page": "Sam & Max Hit the Road"
+  }
+ },
+ {
+  "id": "myst",
+  "title": "Myst",
+  "genre": "adventure",
+  "note": "The 1993 island of mechanisms: a silent first-person puzzle world where books transport you to ages, and observation is the whole toolkit. Serene, precise, still atmospheric. About 7 to 10 hours; suits players who like patient exploration-led puzzles.",
+  "setup": "Steam release is the 2021 remake of the 1993 original.",
+  "wikidata": {
+   "id": "Q6497116",
+   "page": "Myst"
+  },
+  "steam": {
+   "id": 1255560,
+   "name": "Myst"
+  }
+ },
+ {
+  "id": "riven",
+  "title": "Riven",
+  "genre": "adventure",
+  "note": "The 1997 sequel to Myst: an island culture observed entirely through the environment, with puzzles that emerge from how the world actually works rather than from arbitrary locks. Pre-rendered, photorealistic-for-its-time stills create a quiet, archaeological mood. About 10 to 15 hours; suits patient players who want puzzles as world-building.",
+  "setup": "Steam release is the 2024 remake of the 1997 original.",
+  "wikidata": {
+   "id": "Q2265002",
+   "page": "Riven"
+  },
+  "steam": {
+   "id": 1255560,
+   "name": "Riven"
+  }
+ },
+ {
+  "id": "broken-sword-shadow-of-the-templars",
+  "title": "Broken Sword: Shadow of the Templars",
+  "genre": "adventure",
+  "note": "A 1996 point-and-click of Templar conspiracies across Paris and Syria, with strong voice work and a comic-strip art style. About 10 hours; suits players who want a gentle, well-told historical mystery.",
+  "wikidata": {
+   "id": "Q2291123",
+   "page": "Broken Sword: The Shadow of the Templars"
+  }
+ },
+ {
+  "id": "beneath-a-steel-sky",
+  "title": "Beneath a Steel Sky",
+  "genre": "adventure",
+  "note": "A 1994 cyberpunk adventure: an Australian wasteland native investigates a corporate megatower with a sardonic AI companion. Grimy, detailed comic art, free and remastered. About 8 hours; suits players who want classic dystopian puzzles without cost.",
+  "wikidata": {
+   "id": "Q816823",
+   "page": "Beneath a Steel Sky"
+  },
+  "steam": {
+   "id": 1368340,
+   "name": "Beneath a Steel Sky (1994)"
+  }
+ },
+ {
+  "id": "machinarium",
+  "title": "Machinarium",
+  "genre": "adventure",
+  "note": "A wordless robot-town puzzle adventure of hand-drawn rusty automatons, lead-sheet music, and gentle mechanical logic. Distinctive, textured art. About 5 hours; suits players who want charming, quiet puzzle exploration.",
+  "wikidata": {
+   "id": "Q856950",
+   "page": "Machinarium"
+  }
+ },
+ {
+  "id": "thimbleweed-park",
+  "title": "Thimbleweed Park",
+  "genre": "adventure",
+  "note": "A 2017 neo-noir adventure in the Twin Peaks tradition: two federal agents, a haunted town, and pixel-art chills with jokes. About 12 hours; suits players who want classic LucasArts structure with self-aware humor.",
+  "wikidata": {
+   "id": "Q18558295",
+   "page": "Thimbleweed Park"
+  }
+ },
+ {
+  "id": "dead-cells",
+  "title": "Dead Cells",
+  "genre": "indie",
+  "note": "A roguelike Metroidvania: fluid roll-and-attack combat, mutating weapon synergies, and a castle that rearranges every run. Neon pixel art with exceptional animation. Runs last 20 to 45 minutes; suits players who want fast combat with permanent progress options.",
+  "wikidata": {
+   "id": "Q30639210",
+   "page": "Dead Cells"
+  }
+ },
+ {
+  "id": "slay-the-spire",
+  "title": "Slay the Spire",
+  "genre": "indie",
+  "note": "The deckbuilding roguelike benchmark: draft cards, chain relics, and climb three bosses with escalating synergies. Clean, readable comic art. Runs last 45 to 90 minutes; suits players who want pure systemic puzzle play in short sessions.",
+  "wikidata": {
+   "id": "Q48078440",
+   "page": "Slay the Spire"
+  }
+ },
+ {
+  "id": "into-the-breach",
+  "title": "Into the Breach",
+  "genre": "indie",
+  "note": "A perfect-information tactics game: pilot mechs on an 8x8 grid, where every enemy move is telegraphed and every turn is a solvable puzzle. Crisp pixel art. Runs last 30 to 60 minutes; suits players who want chess-perfect tactical decisions.",
+  "wikidata": {
+   "id": "Q30591391",
+   "page": "Into the Breach"
+  }
+ },
+ {
+  "id": "the-binding-of-isaac-rebirth",
+  "title": "The Binding of Isaac: Rebirth",
+  "genre": "indie",
+  "note": "A dungeon-crawling roguelike of basement horrors: hundreds of item synergies that break the game in new ways each run. Grotesque-cute pixel art. Runs last 20 to 60 minutes; suits players who want item-combination chaos and high replay depth.",
+  "wikidata": {
+   "id": "Q16267631",
+   "page": "The Binding of Isaac: Rebirth"
+  }
+ },
+ {
+  "id": "spelunky",
+  "title": "Spelunky",
+  "genre": "indie",
+  "note": "The randomized cave-crawling benchmark: physics, traps, and emergent chaos in 4-level loops where any item can save or kill you. Tight, cheerful pixel art. Runs last 5 to 30 minutes; suits players who want mastery through repetition and improvised plans.",
+  "wikidata": {
+   "id": "Q2700296",
+   "page": "Spelunky"
+  }
+ },
+ {
+  "id": "vampire-survivors",
+  "title": "Vampire Survivors",
+  "genre": "indie",
+  "note": "A reverse-bullet-hell: thousands of bats and skeletons swarm in while your auto-attacking build snowballs into screen-filling chaos. Minimal, readable pixel art. Runs last 15 to 30 minutes; suits players who want low-effort, high-dopamine escalation.",
+  "wikidata": {
+   "id": "Q110726215",
+   "page": "Vampire Survivors"
+  }
+ },
+ {
+  "id": "balatro",
+  "title": "Balatro",
+  "genre": "indie",
+  "note": "A poker-themed roguelike deckbuilder: score increasingly impossible hands with jokers that rewrite the rules of poker itself. Slick, CRT-styled card table art. Runs last 30 to 90 minutes; suits players who want number-scaling puzzles with a casino glow.",
+  "wikidata": {
+   "id": "Q124357469",
+   "page": "Balatro"
+  }
+ },
+ {
+  "id": "hotline-miami",
+  "title": "Hotline Miami",
+  "genre": "indie",
+  "note": "A top-down ultraviolent puzzle of neon 1989 Miami: plan a two-second massacre, restart instantly, and dance to the soundtrack. Saturated, strobing art. Runs last 3 to 5 hours; suits players who want speed, style, and can handle the noise.",
+  "wikidata": {
+   "id": "Q3389836",
+   "page": "Hotline Miami"
+  }
+ },
+ {
+  "id": "superhot",
+  "title": "Superhot",
+  "genre": "indie",
+  "note": "A first-person shooter where time moves only when you move: dodge frozen bullets, grab pistols mid-air, and shatter like glass. Striking minimal white-and-red art. About 4 hours; suits players who want puzzle-action elegance in short bursts.",
+  "wikidata": {
+   "id": "Q16267745",
+   "page": "Superhot"
+  }
+ },
+ {
+  "id": "darkest-dungeon",
+  "title": "Darkest Dungeon",
+  "genre": "indie",
+  "note": "A gothic roguelike of stress, afflictions, and torchlight: lead doomed heroes through family estates where fear is a stat. Heavy-ink comic art and a famously grim narrator. Runs are endless; suits players who want tactical depth with oppressive atmosphere.",
+  "wikidata": {
+   "id": "Q16259390",
+   "page": "Darkest Dungeon"
+  }
+ },
+ {
+  "id": "risk-of-rain-2",
+  "title": "Risk of Rain 2",
+  "genre": "indie",
+  "note": "A 3D roguelike of exponential scaling: item stacks multiply into godhood while the difficulty clock climbs. Colorful, alien art. Runs last 30 to 60 minutes; suits players who want co-op chaos and snowballing builds.",
+  "wikidata": {
+   "id": "Q62569141",
+   "page": "Risk of Rain 2"
+  }
+ },
+ {
+  "id": "ftl-faster-than-light",
+  "title": "FTL: Faster Than Light",
+  "genre": "indie",
+  "note": "A starship roguelike: manage crew, power, and subsystems through a gauntlet of rebel pursuit, one bad fire spreading one bad decision. Clean, readable pixel art. Runs last 1 to 2 hours; suits players who want tense resource triage.",
+  "wikidata": {
+   "id": "Q4308783",
+   "page": "FTL: Faster Than Light"
+  }
+ },
+ {
+  "id": "noita",
+  "title": "Noita",
+  "genre": "indie",
+  "note": "A roguelike where every pixel is simulated: burn oil, melt rock, and craft wand spells that will eventually kill you spectacularly. Dense, magical pixel art. Runs last 10 to 40 minutes; suits players who love emergent physics and self-inflicted disasters.",
+  "wikidata": {
+   "id": "Q68680176",
+   "page": "Noita (video game)"
+  }
+ },
+ {
+  "id": "enter-the-gungeon",
+  "title": "Enter the Gungeon",
+  "genre": "indie",
+  "note": "A bullet-hell roguelike of dodge-rolling gunfights, secret-rich floors, and hundreds of pun-named firearms. Crisp, dense pixel art. Runs last 30 to 60 minutes; suits players who want twin-stick mastery and collectible depth.",
+  "wikidata": {
+   "id": "Q23759338",
+   "page": "Enter the Gungeon"
+  }
+ },
+ {
+  "id": "cave-story",
+  "title": "Cave Story",
+  "genre": "indie",
+  "note": "A 2004 freeware classic of a boy with a hat-gun in a floating island cave system, with multiple routes and endings decided by your choices. Sincere, carefully tuned pixel art. About 10 hours; suits players who want an earnest, complete action-adventure made by one person.",
+  "wikidata": {
+   "id": "Q1051853",
+   "page": "Cave Story"
+  }
+ },
+ {
+  "id": "super-mario-bros-3",
+  "title": "Super Mario Bros. 3",
+  "genre": "retro",
+  "note": "The 1990 NES pinnacle: eight themed worlds, the raccoon tail, mini-games, and secret whistles in immaculate sprite art. About 5 to 8 hours; suits players who want the most refined classic 2D Mario, approachable at any skill level.",
+  "wikidata": {
+   "id": "Q639619",
+   "page": "Super Mario Bros. 3"
+  }
+ },
+ {
+  "id": "sonic-the-hedgehog-3",
+  "title": "Sonic the Hedgehog 3",
+  "genre": "retro",
+  "note": "The Genesis high-water mark of momentum platforming: slopes, springs, and loops that reward keeping speed, plus shield powers and save slots. Bright sprite art and some of the console's most memorable music. A run through the zones takes 3 to 5 hours; suits players who want fast, kinetic retro platforming with hidden chaos emeralds to chase.",
+  "wikidata": {
+   "id": "Q856562",
+   "page": "Sonic the Hedgehog 3"
+  }
+ },
+ {
+  "id": "sonic-and-knuckles",
+  "title": "Sonic & Knuckles",
+  "genre": "retro",
+  "note": "The 1994 Genesis platformer with climbable walls, glide jumps, and the lock-on cartridge that fused with Sonic 3 into one epic. Its zones push the series' speed-and-altitude design to its 16-bit peak. A few hours per playthrough; suits players who want pure 90s console platforming and Knuckles' different routes through every level.",
+  "wikidata": {
+   "id": "Q40177",
+   "page": "Sonic & Knuckles"
+  }
+ },
+ {
+  "id": "streets-of-rage-2",
+  "title": "Streets of Rage 2",
+  "genre": "retro",
+  "note": "The 1992 side-scrolling brawler benchmark: four fighters, tight combos, two-player co-op, and a legendary Yuzo Koshiro soundtrack. Bold, neon-tinged sprite art. About 2 hours per run; suits players who want cooperative retro beat-em-ups with style.",
+  "wikidata": {
+   "id": "Q2569030",
+   "page": "Streets of Rage 2"
+  }
+ },
+ {
+  "id": "mega-man-2",
+  "title": "Mega Man 2",
+  "genre": "retro",
+  "note": "The 1988 NES classic: pick your order through eight robot-master stages, absorb their weapons, and face quick-draw bosses. Clean, colorful sprite work with one of gaming's best soundtracks. About 4 hours; suits players who want demanding but fair retro action.",
+  "wikidata": {
+   "id": "Q2014882",
+   "page": "Mega Man 2"
+  }
+ },
+ {
+  "id": "mega-man-x",
+  "title": "Mega Man X",
+  "genre": "retro",
+  "note": "The 1993 SNES reinvention: dash-jumping, wall-climbing, and armor upgrades through sleek futuristic stages. Sharp, kinetic sprite art. About 5 hours; suits players who want faster, more fluid retro action than the NES originals.",
+  "wikidata": {
+   "id": "Q1196400",
+   "page": "Mega Man X (video game)"
+  }
+ },
+ {
+  "id": "castlevania-iii-draculas-curse",
+  "title": "Castlevania III: Dracula's Curse",
+  "genre": "retro",
+  "note": "The 1989 NES high point of classic Castlevania: branching stage paths, three recruitable companion characters with different moves, and some of the 8-bit era's best music. Deliberate whip combat against pixel-perfect hazards. About 4 to 6 hours; suits players who want demanding retro action with route choice.",
+  "wikidata": {
+   "id": "Q2321818",
+   "page": "Castlevania III: Dracula's Curse"
+  }
+ },
+ {
+  "id": "castlevania-rondo-of-blood",
+  "title": "Castlevania: Rondo of Blood",
+  "genre": "retro",
+  "note": "The 1993 PC Engine classic: deliberate whip-and-jump action against Dracula's forces, with rescuable heroines who change how stages play, and a village to explore between levels. Vivid CD-era sprite art and a driving soundtrack. About 4 to 6 hours; suits players who want classic, exacting Castlevania before the series went open-ended.",
+  "wikidata": {
+   "id": "Q2421908",
+   "page": "Castlevania: Rondo of Blood"
+  }
+ },
+ {
+  "id": "castlevania-aria-of-sorrow",
+  "title": "Castlevania: Aria of Sorrow",
+  "genre": "retro",
+  "note": "A 2003 Game Boy Advance Metroidvania set in a future-gothic castle, where you absorb the souls of defeated monsters to build your own ability set. Tight GBA pixel art and an unusually grounded protagonist. About 8 to 10 hours; suits players who want a compact, collect-them-all castle crawl in the Symphony of the Night lineage.",
+  "wikidata": {
+   "id": "Q2291309",
+   "page": "Castlevania: Aria of Sorrow"
+  }
+ },
+ {
+  "id": "contra-iii-the-alien-wars",
+  "title": "Contra III: The Alien Wars",
+  "genre": "retro",
+  "note": "The 1992 SNES run-and-gun: climbing stages, rotating screens, two-player co-op, and weapons that feel great despite one-hit deaths. Detailed, explosive sprite art. About 2 hours; suits players who want cooperative retro intensity.",
+  "wikidata": {
+   "id": "Q1368099",
+   "page": "Contra III: The Alien Wars"
+  }
+ },
+ {
+  "id": "metal-slug-3",
+  "title": "Metal Slug 3",
+  "genre": "retro",
+  "note": "The 2000 arcade run-and-gun at its most lavish: hand-drawn sprites, absurd vehicles, and multiple branching routes with a friend. Gorgeous, obsessive pixel animation. About 2 hours; suits players who want arcade spectacle and co-op chaos.",
+  "wikidata": {
+   "id": "Q1334705",
+   "page": "Metal Slug 3"
+  }
+ },
+ {
+  "id": "ikaruga",
+  "title": "Ikaruga",
+  "genre": "retro",
+  "note": "The 2002 polarity shooter: absorb bullets of your own color, chain same-color kills, and chase perfect scores through gorgeous spiritual-Japan stages. Striking minimalist art. About 1 hour per credit; suits players who want scoring depth and pattern mastery.",
+  "wikidata": {
+   "id": "Q1658068",
+   "page": "Ikaruga"
+  }
+ },
+ {
+  "id": "gunstar-heroes",
+  "title": "Gunstar Heroes",
+  "genre": "retro",
+  "note": "The 1993 Genesis run-and-gun: weapon combinations, throws, and boss-rush intensity in Treasure's signature kinetic sprite style. About 2 hours; suits players who want frantic, joyful co-op action.",
+  "wikidata": {
+   "id": "Q1069752",
+   "page": "Gunstar Heroes"
+  }
+ },
+ {
+  "id": "r-type",
+  "title": "R-Type",
+  "genre": "retro",
+  "note": "The 1987 arcade shooter with the detachable Force pod: park it as a shield, launch it as a weapon, and memorize biomechanical stage patterns. Sparse, eerie H.R. Giger-style art. A credit is under an hour; mastering it takes far longer; suits players who want methodical shmup mastery.",
+  "wikidata": {
+   "id": "Q55673",
+   "page": "R-Type"
+  }
+ },
+ {
+  "id": "gradius-iii",
+  "title": "Gradius III",
+  "genre": "retro",
+  "note": "A vertical-scrolling shooter famous for its editable power-up bar, Moai heads, and bullet walls that demand memorization. SNES art with chunky biomechanical bosses and a relentless difficulty curve. Credit-fed, it's a few hours; one credit is a genuine feat; suits players who like arcade memorization challenges and classic power-up strategy.",
+  "wikidata": {
+   "id": "Q1194133",
+   "page": "Gradius III"
+  }
+ },
+ {
+  "id": "tetris",
+  "title": "Tetris",
+  "genre": "retro",
+  "note": "The falling-block puzzle in its purest form: rotate and stack tetrominoes, clear lines, and chase a high score that ends only when you do. Minimal geometry with infinite depth. Sessions run minutes; suits everyone, and rewards decades of practice.",
+  "wikidata": {
+   "id": "Q71910",
+   "page": "Tetris"
+  }
+ },
+ {
+  "id": "donkey-kong-country-2",
+  "title": "Donkey Kong Country 2",
+  "genre": "retro",
+  "note": "The 1994 sequel with pirate-themed levels, animal buddies, and pre-rendered sprite art that still looks rich. Moody, atmospheric: unusual for a mascot platformer. About 8 hours; suits players who want challenging, collectible-heavy 2D platforming.",
+  "wikidata": {
+   "id": "Q1072051",
+   "page": "Donkey Kong Country 2"
+  }
+ },
+ {
+  "id": "banjo-kazooie",
+  "title": "Banjo-Kazooie",
+  "genre": "retro",
+  "note": "The 1998 collect-a-thon: a bear, a bird, and a witch's lair full of jigsaw pieces, transformations, and sassy narration. Chunky, colorful 64-era art. About 12 hours; suits players who want warm, funny 3D platforming exploration.",
+  "wikidata": {
+   "id": "Q129000",
+   "page": "Banjo-Kazooie (video game)"
+  }
+ },
+ {
+  "id": "star-fox-64",
+  "title": "Star Fox 64",
+  "genre": "retro",
+  "note": "The 1995 rail shooter: barrel rolls, branching mission paths, and four-player dogfights, with crew chatter that made ships feel alive. Bright sci-fi art. About 2 hours per path; suits players who want replayable arcade shooting with personality.",
+  "wikidata": {
+   "id": "Q1141963",
+   "page": "Star Fox 64"
+  }
+ },
+ {
+  "id": "advance-wars",
+  "title": "Advance Wars",
+  "genre": "retro",
+  "note": "The 2001 GBA tactics classic: commander abilities, fog of war, and cartoon-army charm over rigorous turn-based math. Clean, bright sprite art. Campaign 20-plus hours; suits players who want approachable, deep tactics in portable doses.",
+  "wikidata": {
+   "id": "Q953229",
+   "page": "Advance Wars"
+  }
+ },
+ {
+  "id": "the-legend-of-zelda-link-s-awakening",
+  "title": "The Legend of Zelda: Link's Awakening",
+  "genre": "retro",
+  "note": "A dream-island Zelda remake of the Game Boy original: quirky villagers, dungeon gadgets, and a gentle melancholy under the cuteness. Polished toy-box 3D art. About 12 hours; suits players who want compact, charming dungeon adventure.",
+  "wikidata": {
+   "id": "Q1060323",
+   "page": "The Legend of Zelda: Link's Awakening"
+  }
+ }
+]
