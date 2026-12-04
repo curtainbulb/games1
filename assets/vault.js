@@ -719,19 +719,26 @@ byId('reset').addEventListener('click', resetFilters);
 byId('empty-reset').addEventListener('click', resetFilters);
 byId('random').addEventListener('click', randomPick);
 const moreSentinel = byId('more-sentinel');
-if (moreSentinel && 'IntersectionObserver' in window) {
-  const loadMore = (entries) => {
-    if (!entries.some((entry) => entry.isIntersecting)) return;
-    if (byId('more-row').hidden || visible >= matches.length) return;
+const LOOKAHEAD = 480;
+function nearSentinel() {
+  const row = byId('more-row');
+  return !row.hidden && visible < matches.length && row.getBoundingClientRect().top < window.innerHeight + LOOKAHEAD;
+}
+function fill() {
+  let guard = 0;
+  while (nearSentinel() && guard < 12) {
     showMore();
-  };
-  new IntersectionObserver(loadMore, { rootMargin: '480px 0px' }).observe(moreSentinel);
+    guard += 1;
+  }
+}
+if (moreSentinel && 'IntersectionObserver' in window) {
+  new IntersectionObserver((entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    fill();
+  }, { rootMargin: `${LOOKAHEAD}px 0px` }).observe(moreSentinel);
+  window.addEventListener('resize', fill, { passive: true });
 } else if (moreSentinel) {
-  moreSentinel.closest('main')?.addEventListener('scroll', () => {
-    if (byId('more-row').hidden || visible >= matches.length) return;
-    const row = byId('more-row');
-    if (row.getBoundingClientRect().top < window.innerHeight + 480) showMore();
-  }, { passive: true });
+  moreSentinel.closest('main')?.addEventListener('scroll', () => { if (nearSentinel()) fill(); }, { passive: true });
 }
 byId('retry').addEventListener('click', () => { byId('retry').dataset.attempted = 'true'; void loadCatalogue(); });
 

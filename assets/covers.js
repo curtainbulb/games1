@@ -18,7 +18,9 @@ const KEY_STORAGE = 'canon_vault_cover_key_v1';
 const ASKED_SESSION = 'canon_vault_cover_asked_v1';
 const TARGET = 2 / 3;
 const DRIFT = 0.10;
-const MIN_HEIGHT = 320;
+const MAX_DRIFT = 0.25;
+const MIN_WIDTH = 200;
+const MIN_HEIGHT = 400;
 const MAX_CONCURRENT = 3;
 const HOST_GAP = 250;
 
@@ -110,16 +112,16 @@ async function tmdbImage(title) {
   return hit ? `https://image.tmdb.org/t/p/w780${hit.poster_path}` : null;
 }
 
-function probe(url, bestDrift) {
+function measure(url, bestDrift) {
   return new Promise((done) => {
     const image = new Image();
     const timer = setTimeout(() => { image.src = ''; done(null); }, 12000);
     image.onload = () => {
       clearTimeout(timer);
       const { naturalWidth: w, naturalHeight: h } = image;
-      if (!w || !h || h < MIN_HEIGHT || h <= w) return done(null);
-      if (drift(w, h) >= bestDrift) return done(null);
-      done(url);
+      if (!w || !h || w < MIN_WIDTH || h < MIN_HEIGHT || h <= w) return done(null);
+      if (drift(w, h) >= Math.min(bestDrift, MAX_DRIFT)) return done(null);
+      done({ url, w, h });
     };
     image.onerror = () => { clearTimeout(timer); done(null); };
     image.src = url;
@@ -141,14 +143,19 @@ async function resolve(id, image) {
     () => wikipediaImage(game.title),
     () => tmdbImage(game.title),
   ];
+  const candidates = [];
   for (const source of sources) {
     const url = await source().catch(() => null);
-    const upgraded = url && await probe(url, best);
-    if (upgraded) {
-      resolved.set(id, upgraded);
-      apply(id, upgraded);
-      return;
-    }
+    if (!url || candidates.some((c) => c.url === url)) continue;
+    const hit = await measure(url, best);
+    if (hit) candidates.push(hit);
+  }
+  if (candidates.length) {
+    candidates.sort((a, b) => b.h - a.h || drift(a.w, a.h) - drift(b.w, b.h));
+    const winner = candidates[0];
+    resolved.set(id, winner.url);
+    apply(id, winner.url);
+    return;
   }
   resolved.set(id, null);
   maybeAskForKey();
@@ -202,7 +209,7 @@ function queue(id) {
   if (resolved.has(id) || pending.includes(id) || inflight.has(id)) return;
   const game = games.get(id);
   if (game && !game.deviates && !game.coverNull) return;
-  if (!game && !images.has(id)) return;
+  if (!game && !images.has(id) && !frames.has(id)) return;
   pending.push(id);
   if (dataReady) pump();
 }
