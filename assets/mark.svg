@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <rect width="16" height="16" fill="#0a0a16"/>
-  <rect x="1" y="1" width="14" height="14" fill="#1a1834"/>
-  <rect x="1" y="1" width="14" height="1" fill="#f18101"/>
-  <rect x="1" y="14" width="14" height="1" fill="#e65902"/>
-  <rect x="1" y="1" width="1" height="14" fill="#f18101"/>
-  <rect x="14" y="1" width="1" height="14" fill="#e65902"/>
-  <rect x="4" y="4" width="8" height="8" fill="#470760"/>
-  <rect x="6" y="6" width="4" height="4" fill="#6a0b79"/>
-  <rect x="7" y="7" width="2" height="2" fill="#ecc99f"/>
-  <rect x="7" y="9" width="2" height="2" fill="#6a0b79"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <rect width="16" height="16" rx="3.5" fill="#0a0a16"/>
+  <rect x="1.25" y="1.25" width="13.5" height="13.5" rx="2.75" fill="none" stroke="#f18101" stroke-width="1.5"/>
+  <rect x="4.25" y="4.25" width="7.5" height="7.5" rx="1.75" fill="#470760"/>
+  <circle cx="8" cy="8" r="1.9" fill="#ecc99f"/>
+  <circle cx="8" cy="8" r="0.8" fill="#f18101"/>
 </svg>
