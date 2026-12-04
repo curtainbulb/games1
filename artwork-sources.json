@@ -30,11 +30,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/57300/library_600x900.jpg",
   "width": 300
  },
- "anno-1800": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/916440/library_600x900.jpg",
-  "width": 300
- },
  "aoe2": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/813780/library_600x900.jpg",
@@ -90,19 +85,9 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/200260/library_600x900.jpg",
   "width": 300
  },
- "battletech": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/637090/library_600x900.jpg",
-  "width": 300
- },
  "bayonetta": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/460790/library_600x900.jpg",
-  "width": 300
- },
- "beneath-a-steel-sky": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1368340/library_600x900.jpg",
   "width": 300
  },
  "bg2": {
@@ -170,11 +155,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/7940/library_600x900.jpg",
   "width": 300
  },
- "castlevania-aria-of-sorrow": {
-  "height": 256,
-  "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/AriaofSorrowCover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
- },
  "castlevania-iii-draculas-curse": {
   "height": 377,
   "source": "https://upload.wikimedia.org/wikipedia/en/9/95/Castlevania_III_Dracula%27s_Curse.jpg",
@@ -196,19 +176,9 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900.jpg",
   "width": 300
  },
- "chrono-cross": {
-  "height": 900,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1133760/library_600x900_2x.jpg",
-  "width": 600
- },
  "chrono-trigger": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/613830/library_600x900.jpg",
-  "width": 300
- },
- "cities-skylines": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/255710/library_600x900.jpg",
   "width": 300
  },
  "civ": {
@@ -236,25 +206,10 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1677280/library_600x900.jpg",
   "width": 300
  },
- "command-conquer-generals": {
-  "height": 363,
-  "source": "https://upload.wikimedia.org/wikipedia/en/0/0f/Cncgen-win-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
- },
- "command-conquer-generals-zero-hour": {
-  "height": 364,
-  "source": "https://upload.wikimedia.org/wikipedia/en/2/20/Cncgzh-win-cover.jpg",
-  "width": 273
- },
  "command-conquer-red-alert-2": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2229850/library_600x900.jpg",
   "width": 300
- },
- "command-conquer-yuris-revenge": {
-  "height": 364,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/d2/Cncyr-cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
  },
  "contra-iii-the-alien-wars": {
   "height": 364,
@@ -264,21 +219,6 @@
  "control": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg",
-  "width": 300
- },
- "counter-strike": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
-  "width": 300
- },
- "counter-strike-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
-  "width": 300
- },
- "counter-strike-source": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/240/library_600x900.jpg",
   "width": 300
  },
  "crusader-kings-iii": {
@@ -300,11 +240,6 @@
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
   "width": 300
- },
- "cyberpunk-2077-phantom-liberty": {
-  "height": 365,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/de/Cyberpunk_2077_Phantom_Liberty_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 273
  },
  "dao": {
   "height": 450,
@@ -339,11 +274,6 @@
  "day-of-the-tentacle": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/388210/library_600x900.jpg",
-  "width": 300
- },
- "dcs-world": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/223750/library_600x900.jpg",
   "width": 300
  },
  "dead-cells": {
@@ -452,11 +382,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/519860/library_600x900.jpg",
   "width": 300
  },
- "dwarf-fortress": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/975370/library_600x900.jpg",
-  "width": 300
- },
  "dying-light": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900.jpg",
@@ -472,19 +397,9 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg",
   "width": 300
  },
- "elden-ring-shadow-of-the-erdtree": {
-  "height": 355,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/de/Elden-Ring-Shadow-of-the-Erdtree-cover-art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 280
- },
  "enter-the-gungeon": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/311690/library_600x900.jpg",
-  "width": 300
- },
- "euro-truck-simulator-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/227300/library_600x900.jpg",
   "width": 300
  },
  "europa-universalis-iv": {
@@ -496,11 +411,6 @@
   "height": 361,
   "source": "https://upload.wikimedia.org/wikipedia/en/1/15/FEAR_DVD_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "width": 258
- },
- "factorio": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/427520/library_600x900.jpg",
-  "width": 300
  },
  "fallout": {
   "height": 450,
@@ -567,11 +477,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/273620/library_600x900.jpg",
   "width": 300
  },
- "frostpunk": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
-  "width": 300
- },
  "ftl-faster-than-light": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/212680/library_600x900.jpg",
@@ -586,11 +491,6 @@
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg",
   "width": 300
- },
- "god-of-war-2005": {
-  "height": 726,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20of%20War%20%28USA%29.png",
-  "width": 512
  },
  "god-of-war-2018": {
   "height": 450,
@@ -612,24 +512,9 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/d/de/Gothic2cover.png",
   "width": 267
  },
- "gradius-iii": {
-  "height": 373,
-  "source": "https://upload.wikimedia.org/wikipedia/en/6/63/Gradius_III_Japanese_Arcade_flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 266
- },
  "grand-theft-auto-iii": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1546970/library_600x900.jpg",
-  "width": 300
- },
- "grand-theft-auto-iv": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/12210/library_600x900.jpg",
-  "width": 300
- },
- "grand-theft-auto-vice-city": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1546990/library_600x900.jpg",
   "width": 300
  },
  "grim-dawn": {
@@ -653,11 +538,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3240220/library_600x900.jpg",
   "width": 300
  },
- "gunstar-heroes": {
-  "height": 731,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Gunstar%20Heroes%20%28USA%29.png",
-  "width": 512
- },
  "hades": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg",
@@ -679,16 +559,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/220/library_600x900.jpg",
   "width": 300
  },
- "half-life-2-episode-one": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/380/library_600x900.jpg",
-  "width": 300
- },
- "half-life-2-episode-two": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/420/library_600x900.jpg",
-  "width": 300
- },
  "half-life-alyx": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/546560/library_600x900.jpg",
@@ -698,11 +568,6 @@
   "height": 366,
   "source": "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 272
- },
- "hearts-of-iron-iv": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/394360/library_600x900.jpg",
-  "width": 300
  },
  "heroes-of-might-and-magic-iii": {
   "height": 450,
@@ -734,19 +599,9 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/4/4b/Homeworld_%28video_game%29_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 267
  },
- "homeworld-2": {
-  "height": 371,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/df/Homeworld_2_%28video_game%29_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 267
- },
  "hotline-miami": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/219150/library_600x900.jpg",
-  "width": 300
- },
- "icewind-dale-enhanced-edition": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/321800/library_600x900.jpg",
   "width": 300
  },
  "ico": {
@@ -774,21 +629,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/590380/library_600x900.jpg",
   "width": 300
  },
- "jagged-alliance-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1620/library_600x900.jpg",
-  "width": 300
- },
- "just-cause-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/8190/library_600x900.jpg",
-  "width": 300
- },
- "kenshi": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/233860/library_600x900.jpg",
-  "width": 300
- },
  "kerbal-space-program": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/220200/library_600x900.jpg",
@@ -814,11 +654,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/110800/library_600x900.jpg",
   "width": 300
  },
- "last-epoch": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/899770/library_600x900.jpg",
-  "width": 300
- },
  "lies-of-p": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1627720/library_600x900.jpg",
@@ -834,19 +669,9 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/40700/library_600x900.jpg",
   "width": 300
  },
- "mafia": {
-  "height": 387,
-  "source": "https://upload.wikimedia.org/wikipedia/en/b/ba/MafiaUSCov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 258
- },
  "mafia-definitive-edition": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1030840/library_600x900.jpg",
-  "width": 300
- },
- "mafia-ii": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1030830/library_600x900.jpg",
   "width": 300
  },
  "marvel-s-spider-man": {
@@ -869,11 +694,6 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/b/b0/Mass_Effect_3_Game_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 250
  },
- "master-of-orion-ii": {
-  "height": 344,
-  "source": "https://upload.wikimedia.org/wikipedia/en/b/bd/Master_of_Orion_II_Boxart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "width": 290
- },
  "max-payne": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/12140/library_600x900.jpg",
@@ -889,11 +709,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/204100/library_600x900.jpg",
   "width": 300
  },
- "medieval-ii-total-war": {
-  "height": 363,
-  "source": "https://upload.wikimedia.org/wikipedia/en/e/e5/Medieval_II_Total_War_pc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
- },
  "mega-man-2": {
   "height": 731,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%202%20%28USA%29.png",
@@ -903,11 +718,6 @@
   "height": 364,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X%20%28USA%29.png",
   "width": 512
- },
- "metal-gear-rising-revengeance": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/235460/library_600x900.jpg",
-  "width": 300
  },
  "metal-gear-solid-2-sons-of-liberty": {
   "height": 722,
@@ -964,11 +774,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1250410/library_600x900.jpg",
   "width": 300
  },
- "middle-earth-shadow-of-mordor": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/241930/library_600x900.jpg",
-  "width": 300
- },
  "minecraft": {
   "height": 1080,
   "source": "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70",
@@ -978,11 +783,6 @@
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/17410/library_600x900.jpg",
   "width": 300
- },
- "monkey-island-2-lechucks-revenge": {
-  "height": 341,
-  "source": "https://upload.wikimedia.org/wikipedia/en/1/1c/LeChuck%27s_Revenge_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
  },
  "monster-hunter-world": {
   "height": 450,
@@ -997,11 +797,6 @@
  "mount-and-blade-ii-bannerlord": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/261550/library_600x900.jpg",
-  "width": 300
- },
- "mount-and-blade-warband": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/48700/library_600x900.jpg",
   "width": 300
  },
  "myst": {
@@ -1054,11 +849,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/22330/library_600x900.jpg",
   "width": 300
  },
- "openttd-transport-tycoon-deluxe": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1536610/library_600x900.jpg",
-  "width": 300
- },
  "ori-and-the-blind-forest": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/261570/library_600x900.jpg",
@@ -1072,11 +862,6 @@
  "outer-wilds": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg",
-  "width": 300
- },
- "painkiller": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/39530/library_600x900.jpg",
   "width": 300
  },
  "pathfinder-kingmaker": {
@@ -1109,24 +894,9 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/466300/library_600x900.jpg",
   "width": 300
  },
- "pokemon-gold": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Gold%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
-  "width": 512
- },
  "pokemon-heartgold": {
   "height": 458,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20HeartGold%20Version%20%28USA%29.png",
-  "width": 512
- },
- "pokemon-silver": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
-  "width": 512
- },
- "pokemon-soulsilver": {
-  "height": 467,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20SoulSilver%20Version%20%28USA%29.png",
   "width": 512
  },
  "portal": {
@@ -1150,19 +920,9 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/8/86/Sands_of_time_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "width": 279
  },
- "project-zomboid": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/108600/library_600x900.jpg",
-  "width": 300
- },
  "quake": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2310/library_600x900.jpg",
-  "width": 300
- },
- "quake-ii": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2320/library_600x900.jpg",
   "width": 300
  },
  "r-type": {
@@ -1195,11 +955,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2668510/library_600x900.jpg",
   "width": 300
  },
- "resident-evil-1996": {
-  "height": 388,
-  "source": "https://upload.wikimedia.org/wikipedia/en/a/a6/Resident_Evil_1_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 257
- },
  "resident-evil-2-2019-remake": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/883710/library_600x900.jpg",
@@ -1225,39 +980,9 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/b/b0/Return_to_Castle_Wolfenstein_Coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 256
  },
- "rimworld": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/294100/library_600x900.jpg",
-  "width": 300
- },
- "rise-of-nations": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/287450/library_600x900.jpg",
-  "width": 300
- },
- "risk-of-rain-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/632360/library_600x900.jpg",
-  "width": 300
- },
- "riven": {
-  "height": 307,
-  "source": "https://upload.wikimedia.org/wikipedia/en/3/32/Riven_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 256
- },
- "rollercoaster-tycoon-2": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/285330/library_600x900.jpg",
-  "width": 300
- },
  "rome-total-war": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/885970/library_600x900.jpg",
-  "width": 300
- },
- "saints-row-iv": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/206420/library_600x900.jpg",
   "width": 300
  },
  "sam-max-hit-the-road": {
@@ -1265,19 +990,9 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/7/76/Sam_%26_Max_Hit_the_Road_artwork.jpg",
   "width": 282
  },
- "satisfactory": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/526870/library_600x900.jpg",
-  "width": 300
- },
  "sekiro": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg",
-  "width": 300
- },
- "serious-sam-the-second-encounter": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/41060/library_600x900.jpg",
   "width": 300
  },
  "sh2": {
@@ -1315,11 +1030,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3900/library_600x900.jpg",
   "width": 300
  },
- "simcity-2000": {
-  "height": 354,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/d4/SimCity_2000_Coverart.png",
-  "width": 282
- },
  "skyrim": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
@@ -1339,11 +1049,6 @@
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/282140/library_600x900.jpg",
   "width": 300
- },
- "sonic-and-knuckles": {
-  "height": 370,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/d3/Sonic_%26_Knuckles_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 267
  },
  "sonic-the-hedgehog-3": {
   "height": 374,
@@ -1372,11 +1077,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4500/library_600x900.jpg",
   "width": 300
  },
- "stalker-cop": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/41700/library_600x900.jpg",
-  "width": 300
- },
  "star-fox-64": {
   "height": 357,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Star%20Fox%2064%20%28USA%29.png",
@@ -1391,11 +1091,6 @@
   "height": 363,
   "source": "https://upload.wikimedia.org/wikipedia/en/4/40/Jedi_Outcast_pc_cover.jpg",
   "width": 256
- },
- "star-wars-jedi-knight-jedi-academy": {
-  "height": 378,
-  "source": "https://upload.wikimedia.org/wikipedia/en/9/90/Jabox.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 263
  },
  "star-wars-kotor-ii-the-sith-lords": {
   "height": 450,
@@ -1423,16 +1118,6 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/8/89/Brood_War_box_art_%28StarCraft%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 288
  },
- "starcraft-ii-heart-of-the-swarm": {
-  "height": 373,
-  "source": "https://upload.wikimedia.org/wikipedia/en/b/b8/SC2_Heart_of_the_Swarm_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 266
- },
- "starcraft-ii-legacy-of-the-void": {
-  "height": 372,
-  "source": "https://upload.wikimedia.org/wikipedia/en/7/77/StarCraft_II_-_Legacy_of_the_Void_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 267
- },
  "starcraft-ii-wings-of-liberty": {
   "height": 363,
   "source": "https://upload.wikimedia.org/wikipedia/en/2/20/StarCraft_II_-_Box_Art.jpg",
@@ -1443,11 +1128,6 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg",
   "width": 300
  },
- "starsector": {
-  "height": 364,
-  "source": "https://upload.wikimedia.org/wikipedia/en/1/15/Starsector_Cover_Art.jpeg",
-  "width": 273
- },
  "stellaris": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/281990/library_600x900.jpg",
@@ -1457,11 +1137,6 @@
   "height": 713,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Streets%20of%20Rage%202%20%28USA%29.png",
   "width": 512
- },
- "subnautica": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900.jpg",
-  "width": 300
  },
  "suikoden-ii": {
   "height": 900,
@@ -1503,25 +1178,10 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/322500/library_600x900.jpg",
   "width": 300
  },
- "supreme-commander": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/9350/library_600x900.jpg",
-  "width": 300
- },
  "system-shock-2": {
   "edition": "System Shock 2: 25th Anniversary Remaster",
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/866570/library_600x900.jpg",
-  "width": 300
- },
- "system-shock-2023-remake": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/482400/library_600x900.jpg",
-  "width": 300
- },
- "terraria": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
   "width": 300
  },
  "tetris": {
@@ -1529,20 +1189,10 @@
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Tetris%20%28USA%29.png",
   "width": 512
  },
- "the-battle-for-wesnoth": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/599390/library_600x900.jpg",
-  "width": 300
- },
  "the-binding-of-isaac-rebirth": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900.jpg",
   "width": 300
- },
- "the-legend-of-zelda-link-s-awakening": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link%27s%20Awakening%20%28France%29.png",
-  "width": 512
  },
  "the-legend-of-zelda-majora-s-mask": {
   "height": 357,
@@ -1554,25 +1204,10 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
   "width": 268
  },
- "the-legend-of-zelda-the-wind-waker": {
-  "height": 730,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20%28USA%29.png",
-  "width": 512
- },
- "the-long-dark": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/305620/library_600x900.jpg",
-  "width": 300
- },
  "the-secret-of-monkey-island": {
   "height": 341,
   "source": "https://upload.wikimedia.org/wikipedia/en/a/a8/The_Secret_of_Monkey_Island_artwork.jpg",
   "width": 256
- },
- "the-sims-2": {
-  "height": 729,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sims%202%2C%20The%20%28USA%29.png",
-  "width": 512
  },
  "the-talos-principle": {
   "height": 450,
@@ -1614,11 +1249,6 @@
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/TimeSplitters%202%20%28USA%29.png",
   "width": 512
  },
- "titan-quest-anniversary-edition": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/475150/library_600x900.jpg",
-  "width": 300
- },
  "titanfall-2": {
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1237970/library_600x900.jpg",
@@ -1638,11 +1268,6 @@
   "height": 346,
   "source": "https://upload.wikimedia.org/wikipedia/en/c/c8/Tomb_Raider_III.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 288
- },
- "torchlight-ii": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/200710/library_600x900.jpg",
-  "width": 300
  },
  "total-war-shogun-2": {
   "height": 450,
@@ -1684,30 +1309,15 @@
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/250520/library_600x900.jpg",
   "width": 300
  },
- "unreal": {
-  "height": 306,
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/de/Unreal_Coverart.png",
-  "width": 256
- },
  "vagrant-story": {
   "height": 512,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vagrant%20Story%20%28USA%29.png",
   "width": 512
  },
- "valheim": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/892970/library_600x900.jpg",
-  "width": 300
- },
  "valkyria-chronicles": {
   "height": 589,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Valkyria%20Chronicles%20%28USA%29.png",
   "width": 512
- },
- "vampire-survivors": {
-  "height": 450,
-  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1794680/library_600x900.jpg",
-  "width": 300
  },
  "vampire-the-masquerade-bloodlines": {
   "height": 450,
@@ -1717,11 +1327,6 @@
  "warcraft-3": {
   "height": 364,
   "source": "https://upload.wikimedia.org/wikipedia/en/6/66/WarcraftIII.jpg",
-  "width": 256
- },
- "warcraft-iii-the-frozen-throne": {
-  "height": 353,
-  "source": "https://upload.wikimedia.org/wikipedia/en/8/87/Warcraftiii-frozen-throne-boxcover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "width": 256
  },
  "warhammer-40-000-dawn-of-war": {
@@ -1749,11 +1354,6 @@
   "height": 450,
   "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1184370/library_600x900.jpg",
   "width": 300
- },
- "xcom-2-war-of-the-chosen": {
-  "height": 300,
-  "source": "https://upload.wikimedia.org/wikipedia/en/7/78/War_of_the_Chosen_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 200
  },
  "xcom-enemy-unknown": {
   "height": 450,
@@ -1784,5 +1384,25 @@
   "height": 335,
   "source": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
   "width": 480
+ },
+ "okami": {
+  "height": 900,
+  "source": "https://steamcdn-a.akamaihd.net/steam/apps/587620/library_600x900_2x.jpg",
+  "width": 600
+ },
+ "outlast": {
+  "height": 900,
+  "source": "https://steamcdn-a.akamaihd.net/steam/apps/238320/library_600x900_2x.jpg",
+  "width": 600
+ },
+ "signalis": {
+  "height": 900,
+  "source": "https://steamcdn-a.akamaihd.net/steam/apps/1262350/library_600x900_2x.jpg",
+  "width": 600
+ },
+ "the-evil-within": {
+  "height": 900,
+  "source": "https://steamcdn-a.akamaihd.net/steam/apps/262060/library_600x900_2x.jpg",
+  "width": 600
  }
 }

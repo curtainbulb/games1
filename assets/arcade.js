@@ -9,7 +9,7 @@ export function initArcade({ readStorage, writeStorage, announce }) {
   const tabPlay = document.getElementById('tab-minigame');
   const scoreBadge = document.getElementById('crt-score-badge');
   const hintBadge = document.getElementById('crt-hint-text');
-  const jumpBtn = document.getElementById('canvas-jump-btn');
+  const fireBtn = document.getElementById('canvas-fire-btn');
   const pauseBtn = document.getElementById('game-pause-btn');
   const restartBtn = document.getElementById('game-restart-btn');
   const sfxBtn = document.getElementById('sfx-toggle-btn');
@@ -17,7 +17,9 @@ export function initArcade({ readStorage, writeStorage, announce }) {
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const W = canvas.width;
   const H = canvas.height;
-  const GROUND_Y = 296;
+  const SHELF_Y = 322;
+  const MARGIN = 10;
+  const MAX_BULLETS = 3;
 
   let active = false;
   let mode = 'attract';
@@ -29,10 +31,11 @@ export function initArcade({ readStorage, writeStorage, announce }) {
   let sfxEnabled = readStorage(SOUND_KEY) === true;
   let musicTimer = null;
 
+  const keys = { left: false, right: false };
   const state = {
-    paused: false, gameOver: false, score: 0, speed: 250,
-    spawnTimer: 0.85, coinTimer: 1.1,
-    player: null, obstacles: [], pickups: [],
+    paused: false, gameOver: false, score: 0, wave: 1, lives: 3,
+    player: null, formation: null, bullets: [], bombs: [],
+    fireCooldown: 0, bombTimer: 1.2, invuln: 0, flash: 0,
     stars: Array.from({ length: 36 }, (_, index) => ({
       x: index * 73 % W,
       y: 22 + index * 41 % 180,
@@ -48,7 +51,7 @@ export function initArcade({ readStorage, writeStorage, announce }) {
 
   function updateScoreHud() {
     const pad = (score) => String(Math.floor(score)).padStart(4, '0');
-    const text = mode === 'game' ? `Score ${pad(state.score)} · Best ${pad(highScore)}` : `Best ${pad(highScore)}`;
+    const text = mode === 'game' ? `Score ${pad(state.score)} \u00b7 Best ${pad(highScore)}` : `Best ${pad(highScore)}`;
     if (scoreBadge.textContent !== text) scoreBadge.textContent = text;
   }
 
@@ -85,20 +88,45 @@ export function initArcade({ readStorage, writeStorage, announce }) {
     musicBtn.setAttribute('aria-pressed', 'false');
   }
 
+  function buildFormation(wave) {
+    const cols = 8;
+    const rows = Math.min(5, 3 + Math.floor(wave / 2));
+    const bugs = [];
+    for (let row = 0; row < rows; row += 1) {
+      for (let col = 0; col < cols; col += 1) {
+        bugs.push({
+          col, row,
+          type: row === 0 ? 2 : row < 3 ? 1 : 0,
+          alive: true,
+        });
+      }
+    }
+    return {
+      cols, rows, bugs,
+      x: (W - (cols - 1) * 46) / 2 - 14,
+      y: 46,
+      dir: 1,
+    };
+  }
+
   function resetGame() {
     state.paused = false;
     state.gameOver = false;
     state.score = 0;
-    state.speed = 250;
-    state.spawnTimer = 0.85;
-    state.coinTimer = 1.1;
-    state.player = { x: 88, y: GROUND_Y - 32, w: 28, h: 32, vy: 0, jumps: 0 };
-    state.obstacles = [];
-    state.pickups = [];
+    state.wave = 1;
+    state.lives = 3;
+    state.player = { x: W / 2 - 15, w: 30, h: 14 };
+    state.formation = buildFormation(1);
+    state.bullets = [];
+    state.bombs = [];
+    state.fireCooldown = 0;
+    state.bombTimer = 1.4;
+    state.invuln = 0;
+    state.flash = 0;
     pauseBtn.textContent = 'Pause';
     pauseBtn.setAttribute('aria-pressed', 'false');
     pauseBtn.disabled = false;
-    hintBadge.textContent = 'Jump over bugs and collect cartridges.';
+    hintBadge.textContent = 'Clear the bugs before they reach the shelf.';
     lastTime = 0;
     updateScoreHud();
   }
@@ -110,7 +138,7 @@ export function initArcade({ readStorage, writeStorage, announce }) {
     canvas.dataset.playing = String(playing);
     tabAttract.setAttribute('aria-pressed', String(!playing));
     tabPlay.setAttribute('aria-pressed', String(playing));
-    for (const button of [jumpBtn, pauseBtn, restartBtn]) button.hidden = !playing;
+    for (const button of [fireBtn, pauseBtn, restartBtn]) button.hidden = !playing;
     if (playing) resetGame();
     else hintBadge.textContent = 'Choose Play to start.';
     updateScoreHud();
@@ -118,7 +146,7 @@ export function initArcade({ readStorage, writeStorage, announce }) {
     requestFrame();
   }
 
-  function jump() {
+  function fire() {
     if (mode === 'attract') {
       startGame();
       return;
@@ -128,52 +156,60 @@ export function initArcade({ readStorage, writeStorage, announce }) {
       requestFrame();
       return;
     }
-    if (!state.paused && state.player.jumps < 2) {
-      state.player.vy = -440;
-      state.player.jumps += 1;
-      tone(220, 0.12, 'square', 540);
+    if (state.paused || state.fireCooldown > 0 || state.bullets.length >= MAX_BULLETS) return;
+    const p = state.player;
+    state.bullets.push({ x: p.x + p.w / 2 - 2, y: SHELF_Y - 40 });
+    state.fireCooldown = 0.22;
+    tone(880, 0.08, 'square', 220);
+  }
+
+  function loseLife() {
+    state.lives -= 1;
+    state.invuln = 1.6;
+    state.bombs = [];
+    tone(150, 0.22, 'sawtooth', 55);
+    if (state.lives <= 0) endGame('Game over. Fire or restart to try again.');
+    else hintBadge.textContent = `${state.lives} ${state.lives === 1 ? 'ship' : 'ships'} left. Keep firing.`;
+  }
+
+  function endGame(message) {
+    state.gameOver = true;
+    highScore = Math.max(highScore, Math.floor(state.score));
+    saveBest();
+    hintBadge.textContent = `${message} Score ${Math.floor(state.score)}.`;
+    pauseBtn.disabled = true;
+    updateScoreHud();
+  }
+
+  function intersect(ax, ay, aw, ah, bx, by, bw, bh) {
+    return ax < bx + bw && ax + aw > bx && ay < by + bh && ay + ah > by;
+  }
+
+  function bugRect(bug) {
+    const f = state.formation;
+    const type = bug.type;
+    const size = type === 2 ? 22 : 26;
+    const bx = f.x + bug.col * 46 + (26 - size) / 2;
+    const by = f.y + bug.row * 34;
+    return [bx, by, size, type === 2 ? 18 : 22];
+  }
+
+  function aliveCount() {
+    return state.formation.bugs.filter((bug) => bug.alive).length;
+  }
+
+  function formationEdges() {
+    let min = Number.POSITIVE_INFINITY;
+    let max = Number.NEGATIVE_INFINITY;
+    let bottom = 0;
+    for (const bug of state.formation.bugs) {
+      if (!bug.alive) continue;
+      const [bx, by, bw] = bugRect(bug);
+      min = Math.min(min, bx);
+      max = Math.max(max, bx + bw);
+      bottom = Math.max(bottom, by + bugRect(bug)[3]);
     }
-  }
-
-  function drawPixelHero(x, y, frame, isHurt) {
-    const legOffset = frame % 2 === 0 ? 0 : 4;
-    ctx.fillStyle = '#0a201e';
-    ctx.fillRect(x + 3, y, 22, 15);
-    ctx.fillRect(x + 1, y + 13, 25, 12);
-    ctx.fillStyle = isHurt ? '#e65e4e' : '#f0b64e';
-    ctx.fillRect(x + 5, y + 2, 18, 11);
-    ctx.fillStyle = '#fff5db';
-    ctx.fillRect(x + 15, y + 5, 7, 4);
-    ctx.fillStyle = '#355f82';
-    ctx.fillRect(x + 18, y + 5, 4, 4);
-    ctx.fillStyle = '#e9d9b8';
-    ctx.fillRect(x + 5, y + 15, 17, 9);
-    ctx.fillStyle = '#cf6247';
-    ctx.fillRect(x + 1, y + 15, 4, 8);
-    ctx.fillStyle = '#142c2a';
-    ctx.fillRect(x + 5, y + 24, 7, 8 - legOffset);
-    ctx.fillRect(x + 16, y + 24, 7, 4 + legOffset);
-  }
-
-  function drawCartPickup(x, y) {
-    ctx.fillStyle = '#0a0c18';
-    ctx.fillRect(x - 2, y - 2, 22, 24);
-    ctx.fillStyle = '#ffb84d';
-    ctx.fillRect(x, y, 18, 20);
-    ctx.fillStyle = '#38e58d';
-    ctx.fillRect(x + 3, y + 4, 12, 7);
-    ctx.fillStyle = '#0a0c18';
-    ctx.fillRect(x + 4, y + 14, 10, 4);
-  }
-
-  function drawBugHazard(x, y, w, h) {
-    ctx.fillStyle = '#ff4d6d';
-    ctx.fillRect(x, y, w, h);
-    ctx.fillStyle = '#0a0c18';
-    ctx.fillRect(x + 4, y + 6, 6, 6);
-    ctx.fillRect(x + w - 10, y + 6, 6, 6);
-    ctx.fillStyle = '#f4efe0';
-    ctx.fillRect(x + 6, y + 18, w - 12, 4);
+    return { min, max, bottom };
   }
 
   function update(dt) {
@@ -187,65 +223,92 @@ export function initArcade({ readStorage, writeStorage, announce }) {
 
     if (mode !== 'game' || state.gameOver || state.paused) return;
 
-    state.score += dt * 14;
-    state.speed = Math.min(460, state.speed + dt * 6);
-
     const p = state.player;
-    p.vy += 1280 * dt;
-    p.y += p.vy * dt;
-    if (p.y >= GROUND_Y - p.h) {
-      p.y = GROUND_Y - p.h;
-      p.vy = 0;
-      p.jumps = 0;
+    const drift = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
+    p.x = Math.max(MARGIN, Math.min(W - MARGIN - p.w, p.x + drift * 230 * dt));
+    state.fireCooldown = Math.max(0, state.fireCooldown - dt);
+    state.invuln = Math.max(0, state.invuln - dt);
+    state.flash = Math.max(0, state.flash - dt * 4);
+
+    const f = state.formation;
+    const total = f.bugs.length;
+    const alive = aliveCount();
+    const speed = 16 + state.wave * 7 + (1 - alive / total) * 70;
+    f.x += f.dir * speed * dt;
+    const edges = formationEdges();
+    if (edges.max > W - MARGIN && f.dir > 0 || edges.min < MARGIN && f.dir < 0) {
+      f.dir *= -1;
+      f.y += 12;
+    }
+    if (edges.bottom >= SHELF_Y - 30) {
+      endGame('The bugs reached the shelf.');
+      return;
     }
 
-    state.spawnTimer -= dt;
-    if (state.spawnTimer <= 0) {
-      const tall = Math.random() > 0.55;
-      state.obstacles.push({
-        x: W + 20,
-        y: GROUND_Y - (tall ? 42 : 28),
-        w: tall ? 24 : 30,
-        h: tall ? 42 : 28
-      });
-      state.spawnTimer = Math.max(0.68, 1.45 - (state.speed - 250) / 360) + Math.random() * 0.45;
-    }
-
-    state.coinTimer -= dt;
-    if (state.coinTimer <= 0) {
-      state.pickups.push({ x: W + 20, y: GROUND_Y - (60 + Math.random() * 88), w: 18, h: 20 });
-      state.coinTimer = 1.25 + Math.random() * 1.1;
-    }
-
-    state.obstacles = state.obstacles.filter((o) => o.x + o.w > -20);
-    for (const o of state.obstacles) {
-      o.x -= state.speed * dt;
-      if (p.x + 4 < o.x + o.w && p.x + p.w - 4 > o.x && p.y + 4 < o.y + o.h && p.y + p.h > o.y) {
-        state.gameOver = true;
-        tone(150, 0.22, 'sawtooth', 55);
-        highScore = Math.max(highScore, Math.floor(state.score));
-        saveBest();
-        hintBadge.textContent = `Game over. Score ${Math.floor(state.score)}. Jump or restart to try again.`;
-        pauseBtn.disabled = true;
-        updateScoreHud();
-        return;
+    state.bombTimer -= dt;
+    if (state.bombTimer <= 0 && alive > 0) {
+      const shooters = {};
+      for (const bug of f.bugs) {
+        if (!bug.alive) continue;
+        if (!shooters[bug.col] || bug.row > shooters[bug.col].row) shooters[bug.col] = bug;
       }
+      const columns = Object.values(shooters);
+      const shooter = columns[Math.floor(Math.random() * columns.length)];
+      const [bx, by, bw] = bugRect(shooter);
+      state.bombs.push({ x: bx + bw / 2 - 2, y: by + 20, vy: 120 + state.wave * 14 });
+      state.bombTimer = Math.max(0.35, 1.5 - state.wave * 0.12) + Math.random() * 0.6;
     }
 
-    state.pickups = state.pickups.filter((pk) => {
-      pk.x -= state.speed * dt;
-      const hit = p.x < pk.x + pk.w && p.x + p.w > pk.x && p.y < pk.y + pk.h && p.y + p.h > pk.y;
-      if (hit) {
-        state.score += 25;
-        tone(987.77, 0.12, 'square', 1318.51);
-        return false;
+    state.bullets = state.bullets.filter((bullet) => {
+      bullet.y -= 380 * dt;
+      if (bullet.y < -14) return false;
+      for (const bug of f.bugs) {
+        if (!bug.alive) continue;
+        const [bx, by, bw, bh] = bugRect(bug);
+        if (intersect(bullet.x, bullet.y, 4, 12, bx, by, bw, bh)) {
+          bug.alive = false;
+          state.score += bug.type === 2 ? 30 : bug.type === 1 ? 20 : 10;
+          state.flash = 1;
+          tone(bug.type === 2 ? 392 : 523.25, 0.1, 'square', bug.type === 2 ? 196 : 261.63);
+          return false;
+        }
       }
-      return pk.x + pk.w > -20;
+      return true;
     });
 
-    if (Math.floor(state.score) > highScore) {
-      highScore = Math.floor(state.score);
+    state.bombs = state.bombs.filter((bomb) => {
+      bomb.y += bomb.vy * dt;
+      if (bomb.y > H) return false;
+      if (state.invuln <= 0 && intersect(bomb.x, bomb.y, 4, 10, p.x + 4, SHELF_Y - 22, p.w - 8, 16)) {
+        loseLife();
+        return false;
+      }
+      return true;
+    });
+
+    for (const bullet of state.bullets) {
+      if (state.invuln > 0) break;
+      const index = state.bombs.findIndex((bomb) => intersect(bullet.x, bullet.y, 4, 12, bomb.x, bomb.y, 4, 10));
+      if (index >= 0) {
+        state.bombs.splice(index, 1);
+        bullet.y = -14;
+        state.score += 5;
+        tone(660, 0.06, 'triangle', 990);
+      }
     }
+    state.bullets = state.bullets.filter((bullet) => bullet.y > -14);
+
+    if (alive === 0) {
+      state.score += 100 + state.wave * 25;
+      state.wave += 1;
+      state.formation = buildFormation(state.wave);
+      state.bombs = [];
+      state.bombTimer = 1.2;
+      hintBadge.textContent = `Wave ${state.wave}. They are getting faster.`;
+      tone(523.25, 0.16, 'square', 1046.5);
+    }
+
+    if (Math.floor(state.score) > highScore) highScore = Math.floor(state.score);
     updateScoreHud();
   }
 
@@ -258,51 +321,114 @@ export function initArcade({ readStorage, writeStorage, announce }) {
       ctx.fillRect(Math.floor(star.x), Math.floor(star.y), star.size, star.size);
     }
 
-    const ridgeOffset = motion.matches ? 0 : Math.floor((tick * 35) % 80);
+    const drift = motion.matches ? 0 : Math.floor((tick * 24) % 60);
+    ctx.fillStyle = '#1b3a4a';
+    for (let rx = -drift; rx < W + 60; rx += 60) {
+      ctx.fillRect(rx, SHELF_Y - 34, 34, 34);
+      ctx.fillRect(rx + 40, SHELF_Y - 22, 20, 22);
+    }
+
     ctx.fillStyle = '#235044';
-    for (let rx = -ridgeOffset; rx < W + 80; rx += 80) {
-      ctx.fillRect(rx, GROUND_Y - 46, 52, 46);
-      ctx.fillRect(rx + 16, GROUND_Y - 68, 28, 22);
-    }
-
-    ctx.fillStyle = '#3f6b50';
-    ctx.fillRect(0, GROUND_Y, W, H - GROUND_Y);
+    ctx.fillRect(0, SHELF_Y, W, H - SHELF_Y);
     ctx.fillStyle = '#e8b557';
-    ctx.fillRect(0, GROUND_Y, W, 6);
-    const tileShift = motion.matches ? 0 : Math.floor((tick * (mode === 'game' ? state.speed : 90)) % 32);
+    ctx.fillRect(0, SHELF_Y, W, 5);
     ctx.fillStyle = '#183a31';
+    const tileShift = motion.matches ? 0 : Math.floor((tick * 40) % 32);
     for (let tx = -tileShift; tx < W + 32; tx += 32) {
-      ctx.fillRect(tx, GROUND_Y + 14, 16, 6);
+      ctx.fillRect(tx, SHELF_Y + 14, 16, 6);
     }
 
-    const animFrame = Math.floor(tick * 8);
     if (mode === 'attract') {
-      const bob = motion.matches ? 0 : Math.round(Math.sin(tick * 4) * 6);
-      drawPixelHero(140, GROUND_Y - 32, animFrame, false);
-      drawCartPickup(280, GROUND_Y - 76 + bob);
-      drawCartPickup(360, GROUND_Y - 96 - bob);
-      drawBugHazard(480, GROUND_Y - 28, 28, 28);
+      const bob = motion.matches ? 0 : Math.round(Math.sin(tick * 3) * 5);
+      drawShip(W / 2 - 15, SHELF_Y - 22 + bob, false);
+      const demo = { x: 120 + Math.round(Math.sin(tick * 0.9) * 40), y: 60, dir: 1 };
+      drawFormationDemo(demo);
     } else {
-      for (const pk of state.pickups) drawCartPickup(Math.floor(pk.x), Math.floor(pk.y));
-      for (const o of state.obstacles) drawBugHazard(Math.floor(o.x), Math.floor(o.y), o.w, o.h);
-      drawPixelHero(Math.floor(state.player.x), Math.floor(state.player.y), animFrame, state.gameOver);
+      for (const bug of state.formation.bugs) {
+        if (!bug.alive) continue;
+        const [bx, by, bw, bh] = bugRect(bug);
+        drawBug(Math.floor(bx), Math.floor(by), bw, bh, bug.type);
+      }
+      ctx.fillStyle = '#ffb84d';
+      for (const bullet of state.bullets) ctx.fillRect(Math.floor(bullet.x), Math.floor(bullet.y), 4, 12);
+      ctx.fillStyle = '#ff4d6d';
+      for (const bomb of state.bombs) {
+        ctx.fillRect(Math.floor(bomb.x), Math.floor(bomb.y), 4, 10);
+        ctx.fillRect(Math.floor(bomb.x) - 2, Math.floor(bomb.y) + 3, 8, 3);
+      }
+      drawShip(Math.floor(state.player.x), SHELF_Y - 22, state.invuln > 0 && Math.floor(tick * 12) % 2 === 0);
+      for (let life = 0; life < state.lives; life += 1) {
+        drawMiniShip(W - 24 - life * 22, 12);
+      }
+      ctx.fillStyle = '#f4efe0';
+      ctx.font = 'bold 12px system-ui';
+      ctx.fillText(`WAVE ${state.wave}`, 14, 24);
     }
 
     if (mode === 'game' && (state.gameOver || state.paused)) {
       ctx.fillStyle = '#0c2523';
-      ctx.fillRect(170, 100, 300, 82);
+      ctx.fillRect(160, 116, 320, 92);
       ctx.strokeStyle = '#e8b557';
       ctx.lineWidth = 4;
-      ctx.strokeRect(170, 100, 300, 82);
+      ctx.strokeRect(160, 116, 320, 92);
       ctx.textAlign = 'center';
       ctx.fillStyle = '#fff4db';
       ctx.font = 'bold 22px system-ui';
-      ctx.fillText(state.gameOver ? 'GAME OVER' : 'PAUSED', 320, 136);
+      ctx.fillText(state.gameOver ? 'GAME OVER' : 'PAUSED', 320, 154);
       ctx.font = '16px system-ui';
-      ctx.fillText(state.gameOver ? 'Jump or restart to play again' : 'Choose Resume to continue', 320, 162);
+      ctx.fillText(state.gameOver ? 'Fire or restart to play again' : 'Choose Resume to continue', 320, 182);
       ctx.textAlign = 'start';
     }
   }
+
+  function drawShip(x, y, blink) {
+    if (blink) return;
+    ctx.fillStyle = '#e9d9b8';
+    ctx.fillRect(x + 4, y + 8, 22, 6);
+    ctx.fillStyle = '#f0b64e';
+    ctx.fillRect(x + 8, y + 4, 14, 6);
+    ctx.fillRect(x + 12, y, 6, 6);
+    ctx.fillStyle = '#355f82';
+    ctx.fillRect(x + 13, y + 1, 4, 3);
+    ctx.fillStyle = '#cf6247';
+    ctx.fillRect(x, y + 12, 6, 4);
+    ctx.fillRect(x + 24, y + 12, 6, 4);
+    ctx.fillStyle = '#ffb84d';
+    ctx.fillRect(x + 13, y + 14, 4, 5);
+  }
+
+  function drawMiniShip(x, y) {
+    ctx.fillStyle = '#e9d9b8';
+    ctx.fillRect(x + 2, y + 4, 12, 4);
+    ctx.fillStyle = '#f0b64e';
+    ctx.fillRect(x + 5, y, 6, 5);
+  }
+
+  function drawBug(x, y, w, h, type) {
+    const body = type === 2 ? '#38e58d' : type === 1 ? '#4fc3f7' : '#ff4d6d';
+    ctx.fillStyle = '#0a0c18';
+    ctx.fillRect(x - 2, y - 2, w + 4, h + 4);
+    ctx.fillStyle = body;
+    ctx.fillRect(x, y, w, h - 4);
+    ctx.fillStyle = '#0a0c18';
+    const step = Math.floor(tick * 4) % 2 === 0 ? 0 : 2;
+    ctx.fillRect(x + 4, y + 5, 5, 5);
+    ctx.fillRect(x + w - 9, y + 5, 5, 5);
+    ctx.fillStyle = body;
+    ctx.fillRect(x - 4, y + 6 + step, 4, 3);
+    ctx.fillRect(x + w, y + 6 - step, 4, 3);
+    ctx.fillStyle = '#f4efe0';
+    ctx.fillRect(x + 3, y + h - 4, w - 6, 3);
+  }
+
+  function drawFormationDemo(demo) {
+    for (let row = 0; row < 2; row += 1) {
+      for (let col = 0; col < 5; col += 1) {
+        drawBug(demo.x + col * 46, demo.y + row * 34, 26, 22, row === 0 ? 1 : 0);
+      }
+    }
+  }
+
   function shouldAnimate() {
     if (!active || document.hidden) return false;
     if (mode === 'game') return !state.paused && !state.gameOver;
@@ -327,7 +453,7 @@ export function initArcade({ readStorage, writeStorage, announce }) {
     state.paused = paused;
     pauseBtn.textContent = paused ? 'Resume' : 'Pause';
     pauseBtn.setAttribute('aria-pressed', String(paused));
-    hintBadge.textContent = paused ? 'Game paused.' : 'Jump over bugs and collect cartridges.';
+    hintBadge.textContent = paused ? 'Game paused.' : 'Clear the bugs before they reach the shelf.';
     lastTime = 0;
     if (paused) saveBest();
     render();
@@ -340,6 +466,8 @@ export function initArcade({ readStorage, writeStorage, announce }) {
     if (!active) {
       cancelAnimationFrame(frame);
       frame = 0;
+      keys.left = false;
+      keys.right = false;
       pause(true);
       stopMusic();
       return;
@@ -365,18 +493,37 @@ export function initArcade({ readStorage, writeStorage, announce }) {
   }
   tabAttract.addEventListener('click', () => setMode('attract'));
   tabPlay.addEventListener('click', startGame);
-  canvas.addEventListener('pointerdown', jump);
+  canvas.addEventListener('pointerdown', fire);
+  canvas.addEventListener('pointermove', (event) => {
+    if (mode !== 'game' || state.gameOver || state.paused) return;
+    const rect = canvas.getBoundingClientRect();
+    const scale = W / rect.width;
+    const target = (event.clientX - rect.left) * scale - state.player.w / 2;
+    state.player.x = Math.max(MARGIN, Math.min(W - MARGIN - state.player.w, target));
+  });
   canvas.addEventListener('keydown', (event) => {
-    if (event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
-    if ([' ', 'arrowup', 'w'].includes(event.key.toLowerCase())) {
+    const key = event.key.toLowerCase();
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    if (key === 'arrowleft' || key === 'a') {
       event.preventDefault();
-      jump();
-    } else if (event.key.toLowerCase() === 'p') {
+      keys.left = true;
+    } else if (key === 'arrowright' || key === 'd') {
+      event.preventDefault();
+      keys.right = true;
+    } else if ([' ', 'arrowup', 'w', 'f'].includes(key) && !event.repeat) {
+      event.preventDefault();
+      fire();
+    } else if (key === 'p' && !event.repeat) {
       event.preventDefault();
       pause(!state.paused);
     }
   });
-  jumpBtn.addEventListener('click', jump);
+  canvas.addEventListener('keyup', (event) => {
+    const key = event.key.toLowerCase();
+    if (key === 'arrowleft' || key === 'a') keys.left = false;
+    else if (key === 'arrowright' || key === 'd') keys.right = false;
+  });
+  fireBtn.addEventListener('click', fire);
   pauseBtn.addEventListener('click', () => pause(!state.paused));
   restartBtn.addEventListener('click', startGame);
   sfxBtn.setAttribute('aria-pressed', String(sfxEnabled));
