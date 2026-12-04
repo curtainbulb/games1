@@ -5,13 +5,17 @@
  * Every entry needs a numeric `hours` estimate. Buckets: short <10, medium
  * 10-30, long 30-60, epic >60. The walk picks the next game from a tiered
  * pool: same genre AND different length bucket first, relaxing the bucket,
- * then the genre, then the franchise rule. Ties prefer the genre farthest
- * from the running streak, then the larger remaining pool, then the title.
- * Deterministic: the output depends only on the set of entries.
+ * then the genre, then the franchise rule. Within a franchise only the
+ * earliest-released remaining entry is eligible, so series read in release
+ * order everywhere the catalogue order shows through. Ties prefer the genre
+ * farthest from the running streak, the larger remaining pool, the earlier
+ * release year, then the title. Deterministic: the output depends only on
+ * the set of entries.
  */
 import { readFile, writeFile } from 'node:fs/promises';
 
 const GAMES_URL = new URL('../data/games.json', import.meta.url);
+const SNAPSHOT_URL = new URL('../data/snapshot.json', import.meta.url);
 
 const FRANCHISE_RULES = [
   ['elder scrolls', 'elder-scrolls'], ['grand theft auto', 'gta'], ['company of heroes', 'coh'],
@@ -54,10 +58,12 @@ function bucketOf(hours) {
 
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
 
-function alternate(games) {
+function alternate(games, years) {
   const pool = games.map((game, index) => ({
     id: game.id, title: game.title, genre: game.genre,
-    bucket: bucketOf(game.hours), franchise: franchise(game.title), index,
+    bucket: bucketOf(game.hours), franchise: franchise(game.title),
+    year: years.get(game.id) ?? Number.POSITIVE_INFINITY,
+    index,
   }));
   const byGenre = new Map();
   const byBucket = new Map();
@@ -69,11 +75,26 @@ function alternate(games) {
     byBucket.get(game.bucket).add(game);
   }
   const lastGenreUse = new Map();
+  const franchiseMinYear = () => {
+    const min = new Map();
+    for (const game of pool) {
+      const current = min.get(game.franchise);
+      if (current === undefined || game.year < current) min.set(game.franchise, game.year);
+    }
+    return min;
+  };
   const order = [];
   let previous = null;
   const differs = (game, key) => !previous || game[key] !== previous[key];
   while (pool.length) {
+    const minYear = franchiseMinYear();
+    const chronological = (game) => game.year === minYear.get(game.franchise);
     const tiers = [
+      (game) => chronological(game) && differs(game, 'genre') && differs(game, 'bucket') && differs(game, 'franchise'),
+      (game) => chronological(game) && differs(game, 'genre') && differs(game, 'franchise'),
+      (game) => chronological(game) && differs(game, 'genre'),
+      (game) => chronological(game) && differs(game, 'franchise'),
+      (game) => chronological(game),
       (game) => differs(game, 'genre') && differs(game, 'bucket') && differs(game, 'franchise'),
       (game) => differs(game, 'genre') && differs(game, 'franchise'),
       (game) => differs(game, 'genre'),
@@ -98,6 +119,7 @@ function alternate(games) {
         -byGenre.get(game.genre).size,
         differs(game, 'bucket') ? 0 : 1,
         -byBucket.get(game.bucket).size,
+        game.year,
         collator.compare(game.title, ''),
       ];
       if (!bestKey || key < bestKey) { best = game; bestKey = key; }
@@ -113,9 +135,11 @@ function alternate(games) {
 }
 
 const games = JSON.parse(await readFile(GAMES_URL, 'utf8'));
+const snapshot = JSON.parse(await readFile(SNAPSHOT_URL, 'utf8'));
+const years = new Map(Object.entries(snapshot.metadata).map(([id, meta]) => [id, meta.year ?? null]).filter(([, year]) => Number.isFinite(year)));
 const missing = games.filter((game) => !Number.isFinite(game.hours) || game.hours <= 0);
 if (missing.length) throw new Error(`Missing hours estimates: ${missing.map((game) => game.id).join(', ')}`);
-const order = alternate(games);
+const order = alternate(games, years);
 if (new Set(order).size !== games.length) throw new Error('The walk lost or duplicated entries.');
 const byId = new Map(games.map((game) => [game.id, game]));
 const ordered = order.map((id) => byId.get(id));

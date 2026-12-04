@@ -8,7 +8,6 @@ export const GENRES = {
   classics: 'PC classics',
   action: 'Action & stealth',
   jrpg: 'Japanese RPGs',
-  simulation: 'Simulation',
   space: 'Space & flight',
   adventure: 'Adventure',
   indie: 'Roguelikes & indie',

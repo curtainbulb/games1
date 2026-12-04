@@ -25,6 +25,7 @@ const HOST_GAP = 250;
 const games = new Map();
 const resolved = new Map();
 const images = new Map();
+const frames = new Map();
 const pending = [];
 const inflight = new Set();
 const hostNext = new Map();
@@ -42,12 +43,12 @@ async function loadData() {
   if (!response.ok) throw new Error(`catalogue ${response.status}`);
   const catalogue = await response.json();
   for (const game of catalogue.games) {
-    if (!game.cover) continue;
     games.set(game.id, {
       title: game.title,
       qid: game.metadata?.qid ?? null,
-      ratio: game.cover.width / game.cover.height,
-      deviates: drift(game.cover.width, game.cover.height) > DRIFT,
+      ratio: game.cover ? game.cover.width / game.cover.height : null,
+      deviates: game.cover ? drift(game.cover.width, game.cover.height) > DRIFT : false,
+      coverNull: !game.cover,
     });
   }
 }
@@ -128,9 +129,13 @@ function probe(url, bestDrift) {
 async function resolve(id, image) {
   await dataReady;
   const game = games.get(id);
-  if (!image || !game || !game.deviates) return;
-  const current = drift(image.naturalWidth, image.naturalHeight);
-  const best = Number.isFinite(current) && image.naturalHeight > 0 ? current : Number.POSITIVE_INFINITY;
+  if (!game) return;
+  if (!game.coverNull && (!image || !game.deviates)) return;
+  let best = Number.POSITIVE_INFINITY;
+  if (!game.coverNull && image.naturalHeight > 0) {
+    const current = image.naturalWidth / image.naturalHeight;
+    if (Number.isFinite(current)) best = drift(image.naturalWidth, image.naturalHeight);
+  }
   const sources = [
     () => wikidataImage(game.qid),
     () => wikipediaImage(game.title),
@@ -141,7 +146,7 @@ async function resolve(id, image) {
     const upgraded = url && await probe(url, best);
     if (upgraded) {
       resolved.set(id, upgraded);
-      apply(id, image, upgraded);
+      apply(id, upgraded);
       return;
     }
   }
@@ -149,26 +154,55 @@ async function resolve(id, image) {
   maybeAskForKey();
 }
 
-function apply(id, image, url) {
-  if (!image.isConnected) return;
-  image.src = url;
+function apply(id, url) {
+  for (const image of images.get(id) ?? []) {
+    if (image.isConnected) image.src = url;
+  }
+  for (const frame of frames.get(id) ?? []) {
+    if (!frame.isConnected || frame.querySelector('img.cover-image')) continue;
+    const image = new Image();
+    image.className = 'cover-image';
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.src = url;
+    frame.append(image);
+    const fallback = frame.querySelector('.cover-fallback');
+    if (fallback) fallback.hidden = true;
+  }
 }
 
-function track(image) {
+function trackImage(image) {
   const id = image.closest('[data-game]')?.dataset.game
     ?? /covers\/(.+)\.webp/.exec(image.src)?.[1];
   if (!id) return;
   if (!images.has(id)) images.set(id, new Set());
   images.get(id).add(image);
   const cached = resolved.get(id);
-  if (cached) { apply(id, image, cached); return; }
+  if (cached) { apply(id, cached); return; }
   queue(id);
+}
+
+function trackFrame(frame) {
+  const id = frame.dataset?.game;
+  if (!id) return;
+  if (!frames.has(id)) frames.set(id, new Set());
+  frames.get(id).add(frame);
+  const cached = resolved.get(id);
+  if (cached) { apply(id, cached); return; }
+  queue(id);
+}
+
+function track(node) {
+  if (node instanceof HTMLImageElement && node.classList.contains('cover-image')) trackImage(node);
+  else if (node?.matches?.('.cover-frame[data-game]')) trackFrame(node);
 }
 
 function queue(id) {
   if (resolved.has(id) || pending.includes(id) || inflight.has(id)) return;
   const game = games.get(id);
-  if (game && !game.deviates) return;
+  if (game && !game.deviates && !game.coverNull) return;
+  if (!game && !images.has(id)) return;
   pending.push(id);
   if (dataReady) pump();
 }
@@ -192,7 +226,7 @@ function requeueUnresolved() {
   for (const [id, url] of resolved) {
     if (url === null) resolved.delete(id);
   }
-  for (const id of images.keys()) queue(id);
+  for (const id of new Set([...images.keys(), ...frames.keys()])) queue(id);
 }
 
 function maybeAskForKey() {
@@ -231,16 +265,28 @@ function wireDialog() {
 function watch() {
   const scan = (root) => {
     if (root instanceof HTMLImageElement && root.classList.contains('cover-image')) track(root);
-    if (root instanceof Element) root.querySelectorAll?.('img.cover-image').forEach(track);
+    else if (root instanceof Element) {
+      root.querySelectorAll?.('img.cover-image').forEach(track);
+      root.querySelectorAll?.('.cover-frame[data-game]').forEach(track);
+      track(root);
+    }
   };
   scan(document.body);
   new MutationObserver((records) => {
     for (const record of records) {
       record.addedNodes.forEach(scan);
       for (const node of record.removedNodes) {
-        if (node instanceof Element) {
-          const id = node.closest?.('[data-game]')?.dataset.game ?? /covers\/(.+)\.webp/.exec(node.querySelector?.('img.cover-image')?.src ?? '')?.[1];
-          if (id && images.has(id)) images.get(id).delete(node.querySelector?.('img.cover-image'));
+        if (!(node instanceof Element)) continue;
+        const removedImages = node instanceof HTMLImageElement ? [node] : [...node.querySelectorAll?.('img.cover-image') ?? []];
+        for (const image of removedImages) {
+          const id = image.closest('[data-game]')?.dataset.game
+            ?? /covers\/(.+)\.webp/.exec(image.src)?.[1];
+          if (id && images.has(id)) images.get(id).delete(image);
+        }
+        const removedFrames = node.matches?.('.cover-frame[data-game]') ? [node] : [...node.querySelectorAll?.('.cover-frame[data-game]') ?? []];
+        for (const frame of removedFrames) {
+          const id = frame.dataset.game;
+          if (id && frames.has(id)) frames.get(id).delete(frame);
         }
       }
     }

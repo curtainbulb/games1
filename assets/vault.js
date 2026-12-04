@@ -16,7 +16,7 @@ const NS = 'http://www.w3.org/2000/svg';
 const VIEWS = {
   library: ['Game library', 'Browse the collection, find your next game, and track what you finish.'],
   queue: ['Play queue', 'Choose what you want to play next and keep your progress together.'],
-  arcade: ['Backlog Runner', 'Jump over bugs, collect cartridges, and beat your high score.'],
+  arcade: ['Backlog Invaders', 'Hold the line against descending bugs and beat your high score.'],
 };
 const byId = (id) => document.getElementById(id);
 
@@ -159,6 +159,7 @@ function setStatusLabel(badge, state) {
 function cover(game, eager = false) {
   const frame = el('span', 'cover-frame');
   frame.setAttribute('aria-hidden', 'true');
+  frame.dataset.game = game.id;
   const fallback = el('span', 'cover-fallback');
   fallback.append(icon('library'), el('span', null, 'Cover unavailable'));
   frame.append(fallback);
@@ -360,12 +361,14 @@ function renderInspector() {
   links.replaceChildren();
   if (metadata?.qid) addSource(links, game.wikiScope ? `${game.wikiScope} · Wikidata` : `Wikidata ${metadata.qid}`, `https://www.wikidata.org/wiki/${metadata.qid}`);
   if (steam) addSource(links, `Steam app ${steam.id}`, `https://store.steampowered.com/app/${steam.id}/`);
-  if (time) addSource(links, `IGDB ${time.gameId}`, `https://www.igdb.com/games/${time.slug}`);
+  if (time?.slug) addSource(links, `IGDB ${time.gameId}`, `https://www.igdb.com/games/${time.slug}`);
   if (!metadata && !steam && !time) links.append(el('li', null, 'Source record unavailable.'));
   setOptionalText(byId('detail-setup'), game.setup ? `Setup note · ${game.setup}` : null);
   const review = share === null ? null : `${numberFormat.format(steam.total)} Steam-purchaser reviews${savedDate ? `, checked ${savedDate}` : ''}.`;
   setOptionalText(byId('detail-review-date'), review);
-  setOptionalText(byId('detail-time-source'), time ? `${numberFormat.format(time.count)} IGDB time submissions${timeDate ? `, checked ${timeDate}` : ''}.` : null);
+  setOptionalText(byId('detail-time-source'), time?.estimated
+    ? 'Playtime is an editorial estimate from the catalogue note.'
+    : time ? `${numberFormat.format(time.count)} IGDB time submissions${timeDate ? `, checked ${timeDate}` : ''}.` : null);
   setOptionalText(byId('detail-cover-source'), game.cover?.edition ? `Cover art · ${game.cover.edition}` : null);
   byId('detail-sources').open = false;
 }
@@ -715,7 +718,21 @@ for (const button of workspace.querySelectorAll('button[data-status]')) button.a
 byId('reset').addEventListener('click', resetFilters);
 byId('empty-reset').addEventListener('click', resetFilters);
 byId('random').addEventListener('click', randomPick);
-byId('more-games').addEventListener('click', () => showMore()?.focus());
+const moreSentinel = byId('more-sentinel');
+if (moreSentinel && 'IntersectionObserver' in window) {
+  const loadMore = (entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    if (byId('more-row').hidden || visible >= matches.length) return;
+    showMore();
+  };
+  new IntersectionObserver(loadMore, { rootMargin: '480px 0px' }).observe(moreSentinel);
+} else if (moreSentinel) {
+  moreSentinel.closest('main')?.addEventListener('scroll', () => {
+    if (byId('more-row').hidden || visible >= matches.length) return;
+    const row = byId('more-row');
+    if (row.getBoundingClientRect().top < window.innerHeight + 480) showMore();
+  }, { passive: true });
+}
 byId('retry').addEventListener('click', () => { byId('retry').dataset.attempted = 'true'; void loadCatalogue(); });
 
 function handleGameClick(event, list) {

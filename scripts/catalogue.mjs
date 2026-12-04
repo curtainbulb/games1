@@ -24,6 +24,7 @@ async function checkInputs(games, artwork) {
     const { id } = game;
     check(typeof id === 'string' && SLUG.test(id) && id.length <= 120 && !ids.has(id), `Invalid or duplicate catalogue ID: ${id}`);
     check(isText(game.title) && isText(game.note) && Object.hasOwn(GENRES, game.genre), `Invalid editorial record for ${id}`);
+    check(typeof game.hours === 'number' && Number.isFinite(game.hours) && game.hours > 0, `Invalid hours estimate for ${id}`);
     check(game.setup === undefined || isText(game.setup), `Invalid setup note for ${id}`);
     if (game.wikidata) check(WIKI_ID.test(game.wikidata.id) && (isText(game.wikidata.page) || isText(game.wikidata.label)), `Invalid Wikidata source for ${id}`);
     if (game.steam) check(positiveInt(game.steam.id) && isText(game.steam.name), `Invalid Steam source for ${id}`);
@@ -69,6 +70,11 @@ function verifySnapshot(games, snapshot) {
   }
 }
 
+function estimateTime(game) {
+  if (!Number.isFinite(game.hours) || game.hours <= 0) return null;
+  return { seconds: Math.round(game.hours * 3600), count: 0, estimated: true };
+}
+
 function publishGames(games, artwork, snapshot) {
   return games.map((game) => {
     const { id, title, note, genre, setup, group, wikiScope } = game;
@@ -83,7 +89,7 @@ function publishGames(games, artwork, snapshot) {
       metadata: metadata ?? null,
       wikiScope: wikiScope ?? undefined,
       steam: steam ? { id: steam.id, name: steam.name, positive: steam.positive, total: steam.total, critic: steam.critic, scope: steam.scope } : null,
-      time: snapshot.times[id] ?? null,
+      time: snapshot.times[id] ?? estimateTime(game),
       cover: art ? { width: art.width, height: art.height, edition: art.edition } : null,
     };
   });

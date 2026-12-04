@@ -112,7 +112,7 @@
             <p id="empty-message">Try another search or clear the filters.</p>
             <button class="button" type="button" id="empty-reset">Show all games</button>
           </div>
-          <div class="more-row" id="more-row" hidden><button class="button" type="button" id="more-games">Load more games <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#down"/></svg></button></div>
+          <div class="more-row" id="more-row" hidden><div class="more-sentinel" id="more-sentinel" aria-hidden="true"></div></div>
         </section>
         <section id="queue-view" aria-label="Manage your play queue" hidden>
           <div class="surface queue-panel">
@@ -145,7 +145,7 @@
           </div>
           <textarea id="copy-fallback" class="copy-fallback" aria-label="Queue text to copy" readonly hidden></textarea>
         </section>
-        <section id="arcade-view" aria-label="Backlog Runner arcade" hidden>
+        <section id="arcade-view" aria-label="Backlog Invaders arcade" hidden>
           <div class="arcade-layout">
             <div class="surface arcade-board">
               <div class="arcade-header">
@@ -156,12 +156,12 @@
                 <p id="crt-score-badge" class="score-label">Best 0000</p>
               </div>
               <div class="arcade-screen">
-                <canvas id="arcade-canvas" width="640" height="360" tabindex="0" aria-label="Backlog Runner, press Space, W, or Up to jump" aria-describedby="arcade-instructions">Backlog Runner requires a browser with canvas support.</canvas>
+                <canvas id="arcade-canvas" width="640" height="360" tabindex="0" aria-label="Backlog Invaders, use the arrow keys to move and Space or F to fire" aria-describedby="arcade-instructions">Backlog Invaders requires a browser with canvas support.</canvas>
               </div>
               <div class="arcade-footer">
                 <p id="crt-hint-text" role="status">Choose Play to start.</p>
                 <div class="arcade-actions">
-                  <button type="button" id="canvas-jump-btn" class="button button-primary" hidden>Jump</button>
+                  <button type="button" id="canvas-fire-btn" class="button button-primary" hidden>Fire</button>
                   <button type="button" id="game-pause-btn" class="button" hidden>Pause</button>
                   <button type="button" id="game-restart-btn" class="button" hidden>Restart</button>
                 </div>
@@ -169,7 +169,7 @@
             </div>
             <section class="surface arcade-instructions" aria-labelledby="rules-heading">
               <h2 id="rules-heading">How to play</h2>
-              <p id="arcade-instructions">Jump over bugs, collect cartridges, and beat your high score. Tap the game or press <kbd>Space</kbd>, <kbd>W</kbd>, or <kbd>↑</kbd> to jump. Press <kbd>P</kbd> to pause while the game is focused.</p>
+              <p id="arcade-instructions">Defend the shelf: move with the arrow keys or <kbd>A</kbd>/<kbd>D</kbd>, fire with <kbd>Space</kbd>, <kbd>F</kbd>, or <kbd>W</kbd>, and clear each wave of descending bugs before they land. Tap the game to move and shoot. Press <kbd>P</kbd> to pause while the game is focused.</p>
               <div class="arcade-actions" role="group" aria-label="Arcade audio">
                 <button type="button" id="sfx-toggle-btn" class="button" aria-pressed="false">Sound effects</button>
                 <button type="button" id="bgm-toggle-btn" class="button" aria-pressed="false">Chiptune</button>
@@ -185,32 +185,32 @@
             <button id="close-inspector" class="button button-icon" type="button" aria-label="Close game details" hidden><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button>
           </div>
           <div class="inspector-main">
-            <div class="inspector-intro">
-              <div id="detail-cover" class="detail-cover"></div>
+            <div class="detail-cover" id="detail-cover"></div>
+            <div class="inspector-body">
               <div class="inspector-identity">
                 <p id="detail-genre" class="genre-label"></p>
                 <h2 id="detail-title" tabindex="-1"></h2>
                 <p id="detail-byline" class="byline"></p>
                 <p id="detail-status" class="status-pill" hidden></p>
               </div>
+              <p class="detail-description" id="detail-note"></p>
+              <dl class="facts">
+                <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"/></svg>Main story</dt><dd id="detail-time"></dd></div>
+                <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#star"/></svg>Steam rating</dt><dd id="detail-rating"></dd></div>
+                <div id="critic-fact" hidden><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#record"/></svg>Metascore · PC</dt><dd id="detail-critic"></dd></div>
+              </dl>
+              <p id="detail-scope" class="source-note" hidden></p>
+              <details id="detail-sources" class="detail-sources">
+                <summary>Sources &amp; edition</summary>
+                <div class="source-content">
+                  <p id="detail-setup" hidden></p>
+                  <p id="detail-review-date" hidden></p>
+                  <p id="detail-time-source" hidden></p>
+                  <p id="detail-cover-source" hidden></p>
+                  <ul id="source-links"></ul>
+                </div>
+              </details>
             </div>
-            <p class="detail-description" id="detail-note"></p>
-            <dl class="facts">
-              <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"/></svg>Main story</dt><dd id="detail-time"></dd></div>
-              <div><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#star"/></svg>Steam rating</dt><dd id="detail-rating"></dd></div>
-              <div id="critic-fact" hidden><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#record"/></svg>Metascore · PC</dt><dd id="detail-critic"></dd></div>
-            </dl>
-            <p id="detail-scope" class="source-note" hidden></p>
-            <details id="detail-sources" class="detail-sources">
-              <summary>Sources &amp; edition</summary>
-              <div class="source-content">
-                <p id="detail-setup" hidden></p>
-                <p id="detail-review-date" hidden></p>
-                <p id="detail-time-source" hidden></p>
-                <p id="detail-cover-source" hidden></p>
-                <ul id="source-links"></ul>
-              </div>
-            </details>
           </div>
           <div class="detail-actions">
             <button type="button" class="button button-primary" id="detail-queue" aria-pressed="false"></button>
