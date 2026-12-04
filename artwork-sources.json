@@ -156,9 +156,9 @@
   "width": 300
  },
  "broken-sword-shadow-of-the-templars": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Broken%20Sword%20-%20The%20Shadow%20of%20the%20Templars%20%28USA%29.png",
-  "width": 512
+  "height": 900,
+  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2544110/library_600x900_2x.jpg",
+  "width": 600
  },
  "bully": {
   "height": 728,
@@ -197,9 +197,9 @@
   "width": 300
  },
  "chrono-cross": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Chrono%20Cross%20%28USA%29.png",
-  "width": 512
+  "height": 900,
+  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1133760/library_600x900_2x.jpg",
+  "width": 600
  },
  "chrono-trigger": {
   "height": 450,
@@ -357,9 +357,9 @@
   "width": 300
  },
  "demon-s-souls-2020-remake": {
-  "height": 589,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Demon%27s%20Souls%20%28USA%29.png",
-  "width": 512
+  "height": 365,
+  "source": "https://upload.wikimedia.org/wikipedia/en/1/11/Demons_Souls_remake_cover_art.jpg",
+  "width": 273
  },
  "deus-ex": {
   "height": 450,
@@ -543,9 +543,9 @@
   "width": 512
  },
  "final-fantasy-vi": {
-  "height": 234,
-  "source": "https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "width": 425
+  "height": 900,
+  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1173820/library_600x900_2x.jpg",
+  "width": 600
  },
  "final-fantasy-vii": {
   "height": 450,
@@ -970,9 +970,9 @@
   "width": 300
  },
  "minecraft": {
-  "height": 205,
-  "source": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/NewKeyArt_Header.jpg",
-  "width": 480
+  "height": 1080,
+  "source": "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70",
+  "width": 720
  },
  "mirror-s-edge": {
   "height": 450,
@@ -1316,9 +1316,9 @@
   "width": 300
  },
  "simcity-2000": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/SimCity%202000%20%28USA%29.png",
-  "width": 512
+  "height": 354,
+  "source": "https://upload.wikimedia.org/wikipedia/en/d/d4/SimCity_2000_Coverart.png",
+  "width": 282
  },
  "skyrim": {
   "height": 450,
@@ -1464,9 +1464,9 @@
   "width": 300
  },
  "suikoden-ii": {
-  "height": 512,
-  "source": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Suikoden%20II%20%28USA%29.png",
-  "width": 512
+  "height": 900,
+  "source": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1932640/library_600x900_2x.jpg",
+  "width": 600
  },
  "super-mario-64": {
   "height": 357,

@@ -1,0 +1,123 @@
+/**
+ * Rewrite data/games.json so the default catalogue order alternates genre and
+ * play-length, and never repeats a franchise back to back.
+ *
+ * Every entry needs a numeric `hours` estimate. Buckets: short <10, medium
+ * 10-30, long 30-60, epic >60. The walk picks the next game from a tiered
+ * pool: same genre AND different length bucket first, relaxing the bucket,
+ * then the genre, then the franchise rule. Ties prefer the genre farthest
+ * from the running streak, then the larger remaining pool, then the title.
+ * Deterministic: the output depends only on the set of entries.
+ */
+import { readFile, writeFile } from 'node:fs/promises';
+
+const GAMES_URL = new URL('../data/games.json', import.meta.url);
+
+const FRANCHISE_RULES = [
+  ['elder scrolls', 'elder-scrolls'], ['grand theft auto', 'gta'], ['company of heroes', 'coh'],
+  ['command & conquer', 'cnc'], ['baldur', 'baldurs-gate'], ['monkey island', 'monkey-island'],
+  ['enemy unknown', 'xcom'], ['x-com', 'xcom'], ['xcom', 'xcom'], ['ufo', 'xcom'],
+  ['mount & blade', 'mount-blade'], ['mount and blade', 'mount-blade'], ['total war', 'total-war'],
+  ['age of', 'age-of'], ['final fantasy', 'final-fantasy'], ['legend of zelda', 'zelda'],
+  ['zelda', 'zelda'], ['super mario', 'mario'], ['mario', 'mario'], ['star wars', 'star-wars'],
+  ['tomb raider', 'tomb-raider'], ['metal gear', 'metal-gear'], ['monster hunter', 'monster-hunter'],
+  ['dark souls', 'dark-souls'], ['castlevania', 'castlevania'], ['pokemon', 'pokemon'],
+  ['pok\u00e9mon', 'pokemon'], ['counter-strike', 'counter-strike'], ['street fighter', 'street-fighter'],
+  ['mega man', 'mega-man'], ['donkey kong', 'donkey-kong'], ['star fox', 'star-fox'],
+  ['prince of persia', 'prince-of-persia'], ['advance wars', 'advance-wars'],
+  ['kingdom come', 'kingdom-come'], ['crusader kings', 'crusader-kings'],
+  ['hearts of iron', 'hearts-of-iron'], ['europa universalis', 'europa-universalis'],
+  ['assassin\u2019s creed', 'assassins-creed'], ["assassin's creed", 'assassins-creed'],
+  ['assassins creed', 'assassins-creed'], ['uncharted', 'uncharted'], ['thief', 'thief'],
+  ['batman', 'batman'], ['wolfenstein', 'wolfenstein'], ['resident evil', 'resident-evil'],
+  ['silent hill', 'silent-hill'], ['halo', 'halo'], ['diablo', 'diablo'], ['fallout', 'fallout'],
+  ['yakuza', 'yakuza'], ['quake', 'quake'], ['doom', 'doom'], ['sid meier', 'sid-meier'],
+  ['civilization', 'civilization'], ['neverwinter', 'neverwinter'], ['stalker', 'stalker'],
+];
+
+const STOP = new Set(['the', 'a', 'an', 'of', 'and', '&', 'in', 'to', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', '2', '3', '4', '5', '0']);
+
+function franchise(title) {
+  const text = title.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\u2019/g, "'");
+  for (const [needle, key] of FRANCHISE_RULES) if (text.includes(needle)) return key;
+  const words = text.replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+  const content = words.filter((word) => !STOP.has(word));
+  return `${content[0] ?? words[0] ?? ''} ${content[1] ?? ''}`.trim();
+}
+
+function bucketOf(hours) {
+  if (hours < 10) return 'short';
+  if (hours <= 30) return 'medium';
+  if (hours <= 60) return 'long';
+  return 'epic';
+}
+
+const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
+
+function alternate(games) {
+  const pool = games.map((game, index) => ({
+    id: game.id, title: game.title, genre: game.genre,
+    bucket: bucketOf(game.hours), franchise: franchise(game.title), index,
+  }));
+  const byGenre = new Map();
+  const byBucket = new Map();
+  for (const game of pool) {
+    if (!Number.isFinite(game.hours) && game.hours !== undefined) throw new Error(`Bad hours for ${game.id}`);
+    if (!byGenre.has(game.genre)) byGenre.set(game.genre, new Set());
+    byGenre.get(game.genre).add(game);
+    if (!byBucket.has(game.bucket)) byBucket.set(game.bucket, new Set());
+    byBucket.get(game.bucket).add(game);
+  }
+  const lastGenreUse = new Map();
+  const order = [];
+  let previous = null;
+  const differs = (game, key) => !previous || game[key] !== previous[key];
+  while (pool.length) {
+    const tiers = [
+      (game) => differs(game, 'genre') && differs(game, 'bucket') && differs(game, 'franchise'),
+      (game) => differs(game, 'genre') && differs(game, 'franchise'),
+      (game) => differs(game, 'genre'),
+      (game) => differs(game, 'franchise'),
+      () => true,
+    ];
+    let candidates = [];
+    for (const tier of tiers) {
+      candidates = pool.filter(tier);
+      if (candidates.length) break;
+    }
+    const position = order.length;
+    const genreGap = (game) => {
+      const used = lastGenreUse.get(game.genre);
+      return used === undefined ? Number.MAX_SAFE_INTEGER : position - used;
+    };
+    let best;
+    let bestKey;
+    for (const game of candidates) {
+      const key = [
+        -genreGap(game),
+        -byGenre.get(game.genre).size,
+        differs(game, 'bucket') ? 0 : 1,
+        -byBucket.get(game.bucket).size,
+        collator.compare(game.title, ''),
+      ];
+      if (!bestKey || key < bestKey) { best = game; bestKey = key; }
+    }
+    pool.splice(pool.indexOf(best), 1);
+    byGenre.get(best.genre).delete(best);
+    byBucket.get(best.bucket).delete(best);
+    lastGenreUse.set(best.genre, position);
+    order.push(best.id);
+    previous = best;
+  }
+  return order;
+}
+
+const games = JSON.parse(await readFile(GAMES_URL, 'utf8'));
+const missing = games.filter((game) => !Number.isFinite(game.hours) || game.hours <= 0);
+if (missing.length) throw new Error(`Missing hours estimates: ${missing.map((game) => game.id).join(', ')}`);
+const order = alternate(games);
+if (new Set(order).size !== games.length) throw new Error('The walk lost or duplicated entries.');
+const byId = new Map(games.map((game) => [game.id, game]));
+const ordered = order.map((id) => byId.get(id));
+await writeFile(GAMES_URL, JSON.stringify(ordered, null, 1) + '\n');
+console.log(`Alternated ${ordered.length} entries.`);

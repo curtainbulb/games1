@@ -10,6 +10,7 @@
   <script src="./assets/theme.js"></script>
   <link rel="stylesheet" href="./assets/styles.css">
   <script type="module" src="./assets/vault.js"></script>
+  <script type="module" src="./assets/covers.js"></script>
 </head>
 <body>
   <a class="skip-link button" href="#main">Skip to content</a>
@@ -222,7 +223,10 @@
   <footer class="site-footer">
     <div class="shell footer-inner">
       <span>Canon Vault</span>
-      <button type="button" id="open-help" class="button button-quiet" aria-keyshortcuts="Shift+/">Help &amp; sources</button>
+      <span class="footer-actions">
+        <button type="button" id="cover-key-open" class="button button-quiet">Cover art sources</button>
+        <button type="button" id="open-help" class="button button-quiet" aria-keyshortcuts="Shift+/">Help &amp; sources</button>
+      </span>
     </div>
   </footer>
   <dialog id="inspector-dialog" class="dialog inspector-dialog" aria-labelledby="detail-title"></dialog>
@@ -250,6 +254,21 @@
         <li><a href="https://api-docs.igdb.com/#game-time-to-beat" target="_blank" rel="noopener noreferrer">IGDB</a></li>
         <li><a href="./artwork-sources.json" target="_blank" rel="noopener noreferrer">Artwork credits</a></li>
       </ul>
+    </div>
+  </dialog>
+  <dialog id="cover-key-dialog" class="dialog" aria-labelledby="cover-key-title" aria-describedby="cover-key-message">
+    <div class="dialog-content">
+      <div class="dialog-heading"><h2 id="cover-key-title">Cover art sources</h2><form method="dialog"><button type="submit" class="button button-icon" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button></form></div>
+      <p id="cover-key-message">Covers that don't match the portrait frame are upgraded live from Wikidata and Wikipedia — no key needed. Optionally add a TMDb API key as a fallback source; it is stored only in this browser and sent only to TMDb.</p>
+      <form id="cover-key-form" class="cover-key-form">
+        <label for="cover-key-input">TMDb API key (v3)</label>
+        <input id="cover-key-input" name="cover-key" type="text" autocomplete="off" spellcheck="false" placeholder="Paste your TMDb v3 API key">
+        <div class="dialog-actions">
+          <button class="button" type="button" id="cover-key-clear" hidden>Remove key</button>
+          <button class="button button-primary" type="submit">Save key</button>
+        </div>
+      </form>
+      <p class="source-note"><a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener noreferrer">Get a free TMDb API key</a></p>
     </div>
   </dialog>
   <div class="toast" id="toast" hidden><p id="toast-message"></p><button id="undo" class="button" type="button" hidden>Undo</button><button id="dismiss-toast" class="button button-icon" type="button" aria-label="Dismiss message"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button></div>
