@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { embedList, renderText } from '../scripts/text-list.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const publicEntries = ['.nojekyll', 'LICENSE', 'artwork-sources.json', 'assets', 'catalogue.json', 'index.html'];
@@ -33,9 +34,15 @@ test('clean and repeated builds contain only public files and survive invalid so
   await mkdir(join(dist, 'unused'));
   await writeFile(join(dist, 'unused', 'old.txt'), 'stale');
   build();
-  assert.deepEqual((await readdir(dist)).sort(), publicEntries);
+  assert.deepEqual((await readdir(dist)).sort(), [...publicEntries, 'games.txt'].sort());
   await verifyCopy(join(checkout, 'assets'), join(dist, 'assets'));
-  for (const name of publicEntries.filter((entry) => entry !== 'assets')) {
+  const catalogue = JSON.parse(await readFile(join(checkout, 'catalogue.json'), 'utf8'));
+  const text = renderText(catalogue);
+  assert.equal(await readFile(join(dist, 'games.txt'), 'utf8'), text);
+  for (const { title } of catalogue.games) assert.ok(text.includes(title), title);
+  const source = await readFile(join(checkout, 'index.html'), 'utf8');
+  assert.equal(await readFile(join(dist, 'index.html'), 'utf8'), embedList(source, text));
+  for (const name of publicEntries.filter((entry) => !['assets', 'index.html'].includes(entry))) {
     assert.deepEqual(await readFile(join(dist, name)), await readFile(join(checkout, name)), name);
   }
 

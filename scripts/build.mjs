@@ -1,8 +1,9 @@
 /** Package the public site into dist/. Offline and saved refreshes also update the root catalogue. */
-import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compileCatalogue } from './catalogue.mjs';
+import { embedList, renderText } from './text-list.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const flags = new Set(process.argv.slice(2));
@@ -30,6 +31,10 @@ async function build() {
       }
       const payload = JSON.stringify(catalogue);
       await writeFile(join(output, 'catalogue.json'), payload);
+      const text = renderText(catalogue);
+      await writeFile(join(output, 'games.txt'), text);
+      const page = join(output, 'index.html');
+      await writeFile(page, embedList(await readFile(page, 'utf8'), text));
       if (flags.has('--write-snapshot')) {
         await writeFile(join(stage, 'snapshot.json'), JSON.stringify(snapshot, null, 2) + '\n');
         await rename(join(stage, 'snapshot.json'), join(root, 'data/snapshot.json'));
