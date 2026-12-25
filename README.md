@@ -32,7 +32,7 @@ npm test
 npm run preview -- --base /games/ --dir dist
 ```
 
-The offline build validates the source mappings and supplied cover files, regenerates the root catalogue, and assembles a clean `dist/`. Commit `catalogue.json` along with any editorial or snapshot changes. The tests compare the checked-in catalogue to the source data and exercise content delivery at both `/` and `/games/`. The preview selects `dist/` when available and otherwise serves the checkout. Use `--dir .` while editing the site directly.
+The offline build validates the source mappings and supplied cover files, regenerates the root catalogue, and assembles a clean `dist/`. Commit `catalogue.json` along with any editorial or snapshot changes. The build also writes the game list to `dist/games.txt` and into `dist/index.html`, for readers that do not run JavaScript. The tests compare the checked-in catalogue to the source data and exercise content delivery at both `/` and `/games/`. The preview selects `dist/` when available and otherwise serves the checkout. Use `--dir .` while editing the site directly.
 
 | Path | Purpose |
 | --- | --- |

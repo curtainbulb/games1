@@ -597,3 +597,7 @@ kbd { display: inline-grid; place-items: center; padding: var(--s1) var(--s2); m
   .main-nav a { gap: var(--s2); padding-inline: var(--s2); }
   .filter-actions { flex-wrap: wrap; }
 }
+
+.text-list { padding-block: var(--s2); font-size: var(--compact); }
+.text-list summary { cursor: pointer; }
+.text-list pre { max-height: 60vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
